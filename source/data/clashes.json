@@ -1,0 +1,41 @@
+[
+ {
+  "t": "How often should you succeed?",
+  "a": ["Coyle and Winkelman","Work where you get it right 50 to 80 percent of the time. Above that you are coasting.",["LB",51]],
+  "b": ["Lemov, Woolway and Yezzi","Practice makes permanent, so encode success. Most people should get it right most of the time.",["PP",36]],
+  "use": "Use the sweet spot to learn a chunk and a high success rate to lock it in. Practice Perfect itself says to end a very hard task with a stretch of reliable success."
+ },
+ {
+  "t": "Does practice explain it all?",
+  "a": ["Ericsson","In all his research he rarely found clear evidence of a fixed limit. Far more often, people simply give up.",["PK",39]],
+  "b": ["Sternberg","It is only part of the picture. We never count the people who practised as long and did not get there.",["RE",366]],
+  "use": "One review of 88 studies put practice at 21 percent of the difference in music and 18 percent in sport. Ericsson replied that few of those studies measured deliberate practice. Either way, it is the part you control.",
+  "useRef": ["TO",96]
+ },
+ {
+  "t": "Should practice be fun?",
+  "a": ["Colvin and Ericsson","No. It is hard and not enjoyable in itself, which is good news for the few who will do it.",["TO",87]],
+  "b": ["Coyle","Do not do “drills”. Play small, addictive games, and skills improve faster.",["LB",62]],
+  "use": "Make the scoring fun and leave the rep hard. Studies of skaters and wrestlers suggest practice can be both relevant and enjoyable.",
+  "useRef": ["RE",336]
+ },
+ {
+  "t": "Should a skill become automatic?",
+  "a": ["Lemov, Woolway and Yezzi","Yes. Train until the body acts first, and the mind is free for the harder problem.",["PP",42]],
+  "b": ["Colvin","Automatic is where improvement stops. The great ones keep the ability to notice and adjust.",["TO",103]],
+  "use": "Automate the basics. Stay awake in the part you are trying to improve."
+ },
+ {
+  "t": "Work on weaknesses or strengths?",
+  "a": ["Colvin","Seek out what you are bad at. Many golfers hit plenty of balls, but only on what they already do well.",["TO",86]],
+  "b": ["Lemov, Woolway and Yezzi","Practise your bright spots too. Pushed far enough, a strength outweighs the gaps.",["PP",50]],
+  "use": "Fix the weakness that loses you the game. Then spend the rest of the time on the strength that wins it."
+ },
+ {
+  "t": "Is there a 10,000-hour rule?",
+  "a": ["The popular version","Gladwell’s Outliers made it famous: put in ten thousand hours and you reach the top.",["PK",125]],
+  "b": ["Ericsson","It was an average at age twenty, half the best group had not reached it, and not every hour counts.",["PK",126]],
+  "use": "Ignore the number. A few hundred hours of the right kind nearly always brings great improvement.",
+  "useRef": ["PK",128]
+ }
+]

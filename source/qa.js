@@ -1,15 +1,19 @@
 const {chromium}=require('/opt/node-tools/node_modules/playwright'),http=require('http'),fs=require('fs'),path=require('path');
-const D=''+(process.argv[3]||'/home/user/talent')+'',T={html:'text/html',js:'text/javascript',css:'text/css',png:'image/png',woff2:'font/woff2',webmanifest:'application/manifest+json'};
+const D=''+(process.argv[3]||'/home/user/talent')+'',T={html:'text/html',js:'text/javascript',json:'application/json',css:'text/css',png:'image/png',woff2:'font/woff2',webmanifest:'application/manifest+json'};
 let n=0,bad=[];const ok=(c,m)=>{n++;if(!c)bad.push(m)};
 (async()=>{let up=true;const cache={};
 const srv=http.createServer((q,r)=>{let p=q.url.split('?')[0].replace(/^\/Talent/,'');if(p.endsWith('/'))p+='index.html';const f=D+p;if(!up)return q.socket.destroy();try{const b=cache[f]??=fs.readFileSync(f);r.writeHead(200,{'content-type':T[f.split('.').pop()]||'text/plain'});r.end(b)}catch(e){r.writeHead(404);r.end()}}).listen(8123);
 const U='http://localhost:8123/Talent/';const b=await chromium.launch();
-const M={};for(const f of [0])require('vm').runInThisContext(fs.readFileSync(D+'/data/core.js','utf8').replace(/const /g,'var ')+fs.readFileSync(D+'/data/modules.js','utf8').replace('const M=','var MM='));
+const J=f=>JSON.parse(fs.readFileSync(D+'/data/'+f,'utf8')),mf=J('manifest.json'),MODULES=mf.modules.map(J),BOOKS=mf.books.map(J),MM=Object.fromEntries(MODULES.map(m=>[m.id,m]));
+const bk=BOOKS.map(b=>'b-'+b.id),ch=BOOKS.flatMap(b=>b.chapters.map((c,i)=>'c-'+b.id+'-'+(i+1))),pg=[...new Set(BOOKS.flatMap(b=>b.chapters.flatMap(c=>c.points.map(p=>'p-'+b.id+'-'+p[0]))))];
+const pt=BOOKS.flatMap(b=>b.chapters.flatMap(c=>c.points.map(p=>[b,p])));
+// nothing in the shipped site leads to Notion
+{const walk=d=>fs.readdirSync(d,{withFileTypes:true}).forEach(f=>{const q=path.join(d,f.name);if(/^(\.git|source|site)$/.test(f.name)||/^Talent_and_Practice_v/.test(f.name))return;if(f.isDirectory())walk(q);else if(/\.(js|json|html|css|webmanifest|md)$/.test(f.name))ok(!/notion|445bf7fa/i.test(fs.readFileSync(q,'utf8')),'notion in '+q)});walk(D);ok(!/notion|445bf7fa/i.test(fs.readFileSync(process.argv[2],'utf8')),'notion in single')}
 const keys=MODULES.flatMap(m=>MM[m.id].rails.map((r,i)=>m.id+'-'+(i+1)));
-const routes=['home','now','practice','books','clashes','about',...MODULES.map(m=>'m-'+m.id)];
+const routes=['home','now','practice','books','clashes','about',...MODULES.map(m=>'m-'+m.id),...bk];
 for(const [w,fs1] of [[360,1],[360,5],[412,1],[720,3],[1180,3]]){const c=await b.newContext({viewport:{width:w,height:800},hasTouch:w<720});const g=await c.newPage();g.on('pageerror',e=>bad.push('err '+e));g.on('console',m=>m.type()==='error'&&bad.push('console '+m.text()));
- await g.addInitScript(s=>localStorage.setItem('tp_fs',s),fs1);await g.goto(U);
- const all=[...routes,...(w===360?keys.map(k=>'do-'+k):[])];
+ await g.addInitScript(s=>localStorage.setItem('tp_fs',s),fs1);await g.goto(U);await g.waitForSelector('main h1,main .hero');
+ const all=[...routes,...(w===360?[...keys.map(k=>'do-'+k),...ch]:[])];
  for(const r of all){await g.evaluate(h=>{location.hash=h},r);await g.waitForFunction(h=>location.hash==='#'+h,r);await g.waitForTimeout(8);
   if(r[0]==='m')await g.click('[data-all="1"]');if(r==='now')await g.evaluate(()=>document.querySelectorAll('details').forEach(d=>d.open=true));
   const x=await g.evaluate(()=>{const W=innerWidth,o=[...document.querySelectorAll('main *,nav *,header *')].filter(e=>!e.closest('.scroll')&&!e.closest('svg')&&e.getBoundingClientRect().right>W+1&&e.offsetParent).map(e=>e.tagName+'.'+e.className+':'+e.textContent.slice(0,40));
@@ -17,9 +21,25 @@ for(const [w,fs1] of [[360,1],[360,5],[412,1],[720,3],[1180,3]]){const c=await b
    const txt=document.body.innerText;const fig=[...document.querySelectorAll('svg.fig')].flatMap(s=>{const v=s.viewBox.baseVal;return [...s.querySelectorAll('text')].filter(t=>{const b=t.getBBox();return b.x<0||b.x+b.width>v.width||b.y<0||b.y+b.height>v.height+1}).map(t=>t.textContent)});
    return{sw:document.documentElement.scrollWidth-W,o:o.slice(0,3),dup:ids.length-new Set(ids).size,small:small.slice(0,3),u:/undefined|NaN|\[object/.test(txt),fig,h1:document.querySelectorAll('h1').length,q:/["]/.test(txt),links:[...document.querySelectorAll('main a[href^="#"]')].map(a=>a.getAttribute('href').slice(1))}});
   const t=w+'/'+fs1+' '+r;ok(x.sw<=0,t+' scroll '+x.sw);ok(!x.o.length,t+' over '+x.o);ok(!x.dup,t+' dup');ok(!x.small.length,t+' small '+x.small);ok(!x.u,t+' undef');ok(!x.fig.length,t+' fig '+x.fig);ok(r==='home'||x.h1===1,t+' h1');ok(!x.q,t+' straight quote');
-  const known=l=>routes.includes(l)||keys.includes(l.replace(/^(do|r)-/,''))||/^now-/.test(l)&&MODULES.some(m=>'now-'+m.id===l)||/^b-/.test(l);ok(x.links.every(known),t+' links '+x.links.filter(l=>!known(l)));
-  if([360,1180].includes(w)&&fs1!==5&&['home','now','do-pressure-4','practice','about'].includes(r)){if(r==='now')await g.evaluate(()=>document.querySelectorAll('details').forEach((d,i)=>d.open=i===8));await g.screenshot({path:`/tmp/w/s-${w}-${r}.png`})}
+  const known=l=>routes.includes(l)||keys.includes(l.replace(/^(do|r)-/,''))||/^now-/.test(l)&&MODULES.some(m=>'now-'+m.id===l)||ch.includes(l)||pg.includes(l)||/^clash-[0-5]$/.test(l);ok(x.links.every(known),t+' links '+x.links.filter(l=>!known(l)));
+  if([360,1180].includes(w)&&fs1!==5&&['home','now','do-pressure-4','practice','about','books','b-TC','c-PK-5'].includes(r)){if(r==='now')await g.evaluate(()=>document.querySelectorAll('details').forEach((d,i)=>d.open=i===8));await g.screenshot({path:`/tmp/w/s-${w}-${r}.png`})}
  }await c.close()}
+// every page reference opens on its own point
+{const c=await b.newContext({viewport:{width:360,height:800}});const g=await c.newPage();g.on('pageerror',e=>bad.push('err '+e));await g.goto(U);await g.waitForSelector('.hero');
+ const refs=new Set();for(const h of [...MODULES.map(m=>'m-'+m.id),'books','clashes']){await g.evaluate(h=>{location.hash=h},h);await g.waitForTimeout(8);(await g.evaluate(()=>[...document.querySelectorAll('main a[href^="#p-"]')].map(a=>a.getAttribute('href').slice(1)))).forEach(x=>refs.add(x))}
+ ok(refs.size>250,'refs '+refs.size);
+ for(const x of refs){const [,id,p]=x.split('-'),B=BOOKS.find(b=>b.id===id);await g.evaluate(h=>{location.hash=h},x);await g.waitForFunction(h=>location.hash==='#'+h,x);await g.waitForTimeout(5);
+  const t=await g.evaluate(i=>{const e=document.getElementById(i);if(!e)return null;const r=e.getBoundingClientRect();return{t:e.innerText,hit:e.classList.contains('hit'),y:r.top,h:document.querySelector('header').getBoundingClientRect().bottom,end:scrollY+innerHeight>=document.documentElement.scrollHeight-2}},x);
+  const want=B.chapters.flatMap(c=>c.points).find(q=>q[0]===+p)[1];ok(t&&t.t.includes(want)&&(B.unit==='ch'||t.hit&&t.y>=t.h-1&&t.y<700),'ref '+x+' '+JSON.stringify(t&&{y:t.y,h:t.h,hit:t.hit}))}
+ // every point in every book is found by searching for its own words
+ await g.evaluate(()=>{location.hash='books'});await g.waitForTimeout(20);
+ const miss=await g.evaluate(l=>{const i=document.getElementById('q'),o=[];for(const [h,t] of l){i.value=t;i.dispatchEvent(new Event('input',{bubbles:true}));if(![...document.querySelectorAll('#res a')].some(a=>a.getAttribute('href')===h&&a.innerText.includes(t)))o.push(h)}return o},pt.map(([b,p])=>['#p-'+b.id+'-'+p[0],p[1]]));n+=pt.length;miss.forEach(m=>bad.push('search misses '+m));
+ // place, search text and results survive a look at the page
+ await g.fill('#q','metronome');const k=await g.locator('#res a').count();ok(k>1&&await g.locator('#res mark').count()>0,'search metronome '+k);await g.evaluate(()=>scrollTo(0,150));const y=await g.evaluate(()=>scrollY);await g.locator('#res a[href^="#p-"]').last().click();await g.waitForSelector('.pg.hit');await g.click('[data-back]');await g.waitForSelector('#res a');ok(await g.locator('#q').inputValue()==='metronome'&&await g.locator('#res a').count()===k,'search comes back');
+ await g.fill('#q','practice');await g.locator('[data-more="bk"]').click();ok(await g.locator('#res a').count()>40,'show all');
+ await g.evaluate(()=>{location.hash='m-session'});await g.waitForSelector('[data-all="1"]');await g.click('[data-all="1"]');const a=g.locator('.rail a[href^="#p-"]').nth(20);await a.scrollIntoViewIfNeeded();const y1=await g.evaluate(()=>scrollY);await a.click();await g.waitForSelector('.pg');await g.goBack();await g.waitForSelector('.rail');await g.waitForTimeout(60);const y2=await g.evaluate(()=>scrollY);ok(y1>500&&Math.abs(y1-y2)<20,'place kept '+y1+' '+y2);
+ await g.goto(U+'#b-PK');await g.reload();await g.waitForSelector('#q');await g.fill('#q','feedback');ok(await g.locator('#res a').count()>3&&(await g.locator('#res a').evaluateAll(l=>l.every(a=>/^#p-PK-/.test(a.getAttribute('href'))))),'search in one book');
+ await c.close()}
 // behaviour
 {const c=await b.newContext({viewport:{width:412,height:860}});await c.grantPermissions(['clipboard-read','clipboard-write']);const g=await c.newPage();g.on('pageerror',e=>bad.push('err '+e));await g.goto(U);
  await g.click('.find');await g.waitForSelector('.sit');ok(await g.locator('.sit').count()===12,'12 situations');
@@ -37,10 +57,10 @@ for(const [w,fs1] of [[360,1],[360,5],[412,1],[720,3],[1180,3]]){const c=await b
  for(let i=0;i<2;i++)await g.click('[data-del]');ok(await g.locator('.log').count()===0,'delete');
  await g.goto(U+'#r-coach-5');await g.waitForSelector('#r-coach-5');ok(await g.locator('#rb-5').isVisible(),'rail opens');await g.click('[data-fork="spar"]');await g.click('[data-line="0"]');ok(await g.locator('#ans-0').isVisible(),'spar');await g.click('[data-fork="explore"]');
  const f=await g.evaluate(async()=>{await document.fonts.ready;return [...document.fonts].filter(f=>f.status==='loaded').map(f=>f.family)});ok(f.some(x=>/Inter/.test(x))&&f.some(x=>/Cormorant/.test(x)),'fonts '+f);
- await g.evaluate(()=>navigator.serviceWorker.ready);await g.waitForTimeout(800);up=false;const p=await c.newPage();await p.goto(U+'#do-cues-1').catch(e=>bad.push('offline '+e));ok(await p.locator('.steps').count()===1,'offline');up=true;
-{const i=await c.newPage();await i.goto(U+'#about');const fire=o=>i.evaluate(o=>{const e=new Event('beforeinstallprompt',{cancelable:true});e.prompt=async()=>{};e.userChoice=Promise.resolve({outcome:o});dispatchEvent(e)},o);
+ await g.evaluate(()=>navigator.serviceWorker.ready);await g.waitForTimeout(800);up=false;const p=await c.newPage();await p.goto(U+'#do-cues-1').catch(e=>bad.push('offline '+e));await p.waitForSelector('.steps').catch(()=>0);ok(await p.locator('.steps').count()===1,'offline');for(const x of ['p-TC-92','p-RE-366']){await p.evaluate(h=>{location.hash=h},x);await p.waitForTimeout(30);ok(await p.locator('.pg.hit').count()===1,'offline '+x)}await p.evaluate(()=>{location.hash='books'});await p.fill('#q','imaginary ball');ok(await p.locator('#res a').count()>0,'offline search');up=true;
+{const i=await c.newPage();await i.goto(U+'#about');await i.waitForSelector('#inst');const fire=o=>i.evaluate(o=>{const e=new Event('beforeinstallprompt',{cancelable:true});e.prompt=async()=>{};e.userChoice=Promise.resolve({outcome:o});dispatchEvent(e)},o);
  await fire('dismissed');await i.click('[data-install]');await i.waitForFunction(()=>document.getElementById('inst').textContent.startsWith('Not installed'));n++;await fire('accepted');await i.click('[data-install]');await i.waitForFunction(()=>document.getElementById('inst').textContent.startsWith('Installing'));n++;await i.evaluate(()=>dispatchEvent(new Event('appinstalled')));ok((await i.locator('#inst').innerText()).includes('reports that Talent is installed'),'installed text');ok(await i.locator('[data-install]').count()===0,'button gone');
  const cd=await c.newCDPSession(i);ok(!(await cd.send('Page.getInstallabilityErrors')).installabilityErrors.length,'installable');ok(!(await cd.send('Page.getAppManifest')).errors.length,'manifest')}
  // single file
- const s=await c.newPage();s.on('pageerror',e=>bad.push('single '+e));await s.goto('file://'+process.argv[2]+'#do-cues-1');ok(await s.locator('.steps').count()===1,'single file');}
+ const s=await c.newPage();s.on('pageerror',e=>bad.push('single '+e));await s.goto('file://'+process.argv[2]+'#do-cues-1');ok(await s.locator('.steps').count()===1,'single file');await s.goto('file://'+process.argv[2]+'#p-TC-92');await s.reload();ok(await s.locator('.pg.hit').count()===1,'single file book');}
 await b.close();srv.close();console.log(n+' checks, '+bad.length+' failed');console.log([...new Set(bad)].slice(0,40).join('\n'));process.exit()})();

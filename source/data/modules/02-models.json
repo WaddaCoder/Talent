@@ -1,0 +1,345 @@
+{
+ "id": "models",
+ "n": 2,
+ "title": "Study the best",
+ "sub": "How to take apart what great performers do",
+ "when": "I want to do it the way the good ones do",
+ "unit": "Aim",
+ "icon": "binoculars",
+ "tags": "copy imitate expert example role model",
+ "hero": "Good artists borrow. Great artists steal.",
+ "heroBy": "Attributed to Picasso, in The Little Book of Talent",
+ "heroRef": ["LB",19],
+ "note": "Copying is not cheating here. It is the quickest honest way to find out what good people actually do.",
+ "groups": [[0,"Find them"],[2,"Look properly"],[5,"Take it home"]],
+ "rails": [
+  {
+   "t": "Use the three-step blueprint",
+   "s": "Works for almost any skill, taught or untaught",
+   "claim": ["Most of what you want to learn has no perfect syllabus. You can still get close. Find the people who really do it best, work out what they do that makes them so good, then build practice that lets you do it too."],
+   "fig": "blueprint",
+   "points": [
+    ["This is Ericsson’s recipe for getting as near to deliberate practice as your field allows.",["PK",119]],
+    ["Memory champions did exactly this. No school existed, so they studied whoever was winning, worked out the method and trained it. The world record went from 82 digits to over 400.",["PK",118]],
+    ["If you cannot see what the best do differently, look at how they train. Paavo Nurmi used a stopwatch and intervals. Others copied the training, and the whole sport got faster.",["PK",123]],
+    ["Try what you find. If it works, keep it. If it does not, stop. No loyalty required.",["PK",123]]
+   ],
+   "run": [
+    "Write three names of people who are clearly good at this.",
+    "Beside each, write one thing they do that others do not.",
+    "Pick the one that shows up most.",
+    "Design a ten-minute drill that makes you do it.",
+    "Run it for two weeks, then keep it or drop it."
+   ],
+   "drill": "Blueprint drill",
+   "goal": 5,
+   "ana": "Every good cook began by eating somewhere and thinking: hang on, how did they do that?",
+   "hook": "There is no course, no teacher and no obvious way in.",
+   "lens": {
+    "Law": "Take three top-scoring answers. What does every one do in its first three lines?",
+    "Art": "Take three artists you envy. How does each one handle the edge of a shadow?",
+    "Business": "Take three people who sell what you sell. What do all three do in the first five minutes?"
+   }
+  },
+  {
+   "t": "Find a real expert, not a famous one",
+   "s": "Reputation is a poor measuring tape",
+   "claim": ["We are easily fooled by titles, age, charm and confidence. Look for results first. If you cannot get results, ask people who have watched many of them work."],
+   "points": [
+    ["At a California wine fair judges were given the same wine three times without being told. The same glass could earn gold and then nothing. Few judges were consistent, and none were every year.",["PK",120]],
+    ["Even music judges are swayed by a player’s reputation and looks.",["PK",120]],
+    ["Experience is not proof either. Across about sixty studies, doctors’ care mostly stayed level or got worse with years in practice.",["PK",147]],
+    ["Always ask one more question: what qualifies this person to judge?",["PK",121]]
+   ],
+   "table": {
+    "title": "Where to look, best source first",
+    "head": ["If you can","Then"],
+    "rows": [
+     ["Measure results","Take the highest scorers. This beats everything else."],
+     ["See the work","Ask their peers, and watch for bias."],
+     ["Not see it, because they work alone","Ask someone who works beside many of them, such as a nurse on several surgical teams."],
+     ["Find out who gets the hard cases","Ask professionals whom they would call themselves."],
+     ["Get only fame, titles or followers","Treat it as a rumour. Keep looking."]
+    ],
+    "ref": [["PK",121],["PK",122]]
+   },
+   "run": [
+    "Write what “good” means here, in results.",
+    "Look for anyone’s numbers.",
+    "If there are none, ask three insiders: who would you go to with your own problem?",
+    "Choose the name that comes up twice."
+   ],
+   "drill": "Ask an insider",
+   "goal": 3,
+   "ana": "The tallest hat in the kitchen belongs to the head chef, or to someone who has bought a tall hat.",
+   "hook": "You are about to copy someone because they are well known.",
+   "lens": {
+    "Law": "Ask court clerks which advocates arrive prepared. They have seen everybody.",
+    "Art": "Ask working illustrators whose drawing they study. It is rarely the biggest account.",
+    "Business": "Ask customers who they would buy from again, and why."
+   }
+  },
+  {
+   "t": "Call the shot before you watch",
+   "s": "Decide what to look for, or you will learn the wrong thing",
+   "claim": ["Shadowing is popular and mostly wasted, because beginners cannot yet see skill. Say out loud what to look for before you watch, and check afterwards that you saw it."],
+   "points": [
+    ["Amir shadowed Sarah on two sales calls. She named a price and went silent, and he thought it was a disaster. Next day she was warm and signed a deal, and he congratulated her. He had it exactly backwards.",["PP",82]],
+    ["The silence was the skill. It made the client speak first. The friendly meeting was the failure, because she had gone in to end the contract.",["PP",83]],
+    ["People watch a star’s feet and miss the eyes.",["PP",83]],
+    ["A preview fixes it: here is what I am after, here is what may look odd, see what else I do to get there.",["PP",83]]
+   ],
+   "run": [
+    "Before watching, write one question: how does this person ___?",
+    "Watch once for that and nothing else.",
+    "Write what you saw, not what you felt about it.",
+    "Check it with the person, or watch again.",
+    "Only then choose a second question."
+   ],
+   "drill": "One-question watch",
+   "goal": 3,
+   "ana": "Watch a magician without a question and you will see magic. Watch the left hand and you will see a man with a rabbit.",
+   "hook": "You watch excellent people and come away with “wow” and nothing else.",
+   "lens": {
+    "Law": "Watch a hearing with one question: what does counsel do when interrupted?",
+    "Art": "Watch a drawing video with one question: which line comes first, and why that one?",
+    "Business": "Sit in on a call with one question: how long does the seller wait after naming the price?"
+   }
+  },
+  {
+   "t": "Engrave it, fifteen minutes a day",
+   "s": "Watch or listen until you can feel yourself doing it",
+   "claim": ["Before the explanation, before the attempt, soak in the skill done well. You are laying down a blueprint so sharp that every later try can be held up against it."],
+   "points": [
+    ["Timothy Gallwey was given the least promising beginner in the group. He hit forehands and said nothing, only drawing attention to feet, grip and rhythm. Within twenty minutes the learner had a surprisingly decent forehand.",["LB",17]],
+    ["Suzuki pupils listen to the same pieces daily, long before they can play them. When they do play, their ears already know what is wrong.",["LB",18]],
+    ["Watch closely enough to imagine the feeling of doing it. For thinking skills, re-create the decisions: replay the game move by move, give the great speech again.",["LB",18]],
+    ["Some writers retype great passages word for word. It is slow, and that is the point.",["LB",18]]
+   ],
+   "run": [
+    "Choose one short, excellent example.",
+    "Take it in twice, all the way through, without notes.",
+    "On the third pass, move, mouth or trace along with it.",
+    "Close it and run it in your head.",
+    "Same example every day for a week. Do not go hunting for new ones."
+   ],
+   "drill": "Fifteen-minute engraving",
+   "goal": 7,
+   "ana": "You know every word of songs you never tried to learn. That is engraving, and it works on useful things too.",
+   "hook": "You are starting something new, or your attempts have no picture to aim at.",
+   "lens": {
+    "Law": "Copy out one great paragraph of legal reasoning by hand, slowly, every day for a week.",
+    "Art": "Trace one master drawing daily, feeling where the line speeds up and slows down.",
+    "Business": "Listen to the same excellent pitch every morning until you could give it in their rhythm."
+   },
+   "daily": true
+  },
+  {
+   "t": "Take the skill apart",
+   "s": "From “they are just good” to four things you could practise",
+   "claim": ["“Good judgement” cannot be practised. The three or four small skills hiding inside it can. Keep splitting until every piece is something you could drill on its own."],
+   "points": [
+    ["The Oakland A’s decided that patience at bat was inborn and could only be bought. Yet their most patient hitter could be read as four separate habits: hit almost anything, know the pitches you can use, look for those, leave the rest.",["PP",60]],
+    ["Each could have been practised alone. The team treated a curriculum as a gift from God.",["PP",60]],
+    ["The best teachers often cannot name what they are doing. So film it, watch it many times, describe it, and test the description.",["PP",61]],
+    ["Without this work you end up with slogans, such as “have high expectations”, when people need steps.",["PP",61]]
+   ],
+   "run": [
+    "Name the thing you admire in five words or fewer.",
+    "Ask: what would I see on film when they do it?",
+    "List three to five separate actions.",
+    "For each, ask whether you could practise it alone. If not, split it again.",
+    "Start with the one the others depend on."
+   ],
+   "drill": "One sub-skill, alone",
+   "goal": 5,
+   "ana": "“He just has a feel for engines” usually means he listens, he smells the oil, and he owns the right spanner.",
+   "hook": "You catch yourself saying “it is a gift” about something you want.",
+   "lens": {
+    "Law": "“Thinks like a lawyer” may be: spots the missing fact, argues the other side first, defines terms early.",
+    "Art": "“Good sense of light” may be: groups shadows, keeps one lightest light, softens the turning edge.",
+    "Business": "“Natural with clients” may be: arrives with one question, repeats their words back, names the next step."
+   }
+  },
+  {
+   "t": "Steal specifics",
+   "s": "Not the vibe. The exact angle, pause or phrase",
+   "claim": ["An impression cannot be copied. A detail can. Leave every encounter with someone better than you holding one concrete thing you can use tomorrow."],
+   "points": [
+    ["Concrete means the angle of the elbow, the curve of the wrist, the exact length of the pause before the punch line.",["LB",20]],
+    ["Two questions do the job. What are the critical moves here? How do they do them differently from me?",["LB",21]],
+    ["Voice coach Linda Septien keeps fourteen ring binders of stolen ideas, some on cocktail napkins. One covers how to handle a rowdy crowd. A joke works best.",["LB",19]],
+    ["The youngest in musical families is so often the most gifted. Part of the reason is years of watching older siblings and lifting what works.",["LB",20]]
+   ],
+   "run": [
+    "Keep a page in your notebook headed “Stolen”.",
+    "Put yourself and the expert side by side, on paper or on video.",
+    "Write one difference you can measure.",
+    "Use it in your next rep.",
+    "Credit the source. In writing and in business, borrow the method and never the words."
+   ],
+   "drill": "One stolen detail",
+   "goal": 5,
+   "ana": "The burglar who breaks in and admires the general atmosphere goes home with nothing.",
+   "hook": "You feel inspired and your own work looks exactly the same.",
+   "lens": {
+    "Law": "Count how many words your favourite judge takes to state the issue. Match it.",
+    "Art": "Measure how much of the page they leave empty.",
+    "Business": "Note the exact sentence they use to ask for the order."
+   }
+  },
+  {
+   "t": "Walk this way, exactly",
+   "s": "Copy first. Your own style can wait a fortnight",
+   "claim": ["Adults add their own twist too early. The twist breaks the method, and then we blame the method. For the first stretch, imitate it exactly. It frees you from deciding and lets you feel it work."],
+   "points": [
+    ["Rosie watched her coach teach her class and analysed it brilliantly. Next day she used signals of her own invention, and the class could not read them. She understood the model and still changed it.",["PP",89]],
+    ["Nobody expects a new doctor to express themselves while placing a central line. Give soft skills the same respect.",["PP",90]],
+    ["Copy the closest model you can find. Proof from an old oven like yours beats proof from a palace kitchen.",["PP",85]],
+    ["If the whole thing is too much, play Copy Cat. They do a bit, you do that bit, and you swap until it sticks.",["PP",91]]
+   ],
+   "run": [
+    "Choose one small thing the model does.",
+    "Do it the same way, down to the odd parts.",
+    "Do it five times before you change anything.",
+    "Then change one thing, on purpose, and compare."
+   ],
+   "drill": "Exact copy",
+   "goal": 5,
+   "ana": "Every teenager who formed a band to be original spent the first year playing somebody else’s song badly.",
+   "hook": "You tried their method “your way” and it did not work.",
+   "lens": {
+    "Law": "Write one answer in the exact skeleton of a model answer, heading by heading.",
+    "Art": "Copy a drawing line for line before you make a version of it.",
+    "Business": "Use the proven script word for word for ten calls. Then edit."
+   }
+  },
+  {
+   "t": "Ask to see the messy middle",
+   "s": "Study the path, not only the result",
+   "claim": ["Finished work hides how it was made, and that makes it look like magic. Look for drafts, first attempts and early days. That is where the usable instructions are."],
+   "points": [
+    ["A film of a perfect class shows the result and not the route. A better film shows the first day, then the same class a month later, still unfinished.",["PP",93]],
+    ["A new hire who sees only relaxed meetings with old clients may copy the jokes and offend a new one.",["PP",93]],
+    ["A great coach says one word and a player adjusts. Copy only the one word and nothing happens, because you missed the months that gave it meaning.",["PP",92]],
+    ["The Brontës filled tiny homemade books with thousands of pages as children. The early stories were not very good. That is the encouraging part.",["LB",35]]
+   ],
+   "run": [
+    "Find an early draft, a sketchbook page or a first version by someone you admire.",
+    "Put it beside the finished one.",
+    "List three changes between them.",
+    "Ask of your own draft: which of these three does it need?"
+   ],
+   "drill": "Draft beside final",
+   "goal": 3,
+   "ana": "Swans look serene because nobody films from underneath.",
+   "hook": "Someone’s finished work makes you want to give up.",
+   "lens": {
+    "Law": "Compare a trial judgment with the final appeal in the same case. Watch the reasoning tighten.",
+    "Art": "Look at preparatory studies, not only the painting on the museum wall.",
+    "Business": "Find the company’s first website. It will cheer you up enormously."
+   }
+  },
+  {
+   "t": "Choose a teacher with your eyes open",
+   "s": "Pick for progress, not for comfort",
+   "claim": ["Working alone, you judge yourself by a picture that is not reliable yet. A good teacher lends you theirs. The wrong one is charming, busy and leaves you where you were."],
+   "points": [
+    ["Avoid the courteous waiter, who keeps you comfortable and covers a lot quickly. Look for someone who watches closely, gets you doing things, and is honest enough to sting a little.",["LB",42]],
+    ["Look for short, clear directions. In a year of recordings John Wooden’s average remark lasted about four seconds.",["LB",44]],
+    ["Many fine performers teach badly. Ask their students how far they came and how much of it was the teacher.",["PK",161]],
+    ["Read reviews for progress, not for fun.",["PK",162]],
+    ["Change teachers as you change. If you have stopped improving, it is allowed.",["PK",162]]
+   ],
+   "table": {
+    "title": "Five checks before you commit",
+    "head": ["Check","A good sign"],
+    "rows": [
+     ["Can they do it?","Skilled enough to take you to your next level"],
+     ["Can they teach it?","Has students who started where you are now"],
+     ["What do students report?","Specific gains, not “so inspiring”"],
+     ["What happens between lessons?","They set exercises and tell you which errors to listen for"],
+     ["Do they love the fundamentals?","Will happily spend a session on your grip"]
+    ],
+    "ref": [["PK",161],["PK",162],["LB",44]]
+   },
+   "run": [
+    "Shortlist two.",
+    "Ask each: what would you have me practise this week?",
+    "Take one trial lesson.",
+    "Write what you could do afterwards that you could not do before.",
+    "Choose the one with the better answer. If it is a tie, Coyle says pick the older one."
+   ],
+   "drill": "Trial lesson, reviewed",
+   "goal": 2,
+   "ana": "A waiter asks whether everything is all right. A teacher already knows that it is not.",
+   "hook": "You are choosing a tutor or coach, or wondering whether to stay with one.",
+   "lens": {
+    "Law": "Pick the tutor who returns a marked page with three precise faults, not a smile and a B.",
+    "Art": "Pick the class where the teacher draws on your page.",
+    "Business": "Pick the mentor who asks to hear your last call before giving any advice."
+   }
+  }
+ ],
+ "boundary": {
+  "title": "Who should you copy?",
+  "intro": "Every kind of model you are likely to meet, and what each is good for.",
+  "head": ["The model","Copy them?","Why"],
+  "rows": [
+   [
+    "The top scorer, by results",
+    "Yes, first",
+    "Objective results beat every other signal.",
+    ["PK",121]
+   ],
+   [
+    "Someone one step ahead of you",
+    "Yes",
+    "You can picture yourself doing it, and that is what makes a model work.",
+    ["PP",86]
+   ],
+   [
+    "The one other experts call for hard cases",
+    "Yes",
+    "It is a strong sign where results cannot be measured.",
+    ["PK",121]
+   ],
+   [
+    "The most experienced",
+    "Check first",
+    "Years alone do not make an expert. Ask for results.",
+    ["PK",147]
+   ],
+   [
+    "The most famous",
+    "Check first",
+    "Many recognised experts are not expert performers.",
+    ["PK",120]
+   ],
+   [
+    "A brilliant performer who cannot explain",
+    "Watch, do not ask",
+    "They often do not know what they do. Film it and work it out.",
+    ["PP",61]
+   ],
+   [
+    "Whoever happens to be nearby",
+    "Careful",
+    "Without a chosen model you follow a default one. Most teachers teach as they were taught.",
+    ["PP",79]
+   ],
+   [
+    "Yourself on your best day",
+    "Yes",
+    "Go back to what already worked and repeat it on purpose.",
+    ["PP",50]
+   ]
+  ]
+ },
+ "challenge": [
+  ["You shadow a brilliant negotiator for a day and write “be calm and confident”. What went wrong?","You wrote an impression. Go back with one question and bring home one measurable detail, such as how long they waited after the offer.",["LB",20]],
+  ["You copy a method, adjust it to suit you, and it fails. Is the method bad?","You do not know yet. You have tested your version. Run theirs exactly, then judge it.",["PP",89]],
+  ["Your model is so good that you feel worse after watching. Keep watching?","Change the film. Find their early work, or someone one step ahead. A model you cannot picture yourself following is only entertainment.",["PP",93]]
+ ],
+ "caveats": ["The Picasso line is quoted in the book. Its true origin is uncertain and versions of it are credited to several people.","“Yourself on your best day” stretches Practice Perfect’s rule on bright spots. The rule is about practising strengths.","The two-week trial and “a fortnight” are my numbers."]
+}

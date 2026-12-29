@@ -1,0 +1,60 @@
+{
+ "name": "Talent and Practice",
+ "version": "2.0",
+ "date": "2026-12-29",
+ "fields": [
+  [
+   "Law",
+   "gavel"
+  ],
+  [
+   "Art",
+   "paint-brush"
+  ],
+  [
+   "Business",
+   "briefcase"
+  ]
+ ],
+ "modules": [
+  "modules/01-target.json",
+  "modules/02-models.json",
+  "modules/03-setup.json",
+  "modules/04-session.json",
+  "modules/05-feedback.json",
+  "modules/06-solo.json",
+  "modules/07-picture.json",
+  "modules/08-cues.json",
+  "modules/09-plateau.json",
+  "modules/10-habit.json",
+  "modules/11-pressure.json",
+  "modules/12-coach.json"
+ ],
+ "books": [
+  "books/01.json",
+  "books/02.json",
+  "books/03.json",
+  "books/04.json",
+  "books/05.json",
+  "books/06.json",
+  "books/07.json",
+  "books/08.json"
+ ],
+ "clashes": "clashes.json",
+ "people": "people.json",
+ "about": "about.json",
+ "changelog": [
+  [
+   "2.0",
+   "The main points of all eight books are now inside the app, by chapter. Every page number opens in the app, search covers all of it, and nothing links out to notes. Content moved to JSON files."
+  ],
+  [
+   "1.1",
+   "Install button and help for the home screen. Lighter icons."
+  ],
+  [
+   "1.0",
+   "First full version: twelve modules, 105 moves, practice log."
+  ]
+ ]
+}

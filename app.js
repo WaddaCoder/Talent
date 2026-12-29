@@ -1,14 +1,25 @@
-(()=>{
+(async()=>{
 const LADDER=[.9,1,1.1,1.25,1.4,1.6],main=document.getElementById('main');
+/* The browser can offer the install before the content has loaded, so listen first. */
+let ask=null,inst='',reInst=()=>{};
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();ask=e;reInst()});
+
+/* ---- content: data/manifest.json names every other file. The one-file build carries them inside as DATA ---- */
+async function load(){if(typeof DATA==='object')return DATA;
+ const g=async f=>{const r=await fetch('data/'+f);if(!r.ok)throw Error(f+' '+r.status);return r.json()},m=await g('manifest.json');
+ const [modules,books,clashes,people,about]=await Promise.all([Promise.all(m.modules.map(g)),Promise.all(m.books.map(g)),g(m.clashes),g(m.people),g(m.about)]);
+ return {manifest:m,modules,books,clashes,people,about}}
+let C;try{C=await load()}catch(e){main.innerHTML='<h1>The content did not load</h1><p>Check the connection, then try again. After one full visit the app also works offline.</p><button class="pill go" id="again">Try again</button>';document.getElementById('again').onclick=()=>location.reload();return}
+const MODULES=C.modules,BOOKS=C.books,CLASHES=C.clashes,PEOPLE=C.people,ABOUT=C.about,FIELDS=C.manifest.fields,VERSION=C.manifest.version;
+const M=Object.fromEntries(MODULES.map(m=>[m.id,m]));
 const get=(k,d)=>{try{const v=localStorage.getItem('tp_'+k);return v===null?d:JSON.parse(v)}catch(e){return d}};
 const set=(k,v)=>{try{localStorage.setItem('tp_'+k,JSON.stringify(v))}catch(e){}};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ic=(n,c='')=>`<span class="ic ${c}" aria-hidden="true">${ICONS[n]}</span>`;
 const book=id=>BOOKS.find(b=>b.id===id);
 const SHORT={TC:'Talent Code',LB:'Little Book',TO:'Overrated',PK:'Peak',PP:'Practice Perfect',CW:'Wooden',LC:'Language of Coaching',RE:'Road to Excellence'};
-function ref(r){if(!r)return '';const[b,p]=r,k=book(b);let u=k.led,where;
-  if(k.secs){u=k.secs[p]||u;where='ch. '+p}else{const h=k.pages.find(x=>p>=x[0]&&p<=x[1]);if(h)u=h[2];where='p. '+p}
-  return `<a class="ref" href="${N+u}" target="_blank" rel="noopener">${SHORT[b]}, ${where}</a>`}
+const at=(b,p)=>(b.unit==='ch'?'ch. ':'p. ')+p;
+const ref=r=>r?`<a class="ref" href="#p-${r[0]}-${r[1]}">${SHORT[r[0]]}, ${at(book(r[0]),r[1])}</a>`:'';
 const FN=FIELDS.map(f=>f[0]);
 let step=get('fs',innerWidth>=700?3:1),field=get('field','Law'),fork=get('fork','explore');
 if(!FN.includes(field))field='Law';
@@ -19,8 +30,9 @@ document.getElementById('dn').onclick=()=>size(step-1);document.getElementById('
 const MOVES=MODULES.flatMap(m=>M[m.id].rails.map((r,i)=>({k:m.id+'-'+(i+1),m,r,n:i+1})));
 const move=k=>MOVES.find(x=>x.k===k);
 const modNo=m=>MODULES.indexOf(m)+1;
-const daily=k=>DAILY.includes(k);
+const daily=k=>!!move(k)?.r.daily;
 const saved=()=>get('saved',[]).filter(move);
+const POINTS=BOOKS.flatMap(b=>b.chapters.flatMap((c,i)=>c.points.map(p=>({b,c,i,p}))));
 
 /* ---- dates: always the viewer's own day ---- */
 const day=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
@@ -50,7 +62,9 @@ const doBtn=k=>`<button class="pill go" data-drill="${k}">${daily(k)?'Track this
 const moveRow=x=>`<a class="row mv" href="#do-${x.k}">${ic(x.m.icon)}<span><b>${esc(x.r.hook)}</b><small>${esc(x.r.t)}</small></span></a>`;
 function modCard(m){return `<a class="card" href="#m-${m.id}"><span class="num">${modNo(m)}</span>${ic(m.icon,'big')}<span><b>${esc(m.title)}</b><small>${esc(m.sub)}</small></span></a>`}
 function week(dates){const did=new Set(dates);return `<div class="week" role="img" aria-label="Days practised in the last seven">${[6,5,4,3,2,1,0].map(i=>{const d=ago(i);return `<span class="${did.has(day(d))?'did ':''}${i?'':'now'}"><i></i>${i?d.toLocaleDateString(undefined,{weekday:'narrow'}):'Today'}</span>`}).join('')}</div>`}
-const searchBox=()=>`<input type="search" id="q" placeholder="Search moves, books, clashes" aria-label="Search" autocomplete="off"><div id="res"></div>`;
+const searchBox=b=>`<input type="search" id="q" ${b?`data-in="${b.id}"`:''} placeholder="${b?'Search this book':'Search moves and all eight books'}" aria-label="Search" autocomplete="off"><div id="res"></div>`;
+/* ---- the way back: each history entry has a number, and pos keeps the scroll place and search it was left with ---- */
+let cur=history.state?.n??0;const pos={};history.replaceState({n:cur},'');
 
 /* ---- views ---- */
 function home(){const nx=live||lastNext(),units=[...new Set(MODULES.map(m=>m.unit))];
@@ -84,7 +98,7 @@ function rail(x,o){const{r,n,k}=x,on=o.has(n);return `<div class="rail" id="r-${
 const COMMON=['The order of the moves and the \u201cHow to run it\u201d steps are my arrangement of what is on the cited pages.','Analogies and the law, art and business lines are mine, not the books\u2019.'];
 function sources(S){const by={};const add=r=>{if(r)(by[r[0]]??=new Set()).add(r[1])};
  add(S.heroRef);S.rails.forEach(r=>{r.points.forEach(p=>add(p[1]));(r.table?.ref||[]).forEach(add)});S.boundary.rows.forEach(r=>add(r[3]));S.challenge.forEach(c=>add(c[2]));
- return [...BOOKS.filter(b=>by[b.id]).map(b=>{const p=[...by[b.id]].sort((a,c)=>a-c);return `${b.author}. ${b.title} (${b.year}). ${b.secs?'Chapters':'File pages'} ${p.join(', ')}.`}),...(S.extra||[])]}
+ return [...BOOKS.filter(b=>by[b.id]).map(b=>{const p=[...by[b.id]].sort((a,c)=>a-c);return `${b.author}. ${b.title} (${b.year}). ${b.unit==='ch'?'Chapters':'File pages'} ${p.join(', ')}.`}),...(S.extra||[])]}
 function forkHTML(m){const S=M[m.id],i=MODULES.indexOf(m),nx=[MODULES[(i+1)%12],MODULES[(i+5)%12]];return `<h3>Where next?</h3><p class="mute">Nothing will quiz you unless you ask.</p><div class="tools"><button class="pill ${fork==='explore'?'on':''}" data-fork="explore" aria-pressed="${fork==='explore'}">Keep exploring</button><button class="pill ${fork==='spar'?'on':''}" data-fork="spar" aria-pressed="${fork==='spar'}">Spar on this</button></div>${fork==='spar'?S.challenge.map(([q,a,r],i)=>`<div class="q"><p>${esc(q)}</p><button class="pill" data-line="${i}">Show the line</button><div class="ans" id="ans-${i}" hidden>${esc(a)} ${ref(r)}</div></div>`).join(''):`<div class="tools">${nx.map(x=>`<a class="pill" href="#m-${x.id}">${ic(x.icon)}${esc(x.title)}</a>`).join('')}</div>`}`}
 function module(m){const o=openSet(m.id),S=M[m.id];let g=0;
  return `<p><a class="ref" href="#home">All modules</a></p><div class="hero"><div class="mh">${ic(m.icon,'huge')}<div><small>Module ${modNo(m)}</small><h1>${esc(m.title)}</h1><span class="mute">${esc(m.sub)}</span></div></div><q>${esc(S.hero)}</q><small>${esc(S.heroBy)}. ${ref(S.heroRef)}</small></div>
@@ -93,7 +107,7 @@ function module(m){const o=openSet(m.id),S=M[m.id];let g=0;
  ${MOVES.filter(x=>x.m===m).map((x,i)=>(S.groups[g]&&S.groups[g][0]===i?`<div class="grp">${esc(S.groups[g++][1])}</div>`:'')+rail(x,o)).join('')}
  <div class="sec"><h3>${esc(S.boundary.title)}</h3><p class="mute">${esc(S.boundary.intro)}</p><p class="mute"><b>${esc(S.boundary.head[1])}</b></p>${S.boundary.rows.map(r=>`<div class="q"><b>${esc(r[0])}</b><span class="chip ${/^Yes/.test(r[1])?'ready':/^(Hardly|No)/.test(r[1])?'outline':'warn'}">${esc(r[1])}</span><p>${esc(r[2].trim())} ${ref(r[3])}</p></div>`).join('')}</div>
  <div class="fork" id="fork" data-mod="${m.id}">${forkHTML(m)}</div>
- <details><summary>Sources and further reading</summary>${ul(sources(S))}</details><details><summary>Honest caveats</summary>${ul([...COMMON,...S.caveats,'Written from the ledgers, which are condensed notes. For exact wording go to the cited page.'])}</details>`}
+ <details><summary>Sources and further reading</summary>${ul(sources(S))}</details><details><summary>Honest caveats</summary>${ul([...COMMON,...S.caveats,'The book points are condensed notes in my own words. For exact wording go to the cited page in the book.'])}</details>`}
 
 function advice(){const n=live.reps.length,r=live.reps.slice(-10),h=r.reduce((a,b)=>a+b,0);let run=0;for(let i=n-1;i>=0&&live.reps[i];i--)run++;
  let z=null,t;
@@ -137,21 +151,32 @@ function restore(t){let d;try{d=JSON.parse(t)}catch(e){return 'That text is not 
  return `Added ${n} ${n===1?'session':'sessions'}. Nothing already here was removed.`}
 
 const H=[178,140,166,150,158,188,170,182];
-function books(){return `<h1>Books</h1><p class="mute">Eight books, read page by page. Tap a spine.</p><div class="shelf">${BOOKS.map((b,i)=>`<a href="#b-${b.id}" data-book="${b.id}" style="background:${b.spine};height:${Math.round(H[i]/1.9)}%" aria-label="${esc(b.title)}">${esc(b.id==='CW'?'Coach Wooden':b.title.replace(/^The /,''))}</a>`).join('')}</div>
- ${BOOKS.map(b=>`<details id="b-${b.id}"><summary>${esc(b.title)}</summary><p class="mute">${esc(b.author)}, ${esc(b.year)}. ${esc(b.read)} in the ledger.</p><p>${esc(b.core)}</p><p><b>Take from it:</b> ${esc(b.take)}</p><a class="ref" href="${N+b.led}" target="_blank" rel="noopener">Open the ledger</a></details>`).join('')}
- <h2>People worth copying</h2><div class="two">${PEOPLE.map(p=>`<div class="row" style="margin:0"><b>${esc(p[0])}</b><p style="margin:4px 0">${esc(p[1])}</p>${ref(p[2])}</div>`).join('')}</div>`}
+function books(){return `<h1>Books</h1><p class="mute">Eight books, ${POINTS.length.toLocaleString('en')} main points, chapter by chapter. All of it is in the app.</p>${searchBox()}<div id="mods"><div class="shelf">${BOOKS.map((b,i)=>`<a href="#b-${b.id}" style="background:${b.spine};height:${Math.round(H[i]/1.9)}%" aria-label="${esc(b.title)}">${esc(b.id==='CW'?'Coach Wooden':b.title.replace(/^The /,''))}</a>`).join('')}</div>
+ <div class="grid">${BOOKS.map(b=>`<a class="card" href="#b-${b.id}"><span class="spine" style="background:${b.spine}"></span><span><b>${esc(b.title)}</b><small>${esc(b.author)}, ${esc(b.year)}</small><small>${b.chapters.length} chapters, ${count(b)} points</small></span></a>`).join('')}</div>
+ <h2>People worth copying</h2><div class="two">${PEOPLE.map(p=>`<div class="row" style="margin:0"><b>${esc(p[0])}</b><p style="margin:4px 0">${esc(p[1])}</p>${ref(p[2])}</div>`).join('')}</div></div>`}
+const count=b=>b.chapters.reduce((n,c)=>n+c.points.length,0);
+const span=(b,c)=>b.unit==='ch'?'':`Pages ${c.from} to ${c.to}`;
+function bookPage(b){return `<p><a class="ref" href="#books">All books</a></p><div class="hero" style="border-left:6px solid ${b.spine}"><h1>${esc(b.title)}</h1><small>${esc(b.author)}, ${esc(b.year)}</small><p>${esc(b.core)}</p><p><b>Take from it:</b> ${esc(b.take)}</p></div>
+ ${searchBox(b)}<div id="mods"><h2>Chapters</h2>${b.chapters.map((c,i)=>`<a class="row" href="#c-${b.id}-${i+1}"><b>${esc(c.t)}</b><small>${esc(c.s)}</small><small>${[span(b,c),c.points.length+' points'].filter(Boolean).join(', ')}</small></a>`).join('')}
+ <p class="mute foot">Main points only, in condensed words. ${b.unit==='ch'?'Numbers are chapters, because this copy has no fixed pages.':'Page numbers are those of the PDF file, which can differ from the printed ones.'}</p></div>`}
+/* Every place in the app that cites a page, so a point can lead back to the moves that use it. */
+const USED={};{const add=(r,h,t)=>{if(!r)return;const u=USED[r.join('-')]??=[];if(!u.some(x=>x[0]===h))u.push([h,t])};
+ MOVES.forEach(x=>{x.r.points.forEach(p=>add(p[1],'#do-'+x.k,x.r.t));(x.r.table?.ref||[]).forEach(q=>add(q,'#r-'+x.k,x.r.t))});
+ CLASHES.forEach((c,i)=>[c.a[2],c.b[2],c.useRef].forEach(q=>add(q,'#clash-'+i,c.t)))}
+function chapter(b,i,p){const c=b.chapters[i],q=b.chapters[i-1],n=b.chapters[i+1],pages=[...new Set(c.points.map(x=>x[0]))],bb=p&&cur>0?'<button class="pill" data-back>Back to where you were</button>':'';
+ return `<p class="tools crumb">${b.unit==='ch'?bb:''}<a class="ref" href="#b-${b.id}">${esc(b.title)}</a></p><h1>${esc(c.t)}</h1><p class="mute">${esc(c.s)}</p>
+ ${pages.map(g=>{const u=USED[b.id+'-'+g]||[];return `<section class="pg ${g===p&&b.unit!=='ch'?'hit':''}" id="p-${b.id}-${g}"><span class="label">${b.unit==='ch'?'Chapter '+g:'Page '+g}</span><ul>${c.points.filter(x=>x[0]===g).map(x=>`<li>${esc(x[1])}</li>`).join('')}</ul>${u.length?`<p class="used"><small>Used in</small>${u.map(x=>`<a class="ref" href="${x[0]}">${esc(x[1])}</a>`).join('')}</p>`:''}${g===p&&b.unit!=='ch'?bb:''}</section>`}).join('')}
+ <div class="pn">${q?`<a class="row" href="#c-${b.id}-${i}"><small>Before this</small><b>${esc(q.t)}</b></a>`:'<span></span>'}${n?`<a class="row" href="#c-${b.id}-${i+2}"><small>After this</small><b>${esc(n.t)}</b></a>`:'<span></span>'}</div>`}
 function clashes(){return `<h1>Clashes</h1><p class="mute">Six places where the books disagree, and what to do about it.</p>${CLASHES.map((c,i)=>`<div class="sec" id="clash-${i}"><h3>${esc(c.t)}</h3><div class="two">${[c.a,c.b].map(s=>`<div class="side"><b>${esc(s[0])}</b><p style="margin:4px 0">${esc(s[1])}</p>${ref(s[2])}</div>`).join('')}</div><div class="call ana"><b>What I would do</b><span class="tag">my gloss</span><br>${esc(c.use)} ${c.useRef?ref(c.useRef):''}</div></div>`).join('')}`}
 function about(){return `<p><a class="ref" href="#home">All modules</a></p><h1>About this app</h1><p class="mute">Version ${VERSION}. ${MODULES.length} modules, ${MOVES.length} moves.</p><div id="ibox" data-full="1">${installHTML(true)}</div>${ABOUT.map(c=>`<div class="row"><b>${esc(c[0])}</b><p style="margin:4px 0">${esc(c[1])}</p></div>`).join('')}`}
 
 /* ---- install ---- */
-let ask=null,inst='';
 const alone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
 const WHERE='Look for \u201cTalent\u201d on the home screen. If it is not there, swipe up to all apps and search for Talent, then hold the icon and drag it out.';
 function installHTML(full){if(alone())return '';if(!full&&!ask&&!inst)return '';
  return `<div class="sec"><h3>Put it on your phone</h3><p id="inst" aria-live="polite">${esc(inst||(ask?'One tap adds Talent to your phone. It then opens like any other app and works offline.':'Open this page in Chrome, then use the menu and choose Add to home screen. If Chrome is ready, an Install button appears here.'))}</p>${ask?'<div class="tools"><button class="pill go" data-install>Install Talent</button></div>':''}
  ${full?`<details><summary>Installed, but no icon</summary><ul><li>Search your apps for Talent. Some phones put new apps there and not on the home screen.</li><li>Xiaomi, Redmi and Poco: Settings, Apps, Chrome, Other permissions, allow Home screen shortcuts. Some other makers have the same switch.</li><li>Samsung: Settings, Home screen, turn off Lock home screen layout.</li><li>Opened from inside another app? Use its menu to open the page in Chrome first. Private tabs cannot install.</li></ul></details>`:'<p><a class="ref" href="#about">No icon after installing?</a></p>'}</div>`}
-const reInst=()=>{const b=document.getElementById('ibox');if(b)b.innerHTML=installHTML(b.dataset.full==='1')};
-addEventListener('beforeinstallprompt',e=>{e.preventDefault();ask=e;reInst()});
+reInst=()=>{const b=document.getElementById('ibox');if(b)b.innerHTML=installHTML(b.dataset.full==='1')};
 addEventListener('appinstalled',()=>{ask=null;inst='Your browser reports that Talent is installed. '+WHERE;reInst()});
 async function install(){const p=ask;if(!p)return;ask=null;try{await p.prompt();const c=await p.userChoice;
   if(c.outcome!=='accepted')inst='Not installed. You can still do it from the browser menu.';
@@ -163,39 +188,56 @@ const INDEX=[];
 MODULES.forEach(m=>INDEX.push(['Module',m.title,m.sub,'#m-'+m.id,m.when+' '+m.tags]));
 MOVES.forEach(({r,k,m})=>INDEX.push(['Move in '+m.title,r.t,r.hook,'#do-'+k,[m.tags,r.s,r.drill,r.claim,r.points.map(p=>p[0]),r.run,r.ana,Object.values(r.lens),(r.table?.rows||[])].flat(3).join(' ')]));
 BOOKS.forEach(b=>INDEX.push(['Book',b.title,b.author,'#b-'+b.id,b.core+' '+b.take]));
-PEOPLE.forEach(p=>INDEX.push(['Person',p[0],p[1],'#books','']));
+PEOPLE.forEach(p=>INDEX.push(['Person',p[0],p[1],'#p-'+p[2].join('-'),'']));
 CLASHES.forEach((c,i)=>INDEX.push(['Clash',c.t,c.a[0]+' and '+c.b[0],'#clash-'+i,c.a[1]+' '+c.b[1]+' '+c.use]));
-const flat=s=>s.toLowerCase().replace(/[\u2018\u2019]/g,"'").normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const flat=s=>s.toLowerCase().replace(/[\u2018\u2019]/g,"'").replace(/[\u201c\u201d]/g,'"').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 INDEX.forEach(x=>{x.t=flat(x[1]);x.h=flat(x[1]+' '+x[2]);x.a=flat(x.slice(1).join(' '))});
-function search(q){const res=document.getElementById('res'),mods=document.getElementById('mods');q=flat(q.trim());const on=q.length>1;mods.hidden=on;
+POINTS.forEach(x=>{x.f=flat(x.p[1]);x.w=flat(x.b.title+' '+x.b.author+' '+x.c.t+' '+x.c.s)});
+let more={};
+const re=ws=>new RegExp(ws.map(w=>w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&').replace(/'/g,"['\u2018\u2019]")).join('|'),'gi');
+const mark=(s,ws)=>esc(s.replace(re(ws),m=>'\u0001'+m+'\u0002')).replace(/\u0001/g,'<mark>').replace(/\u0002/g,'</mark>');
+function search(raw){const res=document.getElementById('res'),mods=document.getElementById('mods'),only=document.getElementById('q').dataset.in,q=flat(raw.trim()),on=q.length>1;mods.hidden=on;
  if(!on){res.innerHTML='';return}
- const ws=q.split(/\s+/),every=s=>ws.every(w=>s.includes(w)),hit=INDEX.filter(x=>every(x.a)).map(x=>[every(x.t)?0:every(x.h)?1:2,x]).sort((a,b)=>a[0]-b[0]);
- res.innerHTML=`<p class="mute">${hit.length?hit.length+' found'+(hit.length>30?', best 30 shown':''):'Nothing found. Try one plain word, such as slow, exam or nervous.'}</p>`+hit.slice(0,30).map(([,x])=>`<a class="row" href="${x[3]}"><small>${esc(x[0])}</small><b>${esc(x[1])}</b><small>${esc(x[2])}</small></a>`).join('')}
+ const ws=q.split(/\s+/),every=s=>ws.every(w=>s.includes(w));
+ const hit=only?[]:INDEX.filter(x=>every(x.a)).map(x=>[every(x.t)?0:every(x.h)?1:2,x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+ const pts=POINTS.filter(x=>(!only||x.b.id===only)&&ws.some(w=>x.f.includes(w))&&every(x.f+' '+x.w)).map(x=>[every(x.f)?0:1,x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+ const part=(k,name,list,n,row)=>list.length?`<h2>${name}</h2><p class="mute">${list.length} found</p>${list.slice(0,more[k]?list.length:n).map(row).join('')}${!more[k]&&list.length>n?`<button class="pill" data-more="${k}">Show all ${list.length}</button>`:''}`:'';
+ const A=part('app','In the app',hit,8,x=>`<a class="row" href="${x[3]}"><small>${esc(x[0])}</small><b>${esc(x[1])}</b><small>${esc(x[2])}</small></a>`),
+  B=part('bk',only?'In this book':'In the books',pts,20,x=>`<a class="row" href="#p-${x.b.id}-${x.p[0]}"><small>${esc(SHORT[x.b.id])}, ${at(x.b,x.p[0])}</small><span>${mark(x.p[1],ws)}</span></a>`);
+ res.innerHTML=(location.hash==='#books'?B+A:A+B)
+  ||'<p class="mute">Nothing found. Try one plain word, such as slow, exam or nervous.</p>'}
 
 /* ---- routing ---- */
-function draw(keepY){const h=location.hash.slice(1)||'home';let tab='home',html,at=null,x;
+function draw(keepY,was){const h=location.hash.slice(1)||'home';let tab='home',html,at=null,x,y;
  if(h==='practice'){tab='practice';html=practice()}
  else if(h==='now'||/^now-/.test(h)){tab='now';const id=h.slice(4);at=MODULES.some(m=>m.id===id)?h:null;html=now(at&&id)}
  else if(/^do-/.test(h)&&(x=move(h.slice(3)))){tab='now';html=card(x.k)}
- else if(h==='books'||/^b-/.test(h)){tab='books';html=books();at=h==='books'?null:h}
+ else if((x=/^b-(\w+)$/.exec(h))&&book(x[1])){tab='books';html=bookPage(book(x[1]))}
+ else if((x=/^c-(\w+)-(\d+)$/.exec(h))&&book(x[1])?.chapters[x[2]-1]){tab='books';html=chapter(book(x[1]),x[2]-1)}
+ else if((x=/^p-(\w+)-(\d+)$/.exec(h))&&(y=POINTS.find(z=>z.b.id===x[1]&&z.p[0]===+x[2]))){tab='books';html=chapter(y.b,y.i,+x[2]);at=y.b.unit==='ch'?null:h}
+ else if(h==='books'){tab='books';html=books()}
  else if(h==='clashes'||/^clash-/.test(h)){tab='clashes';html=clashes();at=h==='clashes'?null:h}
  else if(h==='about')html=about();
  else if(/^r-/.test(h)&&(x=move(h.slice(2)))){const o=openSet(x.m.id);o.add(x.n);set('open_'+x.m.id,[...o]);html=module(x.m);at=h}
  else{const m=/^m-/.test(h)&&MODULES.find(x=>'m-'+x.id===h);html=m?module(m):home()}
  main.innerHTML=html;document.querySelectorAll('nav a').forEach(a=>a.dataset.tab===tab?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
- const el=at&&document.getElementById(at);if(el){if(el.tagName==='DETAILS')el.open=true;el.scrollIntoView()}else if(!keepY)scrollTo(0,0)}
+ const el=at&&document.getElementById(at);if(el){if(el.tagName==='DETAILS')el.open=true;el.scrollIntoView()}else if(!keepY)scrollTo(0,0);
+ if(was){const i=document.getElementById('q');if(i&&was.q){i.value=was.q;more=was.more;search(was.q)}scrollTo(0,was.y)}}
 const go=h=>{if(location.hash==='#'+h)draw();else location.hash=h};
-addEventListener('hashchange',()=>draw());
+addEventListener('hashchange',()=>{const n=history.state?.n;let was;if(n===undefined){cur++;delete pos[cur];more={};history.replaceState({n:cur},'')}else{cur=n;was=pos[n]}draw(false,was)});
 addEventListener('scroll',()=>document.body.classList.toggle('small',scrollY>60),{passive:true});
 const curMod=()=>document.getElementById('fork')?.dataset.mod;
 function saveOpen(){set('open_'+curMod(),[...document.querySelectorAll('.rh[aria-expanded=true]')].map(b=>+b.dataset.rail))}
 function toggle(b,on){b.setAttribute('aria-expanded',on);document.getElementById(b.getAttribute('aria-controls')).hidden=!on}
 main.addEventListener('toggle',e=>{const id=e.target.dataset?.now;if(!id)return;if(e.target.open)set('now',id);else if(get('now','')===id)set('now','')},true);
-main.addEventListener('input',e=>{const t=e.target;if(t.id==='q')search(t.value);
+main.addEventListener('input',e=>{const t=e.target;if(t.id==='q'){more={};search(t.value)}
  else if(t.id==='nx'){live.next=t.value;keep()}
  else if(/^f-/.test(t.id)){form[t.id.slice(2)]=t.value;if(t.id==='f-k'){document.getElementById('how').href='#do-'+t.value}set('form',form)}});
-main.addEventListener('click',e=>{const b=e.target.closest('button,[data-book]');if(!b)return;const d=b.dataset,$=i=>document.getElementById(i);
- if(d.book){e.preventDefault();const x=$('b-'+d.book);x.open=true;x.scrollIntoView()}
+addEventListener('click',e=>{if(e.target.closest?.('a[href^="#"],[data-back],[data-drill]'))pos[cur]={y:scrollY,q:document.getElementById('q')?.value||'',more}},true);
+main.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;const d=b.dataset,$=i=>document.getElementById(i);
+ if('back'in d)history.back();
+ else if(d.more){more[d.more]=1;search($('q').value)}
  else if(d.rail){toggle(b,b.getAttribute('aria-expanded')!=='true');saveOpen()}
  else if(d.all){document.querySelectorAll('.rh').forEach(x=>toggle(x,d.all==='1'));saveOpen()}
  else if(d.field){field=d.field;set('field',field);document.querySelectorAll('[data-field]').forEach(x=>{const on=x.dataset.field===field;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)});document.querySelectorAll('[data-fn]').forEach(x=>x.textContent=field);document.querySelectorAll('[data-fl]').forEach(x=>x.textContent=move(x.dataset.fl).r.lens[field])}
