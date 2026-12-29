@@ -1,6 +1,6 @@
 # Talent and Practice
 
-Version 1.0. A phone-first reference and practice log: twelve modules, one card per move, drawn from notes on eight books about talent and practice. It works offline after the first visit and can be added to a home screen.
+Version 1.1. A phone-first reference and practice log: twelve modules, one card per move, drawn from notes on eight books about talent and practice. It works offline after the first visit and can be added to a home screen.
 
 Everything runs in the browser. There is no account and no server, and the practice log stays on the device.
 

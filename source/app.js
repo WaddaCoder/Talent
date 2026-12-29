@@ -57,7 +57,7 @@ function home(){const nx=live||lastNext(),units=[...new Set(MODULES.map(m=>m.uni
  return `<div class="hero next"><div><small>${live?'In progress':'First up'}</small><strong>${esc(nx.chunk||'Choose your first chunk')}</strong><small>${esc(nx.skill)}</small></div><a class="pill go" href="#practice">${live?'Carry on':'Start practice'}</a>${week(allDays())}</div>
  <a class="find" href="#now">${ic('compass','big')}<span><b>What is going on right now?</b><small>Tap your situation, get the steps</small></span></a>
  ${searchBox()}
- <div id="mods">${units.map(u=>`<h2>${u}</h2><div class="grid">${MODULES.filter(m=>m.unit===u).map(modCard).join('')}</div>`).join('')}<p class="mute foot"><a class="ref" href="#about">About this app</a></p></div>`}
+ <div id="mods">${units.map(u=>`<h2>${u}</h2><div class="grid">${MODULES.filter(m=>m.unit===u).map(modCard).join('')}</div>`).join('')}<div id="ibox">${installHTML(false)}</div><p class="mute foot"><a class="ref" href="#about">About this app</a></p></div>`}
 
 function now(at){const s=saved(),open=at||get('now','');
  return `<h1>What is going on right now?</h1><p class="mute">Tap the line that sounds like today. ${MOVES.length} cards, each with steps you can start on.</p>${fieldBar()}${searchBox()}
@@ -141,7 +141,22 @@ function books(){return `<h1>Books</h1><p class="mute">Eight books, read page by
  ${BOOKS.map(b=>`<details id="b-${b.id}"><summary>${esc(b.title)}</summary><p class="mute">${esc(b.author)}, ${esc(b.year)}. ${esc(b.read)} in the ledger.</p><p>${esc(b.core)}</p><p><b>Take from it:</b> ${esc(b.take)}</p><a class="ref" href="${N+b.led}" target="_blank" rel="noopener">Open the ledger</a></details>`).join('')}
  <h2>People worth copying</h2><div class="two">${PEOPLE.map(p=>`<div class="row" style="margin:0"><b>${esc(p[0])}</b><p style="margin:4px 0">${esc(p[1])}</p>${ref(p[2])}</div>`).join('')}</div>`}
 function clashes(){return `<h1>Clashes</h1><p class="mute">Six places where the books disagree, and what to do about it.</p>${CLASHES.map((c,i)=>`<div class="sec" id="clash-${i}"><h3>${esc(c.t)}</h3><div class="two">${[c.a,c.b].map(s=>`<div class="side"><b>${esc(s[0])}</b><p style="margin:4px 0">${esc(s[1])}</p>${ref(s[2])}</div>`).join('')}</div><div class="call ana"><b>What I would do</b><span class="tag">my gloss</span><br>${esc(c.use)} ${c.useRef?ref(c.useRef):''}</div></div>`).join('')}`}
-function about(){return `<p><a class="ref" href="#home">All modules</a></p><h1>About this app</h1><p class="mute">Version ${VERSION}. ${MODULES.length} modules, ${MOVES.length} moves.</p>${ABOUT.map(c=>`<div class="row"><b>${esc(c[0])}</b><p style="margin:4px 0">${esc(c[1])}</p></div>`).join('')}`}
+function about(){return `<p><a class="ref" href="#home">All modules</a></p><h1>About this app</h1><p class="mute">Version ${VERSION}. ${MODULES.length} modules, ${MOVES.length} moves.</p><div id="ibox" data-full="1">${installHTML(true)}</div>${ABOUT.map(c=>`<div class="row"><b>${esc(c[0])}</b><p style="margin:4px 0">${esc(c[1])}</p></div>`).join('')}`}
+
+/* ---- install ---- */
+let ask=null,inst='';
+const alone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+const WHERE='Look for \u201cTalent\u201d on the home screen. If it is not there, swipe up to all apps and search for Talent, then hold the icon and drag it out.';
+function installHTML(full){if(alone())return '';if(!full&&!ask&&!inst)return '';
+ return `<div class="sec"><h3>Put it on your phone</h3><p id="inst" aria-live="polite">${esc(inst||(ask?'One tap adds Talent to your phone. It then opens like any other app and works offline.':'Open this page in Chrome, then use the menu and choose Add to home screen. If Chrome is ready, an Install button appears here.'))}</p>${ask?'<div class="tools"><button class="pill go" data-install>Install Talent</button></div>':''}
+ ${full?`<details><summary>Installed, but no icon</summary><ul><li>Search your apps for Talent. Some phones put new apps there and not on the home screen.</li><li>Xiaomi, Redmi and Poco: Settings, Apps, Chrome, Other permissions, allow Home screen shortcuts. Some other makers have the same switch.</li><li>Samsung: Settings, Home screen, turn off Lock home screen layout.</li><li>Opened from inside another app? Use its menu to open the page in Chrome first. Private tabs cannot install.</li></ul></details>`:'<p><a class="ref" href="#about">No icon after installing?</a></p>'}</div>`}
+const reInst=()=>{const b=document.getElementById('ibox');if(b)b.innerHTML=installHTML(b.dataset.full==='1')};
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();ask=e;reInst()});
+addEventListener('appinstalled',()=>{ask=null;inst='Your browser reports that Talent is installed. '+WHERE;reInst()});
+async function install(){const p=ask;if(!p)return;ask=null;try{await p.prompt();const c=await p.userChoice;
+  if(c.outcome!=='accepted')inst='Not installed. You can still do it from the browser menu.';
+  else if(!/reports/.test(inst)){inst='Installing. This can take a minute, and needs the internet.';setTimeout(()=>{if(/^Installing/.test(inst)){inst='Your browser has not confirmed the install. '+WHERE;reInst()}},60000)}}
+ catch(e){inst='The browser refused to install: '+e.message}reInst()}
 
 /* ---- search ---- */
 const INDEX=[];
@@ -188,6 +203,7 @@ main.addEventListener('click',e=>{const b=e.target.closest('button,[data-book]')
  else if(d.fork){fork=d.fork;set('fork',fork);$('fork').innerHTML=forkHTML(MODULES.find(m=>m.id===curMod()));$('fork').querySelector('.on').focus({preventScroll:true})}
  else if(d.line){$('ans-'+d.line).hidden=false;b.hidden=true}
  else if(d.drill){const x=move(d.drill);if(daily(x.k)){const t=ticks();if(!t.some(y=>y.k===x.k))set('daily',[...t,{k:x.k,days:[]}])}else if(!live){form={...form,k:x.k,goal:x.r.goal};set('form',form)}go('practice')}
+ else if('install'in d)install();
  else if('start'in d){form={skill:$('f-skill').value.trim(),chunk:$('f-chunk').value.trim(),k:$('f-k').value,goal:+$('f-goal').value};live={...form,reps:[],next:''};set('form',null);keep();draw()}
  else if(d.rep){live.reps.push(+d.rep);keep();draw(true);main.querySelector(`[data-rep="${d.rep}"]`).focus({preventScroll:true})}
  else if('undo'in d){live.reps.pop();keep();draw(true)}

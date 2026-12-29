@@ -1,4 +1,4 @@
-const VERSION='1.0';
+const VERSION='1.1';
 const N='https://app.notion.com/p/';
 const BOOKS=[
 {id:'TC',title:'The Talent Code',author:'Daniel Coyle',year:'2009',spine:'#7A2E2A',led:'445bf7fa20a6816fba9cd949a8eeb271',core:'Skill grows when you work at the edge of what you can do, notice each error and fix it on the spot.',take:'The three rules of deep practice: chunk it, repeat it, learn to feel it.',pages:[[84,104,'445bf7fa20a6815ca3cdfe6045f7576c'],[167,186,'445bf7fa20a681b48ecdd52a7751b6b2'],[187,205,'445bf7fa20a681ea8af6c8a89551b95b']],read:'257 of 257 pages'},

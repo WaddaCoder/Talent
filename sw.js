@@ -1,5 +1,5 @@
 // Network first, so updates show at once; the saved copy is used offline.
-const CACHE='talent-practice-v1.0';
+const CACHE='talent-practice-v1.1';
 const FILES=["./","index.html","styles.css","data/core.js","data/modules.js","data/icons.js","figures.js","app.js","app.webmanifest","fonts/inter-latin-wght-normal.woff2","fonts/inter-latin-ext-wght-normal.woff2","fonts/cormorant-garamond-latin-wght-normal.woff2","fonts/cormorant-garamond-latin-ext-wght-normal.woff2","fonts/cormorant-garamond-latin-wght-italic.woff2","icons/icon-192.png","icons/icon-512.png","icons/apple-touch-icon.png"];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'no-cache'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{
