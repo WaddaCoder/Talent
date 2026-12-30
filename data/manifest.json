@@ -1,6 +1,6 @@
 {
  "name": "Talent and Practice",
- "version": "2.1",
+ "version": "2.2",
  "date": "2026-12-30",
  "fields": [
   [
@@ -44,6 +44,10 @@
  "people": "people.json",
  "about": "about.json",
  "changelog": [
+  [
+   "2.2",
+   "Book covers in the Books tab and on each book page."
+  ],
   [
    "2.1",
    "New colours: a white page, a yellow top card, and one bright colour for each of the four stages. New app icon to match."

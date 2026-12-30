@@ -81,7 +81,7 @@ textarea{width:100%;background:var(--bg);border:1px solid var(--line);border-rad
 .row p{margin:4px 0}.ref{display:inline-block}
 @media(max-width:380px){.fields{gap:6px}.fields .pill{padding:8px 11px}.fields .ic{margin-right:5px}}
 
-.spine{width:10px;flex:none;border-radius:3px;border-top:3px solid rgba(255,255,255,.28);align-self:stretch}.card .spine+span{flex:1}
+.cov{width:58px;height:87px;flex:none;object-fit:contain;object-position:top;filter:drop-shadow(0 0 1px rgba(38,32,46,.55)) drop-shadow(0 2px 3px rgba(38,32,46,.2))}.cov.big{width:96px;height:144px}.card .cov+span{flex:1}
 .pg{border-top:1px solid var(--line);padding:2px 0 10px}.pg .label{margin-top:10px}.pg.hit{border:1px solid #E5B800;background:#FFF4C7;border-radius:12px;padding:2px 14px 10px;margin:8px 0}.pg.hit+.pg{border-top:0}
 .used{display:flex;flex-wrap:wrap;gap:2px 14px;align-items:baseline}.used .ref{white-space:normal}
 mark{background:#FFE375;color:inherit;border-radius:3px;padding:0 1px}

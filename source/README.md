@@ -10,6 +10,7 @@ Everything runs in the browser. There is no account and no server, and the pract
 - `data/books/01.json` to `08.json`: the main points of each book, by chapter, each with its page
 - `data/modules/`: the twelve modules, one file each
 - `data/clashes.json`, `data/people.json`, `data/about.json`
+- `covers/`: a small picture of each book
 - `icons.js`: the icons in use
 - `app.js`, `figures.js`, `styles.css`: the app
 - `sw.js`: offline copy. Its cache name changes with every version
@@ -20,4 +21,4 @@ Everything runs in the browser. There is no account and no server, and the pract
 
 - Icons: Phosphor Icons 2.1.1, MIT licence, see `icons/LICENSE.txt`
 - Typefaces: Inter and Cormorant Garamond, SIL Open Font License, see `fonts/`
-- The book files hold main points only, paraphrased, with page references. They do not replace the books. The books belong to their authors and publishers.
+- The book files hold main points only, paraphrased, with page references. They do not replace the books. The books and their covers belong to their authors and publishers.

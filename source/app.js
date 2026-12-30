@@ -154,11 +154,13 @@ function restore(t){let d;try{d=JSON.parse(t)}catch(e){return 'That text is not 
 
 const H=[178,140,166,150,158,188,170,182];
 function books(){return `<h1>Books</h1><p class="mute">Eight books, ${POINTS.length.toLocaleString('en')} main points, chapter by chapter. All of it is in the app.</p>${searchBox()}<div id="mods"><div class="shelf">${BOOKS.map((b,i)=>`<a href="#b-${b.id}" style="background:${b.spine};height:${Math.round(H[i]/1.9)}%" aria-label="${esc(b.title)}">${esc(b.id==='CW'?'Coach Wooden':b.title.replace(/^The /,''))}</a>`).join('')}</div>
- <div class="grid">${BOOKS.map(b=>`<a class="card" href="#b-${b.id}"><span class="spine" style="background:${b.spine}"></span><span><b>${esc(b.title)}</b><small>${esc(b.author)}, ${esc(b.year)}</small><small>${b.chapters.length} chapters, ${count(b)} points</small></span></a>`).join('')}</div>
+ <div class="grid">${BOOKS.map(b=>`<a class="card" href="#b-${b.id}">${cover(b)}<span><b>${esc(b.title)}</b><small>${esc(b.author)}, ${esc(b.year)}</small><small>${b.chapters.length} chapters, ${count(b)} points</small></span></a>`).join('')}</div>
  <h2>People worth copying</h2><div class="two">${PEOPLE.map(p=>`<div class="row" style="margin:0"><b>${esc(p[0])}</b><p style="margin:4px 0">${esc(p[1])}</p>${ref(p[2])}</div>`).join('')}</div></div>`}
+/* the title always stands beside it, so the picture needs no words of its own */
+const cover=(b,big)=>`<img class="cov ${big?'big':''}" src="${b.cover}" alt="">`;
 const count=b=>b.chapters.reduce((n,c)=>n+c.points.length,0);
 const span=(b,c)=>b.unit==='ch'?'':`Pages ${c.from} to ${c.to}`;
-function bookPage(b){return `<p><a class="ref" href="#books">All books</a></p><div class="hero" style="border-left:6px solid ${b.spine}"><h1>${esc(b.title)}</h1><small>${esc(b.author)}, ${esc(b.year)}</small><p>${esc(b.core)}</p><p><b>Take from it:</b> ${esc(b.take)}</p></div>
+function bookPage(b){return `<p><a class="ref" href="#books">All books</a></p><div class="hero" style="border-left:6px solid ${b.spine}"><div class="mh">${cover(b,1)}<div><h1>${esc(b.title)}</h1><small>${esc(b.author)}, ${esc(b.year)}</small></div></div><p>${esc(b.core)}</p><p><b>Take from it:</b> ${esc(b.take)}</p></div>
  ${searchBox(b)}<div id="mods"><h2>Chapters</h2>${b.chapters.map((c,i)=>`<a class="row" href="#c-${b.id}-${i+1}"><b>${esc(c.t)}</b><small>${esc(c.s)}</small><small>${[span(b,c),c.points.length+' points'].filter(Boolean).join(', ')}</small></a>`).join('')}
  <p class="mute foot">Main points only, in condensed words. ${b.unit==='ch'?'Numbers are chapters, because this copy has no fixed pages.':'Page numbers are those of the PDF file, which can differ from the printed ones.'}</p></div>`}
 /* Every place in the app that cites a page, so a point can lead back to the moves that use it. */
