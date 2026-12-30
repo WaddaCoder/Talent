@@ -1,13 +1,13 @@
 # Talent and Practice
 
-Version __VERSION__. A phone-first reference and practice log: twelve modules, one card per move, drawn from eight books about talent and practice. The main points of each book are inside, by chapter, and searchable. Every page reference opens in the app. It works offline after the first visit and can be added to a home screen.
+Version __VERSION__. A phone-first reference and practice log: twelve modules, one card per move, drawn from ten books about talent and practice. The main points of each book are inside, by chapter, and searchable. Every page reference opens in the app. It works offline after the first visit and can be added to a home screen.
 
 Everything runs in the browser. There is no account and no server, and the practice log stays on the device.
 
 ## Files
 
 - `data/manifest.json`: version, changelog and the list of every other data file
-- `data/books/01.json` to `08.json`: the main points of each book, by chapter, each with its page
+- `data/books/01.json` to `10.json`: the main points of each book, by chapter, each with its page
 - `data/modules/`: the twelve modules, one file each
 - `data/clashes.json`, `data/people.json`, `data/about.json`
 - `covers/`: a small picture of each book

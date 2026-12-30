@@ -17,7 +17,7 @@ const set=(k,v)=>{try{localStorage.setItem('tp_'+k,JSON.stringify(v))}catch(e){}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ic=(n,c='')=>`<span class="ic ${c}" aria-hidden="true">${ICONS[n]}</span>`;
 const book=id=>BOOKS.find(b=>b.id===id);
-const SHORT={TC:'Talent Code',LB:'Little Book',TO:'Overrated',PK:'Peak',PP:'Practice Perfect',CW:'Wooden',LC:'Language of Coaching',RE:'Road to Excellence'};
+const SHORT={TC:'Talent Code',LB:'Little Book',TO:'Overrated',PK:'Peak',PP:'Practice Perfect',CW:'Wooden',LC:'Language of Coaching',RE:'Road to Excellence',GR:'Grit',AL:'Art of Learning'};
 const at=(b,p)=>(b.unit==='ch'?'ch. ':'p. ')+p;
 const ref=r=>r?`<a class="ref" href="#p-${r[0]}-${r[1]}">${SHORT[r[0]]}, ${at(book(r[0]),r[1])}</a>`:'';
 const FN=FIELDS.map(f=>f[0]);
@@ -64,7 +64,7 @@ const doBtn=k=>`<button class="pill go" data-drill="${k}">${daily(k)?'Track this
 const moveRow=x=>`<a class="row mv ${stage(x.m)}" href="#do-${x.k}">${ic(x.m.icon)}<span><b>${esc(x.r.hook)}</b><small>${esc(x.r.t)}</small></span></a>`;
 function modCard(m){return `<a class="card ${stage(m)}" href="#m-${m.id}"><span class="num">${modNo(m)}</span>${ic(m.icon,'big')}<span><b>${esc(m.title)}</b><small>${esc(m.sub)}</small></span></a>`}
 function week(dates){const did=new Set(dates);return `<div class="week" role="img" aria-label="Days practised in the last seven">${[6,5,4,3,2,1,0].map(i=>{const d=ago(i);return `<span class="${did.has(day(d))?'did ':''}${i?'':'now'}"><i></i>${i?d.toLocaleDateString(undefined,{weekday:'narrow'}):'Today'}</span>`}).join('')}</div>`}
-const searchBox=b=>`<input type="search" id="q" ${b?`data-in="${b.id}"`:''} placeholder="${b?'Search this book':'Search moves and all eight books'}" aria-label="Search" autocomplete="off"><div id="res"></div>`;
+const searchBox=b=>`<input type="search" id="q" ${b?`data-in="${b.id}"`:''} placeholder="${b?'Search this book':'Search moves and all the books'}" aria-label="Search" autocomplete="off"><div id="res"></div>`;
 /* ---- the way back: each history entry has a number, and pos keeps the scroll place and search it was left with ---- */
 let cur=history.state?.n??0;const pos={};history.replaceState({n:cur},'');
 
@@ -152,8 +152,8 @@ function restore(t){let d;try{d=JSON.parse(t)}catch(e){return 'That text is not 
  set('saved',[...new Set([...saved(),...(Array.isArray(d.saved)?d.saved:[]).filter(k=>typeof k==='string'&&move(k))])]);
  return `Added ${n} ${n===1?'session':'sessions'}. Nothing already here was removed.`}
 
-const H=[178,140,166,150,158,188,170,182];
-function books(){return `<h1>Books</h1><p class="mute">Eight books, ${POINTS.length.toLocaleString('en')} main points, chapter by chapter. All of it is in the app.</p>${searchBox()}<div id="mods"><div class="shelf">${BOOKS.map((b,i)=>`<a href="#b-${b.id}" style="background:${b.spine};height:${Math.round(H[i]/1.9)}%" aria-label="${esc(b.title)}">${esc(b.id==='CW'?'Coach Wooden':b.title.replace(/^The /,''))}</a>`).join('')}</div>
+const H=[178,140,166,150,158,188,170,182,154,174];
+function books(){return `<h1>Books</h1><p class="mute">${BOOKS.length} books, ${POINTS.length.toLocaleString('en')} main points, chapter by chapter. All of it is in the app.</p>${searchBox()}<div id="mods"><div class="shelf">${BOOKS.map((b,i)=>`<a href="#b-${b.id}" style="background:${b.spine};height:${Math.round(H[i]/1.9)}%" aria-label="${esc(b.title)}">${esc(b.id==='CW'?'Coach Wooden':b.title.replace(/^The /,''))}</a>`).join('')}</div>
  <div class="grid">${BOOKS.map(b=>`<a class="card" href="#b-${b.id}">${cover(b)}<span><b>${esc(b.title)}</b><small>${esc(b.author)}, ${esc(b.year)}</small><small>${b.chapters.length} chapters, ${count(b)} points</small></span></a>`).join('')}</div>
  <h2>People worth copying</h2><div class="two">${PEOPLE.map(p=>`<div class="row" style="margin:0"><b>${esc(p[0])}</b><p style="margin:4px 0">${esc(p[1])}</p>${ref(p[2])}</div>`).join('')}</div></div>`}
 /* the title always stands beside it, so the picture needs no words of its own */
@@ -171,7 +171,7 @@ function chapter(b,i,p){const c=b.chapters[i],q=b.chapters[i-1],n=b.chapters[i+1
  return `<p class="tools crumb">${b.unit==='ch'?bb:''}<a class="ref" href="#b-${b.id}">${esc(b.title)}</a></p><h1>${esc(c.t)}</h1><p class="mute">${esc(c.s)}</p>
  ${pages.map(g=>{const u=USED[b.id+'-'+g]||[];return `<section class="pg ${g===p&&b.unit!=='ch'?'hit':''}" id="p-${b.id}-${g}"><span class="label">${b.unit==='ch'?'Chapter '+g:'Page '+g}</span><ul>${c.points.filter(x=>x[0]===g).map(x=>`<li>${esc(x[1])}</li>`).join('')}</ul>${u.length?`<p class="used"><small>Used in</small>${u.map(x=>`<a class="ref" href="${x[0]}">${esc(x[1])}</a>`).join('')}</p>`:''}${g===p&&b.unit!=='ch'?bb:''}</section>`}).join('')}
  <div class="pn">${q?`<a class="row" href="#c-${b.id}-${i}"><small>Before this</small><b>${esc(q.t)}</b></a>`:'<span></span>'}${n?`<a class="row" href="#c-${b.id}-${i+2}"><small>After this</small><b>${esc(n.t)}</b></a>`:'<span></span>'}</div>`}
-function clashes(){return `<h1>Clashes</h1><p class="mute">Six places where the books disagree, and what to do about it.</p>${CLASHES.map((c,i)=>`<div class="sec" id="clash-${i}"><h3>${esc(c.t)}</h3><div class="two">${[c.a,c.b].map(s=>`<div class="side"><b>${esc(s[0])}</b><p style="margin:4px 0">${esc(s[1])}</p>${ref(s[2])}</div>`).join('')}</div><div class="call ana"><b>What I would do</b><span class="tag">my gloss</span><br>${esc(c.use)} ${c.useRef?ref(c.useRef):''}</div></div>`).join('')}`}
+function clashes(){return `<h1>Clashes</h1><p class="mute">${CLASHES.length} places where the books disagree, and what to do about it.</p>${CLASHES.map((c,i)=>`<div class="sec" id="clash-${i}"><h3>${esc(c.t)}</h3><div class="two">${[c.a,c.b].map(s=>`<div class="side"><b>${esc(s[0])}</b><p style="margin:4px 0">${esc(s[1])}</p>${ref(s[2])}</div>`).join('')}</div><div class="call ana"><b>What I would do</b><span class="tag">my gloss</span><br>${esc(c.use)} ${c.useRef?ref(c.useRef):''}</div></div>`).join('')}`}
 function about(){return `<p><a class="ref" href="#home">All modules</a></p><h1>About this app</h1><p class="mute">Version ${VERSION}. ${MODULES.length} modules, ${MOVES.length} moves.</p><div id="ibox" data-full="1">${installHTML(true)}</div>${ABOUT.map(c=>`<div class="row"><b>${esc(c[0])}</b><p style="margin:4px 0">${esc(c[1])}</p></div>`).join('')}`}
 
 /* ---- install ---- */

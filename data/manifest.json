@@ -1,6 +1,6 @@
 {
  "name": "Talent and Practice",
- "version": "2.3",
+ "version": "3.0",
  "date": "2026-12-30",
  "fields": [
   [
@@ -38,12 +38,18 @@
   "books/05.json",
   "books/06.json",
   "books/07.json",
-  "books/08.json"
+  "books/08.json",
+  "books/09.json",
+  "books/10.json"
  ],
  "clashes": "clashes.json",
  "people": "people.json",
  "about": "about.json",
  "changelog": [
+  [
+   "3.0",
+   "Two new books, Grit and The Art of Learning, with twelve new moves, more support for the old ones, five new clashes and four more people worth copying."
+  ],
   [
    "2.3",
    "The real front cover of The Little Book of Talent."

@@ -1,0 +1,409 @@
+{
+ "id": "AL",
+ "n": 10,
+ "title": "The Art of Learning",
+ "author": "Josh Waitzkin",
+ "year": "2007",
+ "cover": "covers/10.jpg",
+ "spine": "#5E6B14",
+ "core": "Go deep into a few basics until they run by themselves, then train the calm that lets you use them.",
+ "take": "Investment in loss, smaller circles, effort in waves and a focus trigger you build yourself.",
+ "read": "198 of 198 pages",
+ "unit": "p",
+ "chapters": [
+  {
+   "t": "Introduction",
+   "from": 6,
+   "to": 12,
+   "s": "A chess champion becomes a martial arts champion and asks what carried over.",
+   "points": [
+    [6, "The book opens in the 2004 world final of Push Hands, a Tai Chi contest of balance. A few years earlier Waitzkin was known only for chess."],
+    [7, "Fame after the film about his childhood spoiled his play. He caught himself thinking about how he looked while thinking."],
+    [9, "After thousands of slow repetitions the body can take the shape by itself, without being told."],
+    [10, "Ideas crossed over between fields. Watching waves solved a chess problem, and eight hours of chess opened up his Tai Chi."],
+    [11, "His core method is to study the form in order to leave the form. Learn the technique so deeply that you no longer think about it."],
+    [11, "A pianist in full flow does not think about single notes. Doing so could break the flow."],
+    [12, "To explain a skill you no longer think about, break it back into the small steps by which you learned it."],
+    [12, "His conclusion: what he does best is neither chess nor Tai Chi. It is learning."]
+   ]
+  },
+  {
+   "t": "1. Innocent Moves",
+   "from": 15,
+   "to": 22,
+   "s": "A six-year-old, a park full of hustlers and a patient teacher.",
+   "points": [
+    [17, "In the park each loss came with one piece of advice from a friend. Then he started the clock and tried again."],
+    [17, "When he thought about the people watching, he played badly. When he was absorbed, the same noise fed his concentration."],
+    [18, "His first teacher, Bruce Pandolfini, hardly taught chess at the start. They talked about sport and dinosaurs until there was trust."],
+    [19, "Words did not cure a bad habit. Pandolfini played him, named the principle he had broken and, if he would not budge, let the position fall apart."],
+    [19, "Discipline has to be added without crushing the love of the thing or the learner’s own voice."],
+    [20, "The teacher slowed him down with questions: what was your idea, was there another way, did you look for the threat?"],
+    [20, "Praising every decision is not kindness. It weakens judgment, and a bright child can tell that it is dishonest."],
+    [20, "Much of a lesson was silence, with both of them thinking."],
+    [21, "He was kept out of tournaments for about a year, so that learning came first and competition a distant second."],
+    [21, "Rivals who expected quick wins were not ready for a struggle. He had grown up on struggle, so long games suited him."]
+   ]
+  },
+  {
+   "t": "2. Losing to Win",
+   "from": 23,
+   "to": 31,
+   "s": "The first big defeat, the rest that followed and the return.",
+   "points": [
+    [24, "Overconfidence is brittle. When things go wrong there is little underneath to fall back on."],
+    [24, "He lost his first national final after grabbing a pawn too quickly, without looking for the trap."],
+    [25, "Weeks at sea each summer looked like career suicide. He came home rested and with fresh ideas."],
+    [25, "The sea taught him that nearly any situation can be handled as long as you keep your presence of mind."],
+    [27, "After the loss his lessons turned technical and cold, just when he needed warmth."],
+    [28, "His teacher took a step back. They played fast games, threw a football and laughed. The hard study came after that."],
+    [31, "Losing in the next final, he left the board, cried, washed his face and went back. He found a drawing plan, and the draw made him champion."],
+    [31, "A hunch that a solution exists often comes before the solution. Treat it as the signal to start searching."]
+   ]
+  },
+  {
+   "t": "3. Two Approaches to Learning",
+   "from": 32,
+   "to": 39,
+   "s": "Fixed ability or growing skill, and why he studied endings first.",
+   "points": [
+    [32, "Carol Dweck’s distinction: some people see ability as fixed, others as something built step by step."],
+    [33, "In one study all the children met problems that were too hard. When easy ones came back, many who saw ability as fixed now failed those too."],
+    [33, "The brightest can be the most fragile, because they have a perfect image to protect."],
+    [34, "Tie praise and criticism to the work. “You are so smart” and “it is not your thing” both teach that ability is fixed."],
+    [35, "A few words about the purpose of a task changed results. Children told that it would help them learn did better than those told they would be judged."],
+    [35, "A hermit crab has to leave its shell to grow, and is soft until it finds a bigger one. Growth usually costs you some comfort."],
+    [35, "The hard part is keeping the long view while you are losing and it hurts."],
+    [36, "His study began with an almost empty board: king and pawn against king. With so little there, the principles stood out."],
+    [36, "Most rivals began with memorised openings. It is like stealing the test instead of learning the maths."],
+    [37, "One boy had not lost in over a year, because he refused to play anyone who might beat him."],
+    [38, "As games went on, the trap-setters left their comfort zone and he entered his."],
+    [38, "Looking back, he remembers the losses best. They taught him how to win."]
+   ]
+  },
+  {
+   "t": "4. Loving the Game",
+   "from": 40,
+   "to": 46,
+   "s": "Keeping the long view and still caring about the result.",
+   "points": [
+    [40, "A strong competitor sets the tone of the contest, in sport, in negotiation or in debate."],
+    [41, "He and his father looked for opponents a little stronger than he was. Losing stayed a normal part of life."],
+    [41, "Playing adults forced him to work on endurance. One opponent dragged a game past nine hours to tire out a ten-year-old."],
+    [42, "“I only care about the process” can be a hiding place for people who avoid being tested."],
+    [42, "Short-term goals are useful if they sit inside a long-term view. Too much shelter from results stunts you."],
+    [43, "Enjoy a win fully. Then breathe out, note the lesson and move on."],
+    [43, "After a child loses, do not say that it does not matter. It does. Start with comfort."],
+    [44, "Then ask quietly what happened in the mind. Tired, impatient, overconfident, rattled? Leave the technical review for later."],
+    [44, "Almost every mistake has a technical part and a mental part."],
+    [44, "You learn nothing from a challenge that you did not really try to meet."],
+    [45, "He once sat down thirty minutes late to a chess set he could not read. A few deep breaths, then he played half from memory and won."],
+    [46, "Results level off while you absorb what the next jump needs. He did not mind the plateaus."]
+   ]
+  },
+  {
+   "t": "5. The Soft Zone",
+   "from": 47,
+   "to": 53,
+   "s": "Concentration that bends with distraction instead of fighting it.",
+   "points": [
+    [48, "An earthquake struck while he was deep in a game. He stayed inside the problem and solved it as the lights went out."],
+    [49, "Three steps: stay steady when something disturbs you, then use the disturbance, then create the same effect without it."],
+    [49, "The hard zone needs a quiet world and snaps like a dry twig. The soft zone bends like grass in a storm."],
+    [49, "The parable: you can cover the thorny road with leather, or you can make sandals."],
+    [50, "A pop song stuck in his head lost him games. The harder he pushed it away, the louder it became."],
+    [50, "What worked was to let the song set the pace of his thinking. After that he trained for noise and did not hope for silence."],
+    [50, "Several times a week he studied with loud music on, both music he liked and music he did not."],
+    [51, "A rival tapped a piece softly at critical moments to hurry his thinking. Once he noticed it, the trick stopped working."],
+    [52, "Faced with cheating and tough new rivals, some players felt like victims and quit. He treated it as something to learn."],
+    [52, "The answer to anger is not to deny it but to turn it into sharper focus. That took him years."],
+    [53, "Practise in small daily ways. He sorts his cards in his head, not in his hand. A lawn mower starts up, and he leaves the window open."]
+   ]
+  },
+  {
+   "t": "6. The Downward Spiral",
+   "from": 54,
+   "to": 58,
+   "s": "The first mistake is rarely the one that ruins you.",
+   "points": [
+    [54, "The first error seldom loses the game. The second, third and fourth do, because you are still upset about the first."],
+    [55, "After a slip you keep judging the position by what it was. You reject sound moves and push for a win that has gone."],
+    [55, "Good performers build on a missed line. If you depend on perfection, one error brings fear and confusion."],
+    [56, "Ways to come back: two or three deep breaths, cold water on the face, or a fifty-yard sprint outside."],
+    [57, "A woman looked the wrong way and was bumped by a bicycle, unhurt. She turned to shout at the rider, and a taxi hit her."],
+    [57, "Picture two lines side by side, time and your attention. After a mistake attention stops and time goes on."],
+    [58, "Years later a pupil blundered in a national final and was about to blunder again. He remembered the story, breathed and won."]
+   ]
+  },
+  {
+   "t": "7. Changing Voice",
+   "from": 59,
+   "to": 65,
+   "s": "Losing his style, and learning to read his own errors.",
+   "points": [
+    [60, "He was told to ask what Karpov would do. It was good advice for a different person, and he lost his instincts."],
+    [61, "In a nine-round tournament about four or five positions really mattered. Those were what he studied."],
+    [62, "Straight after each game he recorded the moves, his thinking and how he felt at each stage. The deep study came after the tournament."],
+    [62, "He stayed with one critical position for six hours, or thirty hours over a week, until it became simple."],
+    [62, "The errors in a tournament usually shared one mental theme."],
+    [63, "His theme was transitions. He was homesick on every trip, and his blunders came just before or after a change in the game."],
+    [63, "He worked on it in both places, with a breath when the game changed and a warmer welcome for change in life. The weakness became a strength."],
+    [64, "Small habits show how people think. He watched rivals wait for lifts and eat peas, then chose the kind of position they disliked."],
+    [64, "More understanding did not mean better results at once. He was between shells again."],
+    [65, "Beginners count what the pieces are worth. Later they feel it. The numbers have been absorbed, not thrown away."]
+   ]
+  },
+  {
+   "t": "8. Breaking Stallions",
+   "from": 66,
+   "to": 72,
+   "s": "Two coaches, two ways to train a horse, and one lost voice.",
+   "points": [
+    [66, "To a child ambition is a wide balance beam to play on. With age and expectation it turns into a tightrope."],
+    [66, "Long-term success depends on keeping what you do in harmony with who you are."],
+    [67, "Take in new methods, but not in a way that removes your natural voice. It is your centre of gravity."],
+    [68, "One famous trainer, Yuri Razuvaev, studied a pupil’s games first, looking for the core of the style and what blocked it."],
+    [69, "The other, Mark Dvoretsky, had one complete system and expected every pupil to fit it."],
+    [69, "Learn the opposite style from someone of your own kind who has mastered it. A rock guitarist learns classical music best from a rocker who fell for it."],
+    [70, "Skill in one direction often comes through its opposite. Jackson Pollock had precise realist skills before he splashed paint."],
+    [71, "You can break a horse with fear, or gentle it until it wants what you want. The second way keeps its spirit."],
+    [72, "Push hard, but not until you melt down. Seek stronger opponents, but win often enough to stay confident."]
+   ]
+  },
+  {
+   "t": "9. Beginner’s Mind",
+   "from": 74,
+   "to": 80,
+   "s": "Starting again from nothing, and liking it.",
+   "points": [
+    [74, "Offered a draw that would have shared a world title, he played on and lost. It was a style that won and lost him many games."],
+    [77, "Until he was taught to relax his hips, back and shoulders, he had no idea how tense he was."],
+    [78, "William Chen taught by copying a pupil’s posture, showing where the tension was and easing it in his own body."],
+    [78, "Many students missed his best corrections because they were watching themselves in the mirror or checking the time."],
+    [79, "Breathe in as you reach or open, breathe out as you let go. Try it for a few minutes with your hands."],
+    [80, "A thought or a ringing phone cuts the out-breath short, so breathing turns shallow."],
+    [80, "Learning to notice his body changed daily life. Small changes of posture removed aches, and practice calmed him."]
+   ]
+  },
+  {
+   "t": "10. Investment in Loss",
+   "from": 81,
+   "to": 88,
+   "s": "Letting yourself be beaten while you learn.",
+   "points": [
+    [83, "Before he could learn to yield, he had to unlearn the instinct to push back."],
+    [84, "Investment in loss means giving yourself to the learning. Let yourself be pushed around and do not fall back on the old habit."],
+    [84, "Students who explained and defended themselves when corrected kept repeating the same errors."],
+    [84, "If you could avoid making any mistake twice, you would shoot to the top. Nobody can, so look for the themes behind your errors."],
+    [86, "His teacher paired him with Evan, bigger and rougher, who threw him against a wall for months."],
+    [86, "First he stopped fearing the impact. Then he relaxed. Then Evan seemed to slow down, and he could see attacks coming."],
+    [87, "When the tables turned, Evan stopped training with him. He would not invest in loss himself."],
+    [87, "There are times to perform and times when you are soft and growing. Give yourself protected periods for the second."],
+    [88, "A new technique makes you worse before it makes you better. Do not judge it by the first games."],
+    [88, "Staying open is harder when people expect you to perform. You have to make the room for it yourself."],
+    [88, "Michael Jordan hit more last-minute winners than anyone, and also missed more. He was willing to look bad."]
+   ]
+  },
+  {
+   "t": "11. Making Smaller Circles",
+   "from": 89,
+   "to": 95,
+   "s": "Depth beats breadth, and big moves become small ones.",
+   "points": [
+    [89, "A student in a Robert Pirsig novel could not write about her town. Told to begin with one brick of the opera house, she wrote twenty pages."],
+    [89, "Go deep into something small to learn how the large thing works."],
+    [90, "The usual mistake is learning too many things together. Schools that count how many forms you know produce collectors."],
+    [91, "He spent hours moving one hand a few inches. When the feeling improved there, he carried it into everything else."],
+    [91, "Test at night what you practised in the day. Against strong partners the showy moves fail at once."],
+    [92, "You must be able to do it slowly before you can hope to do it right at speed."],
+    [92, "Making smaller circles: first absorb the full movement, then shrink it a little at a time without losing its power."],
+    [93, "The order for a punch: slow and large, then faster, then against a bag, until only the feeling is left and thinking stops."],
+    [93, "A trained singer who cannot hear the speakers still sings well, because she knows how each note should feel."],
+    [94, "Shrink in steps so small that you hardly notice them, and check each one against the feeling of the full version."],
+    [94, "Strong grandmasters can control the centre without seeming to. They have shrunk the principle until others cannot see it."],
+    [95, "He won his first national title after two years of Tai Chi. Others knew more. He was very good at the little he knew."]
+   ]
+  },
+  {
+   "t": "12. Using Adversity",
+   "from": 96,
+   "to": 102,
+   "s": "A broken hand and what it taught.",
+   "points": [
+    [97, "He broke a hand in a final, and time seemed to slow down. He finished the match with one arm."],
+    [97, "He wanted that level of focus on ordinary days, without having to break anything."],
+    [98, "With seven weeks to the nationals and an arm in plaster, he was training again the day after the cast went on."],
+    [98, "He began with slow, quiet work on timing and touch. The routine of hard training usually crowds that out."],
+    [99, "Move between outer work and inner work. The inner half is the one that people neglect."],
+    [99, "With only the weaker hand available, it had to learn everything, including chopsticks."],
+    [100, "He found that one arm could control two. If you tie up more of the other side than it costs you, you have the advantage."],
+    [100, "He trained the free arm, then pictured the same work passing into the arm in plaster. It hardly shrank. He calls it a shot in the dark."],
+    [101, "Aim to return from every setback stronger. If the body must rest, train the mental side."],
+    [101, "Consistency can slide into going through the motions. A setback forces you to be inventive."],
+    [102, "So do not wait for the injury. A right-handed player can play left-handed for a few months."]
+   ]
+  },
+  {
+   "t": "13. Slowing Down Time",
+   "from": 103,
+   "to": 112,
+   "s": "Why experts look at less and see more.",
+   "points": [
+    [103, "Once you know a great deal, the question is how you find your way through it."],
+    [104, "Take in a lot of technical material and leave room for it to connect. His best chess ideas came from below the surface."],
+    [105, "Chess players recalled real positions by grouping pieces that belong together. With random positions the advantage vanished."],
+    [106, "Think of cutting paths through jungle. The first trip is slow. Later there is a road."],
+    [106, "Do not begin with all thirty-two pieces. Learn one piece at a time on an empty board, until its moves are natural."],
+    [107, "Then principles, then the exceptions to them. At a high level learning turns into unlearning."],
+    [108, "A grandmaster consciously looks at less than a weaker expert and sees more, because the rest is already stored."],
+    [108, "Let the trained instinct run, with the conscious mind steering and checking the details."],
+    [110, "A throw that beat him as a blur became his best one. He slowed down its five or six steps, then repeated the whole thousands of times."],
+    [110, "Conscious attention is like one page on a screen. Put too much on it and the print is too small to read."],
+    [111, "When the rest runs by itself, you can give the whole page to one detail. That is why time seems to slow."],
+    [111, "In an accident the mind drops everything else. In a trained skill, everything else has been absorbed."]
+   ]
+  },
+  {
+   "t": "14. The Illusion of the Mystical",
+   "from": 113,
+   "to": 123,
+   "s": "Reading and steering the other person, with no magic in it.",
+   "points": [
+    [115, "He did not have a poker face, so he used his open one. Once opponents trusted what it showed, he could mislead them."],
+    [116, "Off the board people show their habits. See how they deal with bad food, a queue or rain."],
+    [117, "Push a big man lightly and he pushes back. Do it twice, and you can count on it the third time."],
+    [118, "It works only while it goes unnoticed. If the other side sees the pattern, the spell is broken."],
+    [122, "He and his partner Dan hunted each other’s tells every night. Each one found was fixed, and both got better."],
+    [123, "A seller who frowns and checks a watch may be hurrying you. Take a minute. Set your own pace."],
+    [123, "These are skills to be trained like any others. Knowing about them makes you hard to manipulate."]
+   ]
+  },
+  {
+   "t": "15. The Power of Presence",
+   "from": 125,
+   "to": 129,
+   "s": "A jaguar, a machete and the pressure of waiting.",
+   "points": [
+    [127, "A skilled hunter held off a jaguar with a machete. As the cat paced and waited, his nerve went before any fight began."],
+    [128, "Strong grandmasters did the same to him. The pressure grew until he made some small concession to be rid of it."],
+    [128, "The vice was only in his head. He trained himself to stay clear while the tension lasted."],
+    [128, "Working alone, you have to monitor yourself. The quality of your attention is the best gauge."],
+    [129, "The more present you are in practice, the more present you will be in the exam or the boardroom."]
+   ]
+  },
+  {
+   "t": "16. Searching for the Zone",
+   "from": 130,
+   "to": 138,
+   "s": "Effort in waves: stress, then recovery.",
+   "points": [
+    [131, "He won two big games on sheer intensity. Both times he was empty afterwards and the rest of the tournament fell apart."],
+    [133, "A sports psychologist asked one question: is your thinking better after you have relaxed? It changed his whole approach."],
+    [134, "His own records answered it. Good games had crisp thinks of two to ten minutes. Long ones, over twenty, often led to an error."],
+    [134, "The performance centre’s finding: top performers in nearly every field use recovery periods as a matter of routine."],
+    [134, "Michael Jordan let go completely on the bench. The quarterback Jim Harbaugh played better when he stopped watching the other half of the game."],
+    [135, "He stopped concentrating on the other player’s time. He walked, drank some water or washed his face."],
+    [135, "After about fourteen minutes on one problem his thinking began to repeat itself. That was the sign to let go briefly and start fresh."],
+    [135, "Intervals on a bike taught the same rhythm: hard for a minute, easy for a minute. Recovery grew quicker with training."],
+    [136, "Within weeks he also recovered faster between bouts of hard thinking."],
+    [136, "In a long game he sometimes ran up six flights of stairs, washed his face and came back renewed."],
+    [137, "Bring the rhythm into ordinary work. When you lose focus on a book, put it down, breathe and pick it up again."],
+    [137, "A few minutes a day of following the breath trains the same gathering and letting go."],
+    [138, "Relaxing under pressure also gives ideas a chance to come up by themselves."]
+   ]
+  },
+  {
+   "t": "17. Building Your Trigger",
+   "from": 139,
+   "to": 147,
+   "s": "How to make a routine that switches focus on.",
+   "points": [
+    [139, "We are afraid to relax in case we cannot get the focus back."],
+    [139, "Between rounds, rest. Coaches who squeeze in one more lesson wear children out."],
+    [141, "Do not hunt for the perfect song or ritual. Work backwards from something that already makes you calm and focused."],
+    [141, "A businessman, Dennis, felt it when playing catch with his son. Most people have such an activity and call it just a break."],
+    [142, "Put four or five steps before it. His were a light snack, 15 minutes of breathing, 10 of stretching, 10 of Bob Dylan, then the game."],
+    [142, "Do it every day for about a month. Then use the same steps before an important meeting."],
+    [143, "It worked, because the routine had become linked to the state that always followed it."],
+    [144, "In his first world championship he waited hours without food, ate a greasy lunch and was called at once. He lost badly."],
+    [144, "Carry small snacks and eat a little often. Be fed, but never full."],
+    [145, "Then shorten the routine slowly, so that each version is nearly the same as the last. Twelve minutes of breathing in place of fifteen."],
+    [145, "Dennis got down to about twelve minutes in all, and it worked better than ever."],
+    [146, "Waitzkin shrank his own over many months to one deep breath and release."],
+    [147, "Keep both versions. Use the long one when there is time and the short one when there is not."]
+   ]
+  },
+  {
+   "t": "18. Making Sandals",
+   "from": 148,
+   "to": 159,
+   "s": "What to do with anger, fear and mood.",
+   "points": [
+    [148, "You can be ruled by emotion, shut it out, or use it. He came to trust the third."],
+    [149, "A rival kicked him under the table at critical moments. Even a complaint broke his concentration, so the trick still worked."],
+    [150, "Blocking the anger out failed as well, because the rival simply went further."],
+    [150, "Head-butted in a final, he saw red and nearly lost the match in about ten seconds."],
+    [152, "The problem was his, not theirs. There will always be people who play dirty."],
+    [152, "Under the anger was fear. He did not know how to handle an attack to the neck, so he had partners practise it on him for months."],
+    [152, "A year later the same opponent used his head again. This time he stayed calm and won easily."],
+    [153, "Someone who gets into your head does you a favour. They have shown you a weakness."],
+    [153, "A football kicker said he emptied his mind before every kick. He missed one, then could think of nothing else and missed again."],
+    [153, "Expect nerves and plan to use them. A method that needs perfect calm breaks under enough pressure."],
+    [155, "Pitchers threw at Keith Hernandez to scare him. It made him play harder, and they learned to stop."],
+    [156, "The stages: be thrown by it, block it, watch it pass, then use it."],
+    [157, "Tigran Petrosian sat quietly each morning, noticed his mood and chose a plan to suit it."],
+    [158, "After a bad loss Garry Kasparov played the moves he would have played if he felt confident. The confidence followed."],
+    [159, "Find out which state brings out your best. It differs from person to person. Then build a short trigger for it."]
+   ]
+  },
+  {
+   "t": "19. Bringing It All Together",
+   "from": 160,
+   "to": 171,
+   "s": "Building a style of your own for the hardest test.",
+   "points": [
+    [160, "First become reliable. After that the work can become your own."],
+    [161, "Beaten in his first world championship, he did not blame the schedule or lunch. The other man was simply much better."],
+    [162, "The best in the world were not mystics. They had refined a few basics to a very high level."],
+    [165, "While an injury healed he studied film of the best, frame by frame, for their set-ups and footwork."],
+    [166, "Get one small thing truly right. The feeling of it becomes your standard for everything else."],
+    [166, "At the top everyone is good. The winner is often the one who makes the contest suit their own strengths."],
+    [166, "Others would be stronger and faster. So he planned to make them play chess with him."],
+    [167, "His partner was as gifted as the rival he feared, so he built a smothering style that gave talent no room."],
+    [168, "He filmed every session for three months and studied the two or three moments a night when something new had worked."],
+    [169, "Next day he told his partner what he had found. The partner built an answer, and both had to improve."],
+    [169, "What is inspiration for one player is everyday work for a stronger one who knows the reason behind it."],
+    [169, "Most people have a flash of insight and hope for another. That is a missed chance."],
+    [170, "Find out why it worked, name the parts and make it repeatable. Your lucky best becomes the new normal."]
+   ]
+  },
+  {
+   "t": "20. Taiwan",
+   "from": 172,
+   "to": 190,
+   "s": "The method under real pressure, with the rules changing.",
+   "points": [
+    [174, "The rules changed the day before the event. Months of preparation for one stance were suddenly useless."],
+    [175, "The team rebuilt their plan in two hours. Tactics come easily when you know the principles."],
+    [176, "The ring was fifteen inches smaller than promised. They measured it, adjusted and wasted no anger on it."],
+    [178, "A bad shoulder had forced him to give up the usual grip. He became expert from the weaker one, and rivals had not prepared for it."],
+    [179, "When scoring was unfair, he set out to score more and to keep the noise out of his head."],
+    [180, "He had trained in one-minute bursts with one-minute rests, so he could empty himself and be ready again."],
+    [184, "An older master read him so well that he used it, faking with intention alone to draw a reaction."],
+    [188, "His one real mistake was charging when victory was close. He should have gone in slowly."],
+    [190, "He won one title outright and shared the other, because his opponent was too badly hurt for a deciding round."]
+   ]
+  },
+  {
+   "t": "Afterword",
+   "from": 191,
+   "to": 192,
+   "s": "Start again.",
+   "points": [
+    [191, "After winning he went back to practice as a beginner, so as not to feel that he had arrived."],
+    [191, "However well you prepare, the real tests come on unfamiliar ground. Expect to be surprised."],
+    [192, "There is no fixed recipe. Take what suits you, make it your own and leave the numbers behind."]
+   ]
+  }
+ ]
+}

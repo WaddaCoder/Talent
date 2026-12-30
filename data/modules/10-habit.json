@@ -6,22 +6,28 @@
  "when": "I keep stopping",
  "unit": "Keep going",
  "icon": "repeat",
- "tags": "lazy motivation discipline tired procrastinate procrastination quit",
+ "tags": "lazy motivation discipline tired procrastinate procrastination quit quit bored boredom lazy grit meaning purpose",
  "hero": "Inspiration is for amateurs.",
  "heroBy": "The painter Chuck Close, quoted in The Little Book of Talent",
- "heroRef": ["LB",109],
+ "heroRef": ["LB", 109],
  "note": "Nobody keeps going on willpower alone. The people who keep going have arranged things so that they need less of it.",
- "groups": [[0,"Make it easy to start"],[3,"Make it hard to stop"],[6,"Look after the engine"]],
+ "groups": [[0, "Make it easy to start"], [3, "Make it hard to stop"], [6, "Look after the engine"], [9, "When you want to stop"]],
  "rails": [
   {
    "t": "Make it smaller than your excuse",
    "s": "Five minutes, every day",
    "claim": ["A tiny daily practice beats a heroic weekly one. It is easier to start, it keeps the wiring warm, and after a while it stops being a decision."],
    "points": [
-    ["Hans Jensen taught a busy medical student who wanted to practise the cello for two minutes a day. They took the hardest passage first, with total focus. In six weeks the student had learned a complex étude.",["LB",60]],
-    ["The brain grows a little every day, including while you sleep. Skip six days and it plays catch-up on the seventh.",["LB",60]],
-    ["Beginners can manage an hour of real focus at most, often far less. Top performers reach four or five. Start small and let both grow.",["TO",228]],
-    ["Making time to practise, and using it well, is a skill of its own. It may be the most important one.",["LB",61]]
+    [
+     "Hans Jensen taught a busy medical student who wanted to practise the cello for two minutes a day. They took the hardest passage first, with total focus. In six weeks the student had learned a complex étude.",
+     ["LB", 60]
+    ],
+    ["The brain grows a little every day, including while you sleep. Skip six days and it plays catch-up on the seventh.", ["LB", 60]],
+    [
+     "Beginners can manage an hour of real focus at most, often far less. Top performers reach four or five. Start small and let both grow.",
+     ["TO", 228]
+    ],
+    ["Making time to practise, and using it well, is a skill of its own. It may be the most important one.", ["LB", 61]]
    ],
    "run": [
     "Choose a version so small that it would be embarrassing to skip.",
@@ -43,24 +49,29 @@
   {
    "t": "Build the loop",
    "s": "Cue, craving, response, reward",
-   "claim": ["A habit needs four things: something that starts it, a reason to want it, an act you can do, and a reward you notice. If yours keeps dying, one of the four is missing."],
+   "claim": [
+    "A habit needs four things: something that starts it, a reason to want it, an act you can do, and a reward you notice. If yours keeps dying, one of the four is missing."
+   ],
    "fig": "habit",
    "points": [
-    ["James Clear’s point, passed on by Winkelman: without the first three it will not happen, and without all four it will not be repeated.",["LC","7"]],
-    ["Fix the trigger, the time and the place. “Wednesday, two o’clock, that café” beats “sometime this week”.",["LC","7"]],
-    ["Shoes by the door are a cue. So is the remote on the sofa.",["LC","7"]],
-    ["End on something sweet. Coyle’s daughter closed every violin practice with a stamping fiddle tune.",["LB",94]]
+    [
+     "James Clear’s point, passed on by Winkelman: without the first three it will not happen, and without all four it will not be repeated.",
+     ["LC", "7"]
+    ],
+    ["Fix the trigger, the time and the place. “Wednesday, two o’clock, that café” beats “sometime this week”.", ["LC", "7"]],
+    ["Shoes by the door are a cue. So is the remote on the sofa.", ["LC", "7"]],
+    ["End on something sweet. Coyle’s daughter closed every violin practice with a stamping fiddle tune.", ["LB", 94]]
    ],
    "table": {
     "title": "Which part is missing?",
-    "head": ["What happens","Missing","Fix"],
+    "head": ["What happens", "Missing", "Fix"],
     "rows": [
-     ["You forget","Cue","Put the tool where you will trip over it"],
-     ["You remember and do not fancy it","Craving","Tie it to the person you want to become, or to a game score"],
-     ["You start and give up","Response","Cut it in half. Then in half again"],
-     ["You do it and it fades after a week","Reward","Mark it, count it, finish with the fun part"]
+     ["You forget", "Cue", "Put the tool where you will trip over it"],
+     ["You remember and do not fancy it", "Craving", "Tie it to the person you want to become, or to a game score"],
+     ["You start and give up", "Response", "Cut it in half. Then in half again"],
+     ["You do it and it fades after a week", "Reward", "Mark it, count it, finish with the fun part"]
     ],
-    "ref": [["LC","7"],["LB",94],["LB",63]]
+    "ref": [["LC", "7"], ["LB", 94], ["LB", 63]]
    },
    "run": [
     "Write: after ___, at ___, in ___, I will ___.",
@@ -82,12 +93,17 @@
   {
    "t": "Work like the plumber",
    "s": "Get up and go, whether you feel like it or not",
-   "claim": ["From far away the great look gifted and glamorous. Close up they look like people going to work. Feeling like it is pleasant. It is not part of the job description."],
+   "claim": [
+    "From far away the great look gifted and glamorous. Close up they look like people going to work. Feeling like it is pleasant. It is not part of the job description."
+   ],
    "points": [
-    ["Coyle calls it a blue-collar mind-set: no entitlement, no drama, just the shift.",["LB",109]],
-    ["The best spellers in America did not enjoy studying. What marked them out was that they stayed with it when it was dull.",["PK",179]],
-    ["To the player who was taking it easy today, Wooden said not to plan on working twice as hard tomorrow. If you can do that, do it now.",["CW",157]],
-    ["It gets easier. The strain moves from unpleasant towards neutral. Never quite to fun.",["PK",183]]
+    ["Coyle calls it a blue-collar mind-set: no entitlement, no drama, just the shift.", ["LB", 109]],
+    ["The best spellers in America did not enjoy studying. What marked them out was that they stayed with it when it was dull.", ["PK", 179]],
+    [
+     "To the player who was taking it easy today, Wooden said not to plan on working twice as hard tomorrow. If you can do that, do it now.",
+     ["CW", 157]
+    ],
+    ["It gets easier. The strain moves from unpleasant towards neutral. Never quite to fun.", ["PK", 183]]
    ],
    "run": [
     "Decide the night before, when it costs nothing.",
@@ -109,12 +125,18 @@
   {
    "t": "Raise the reasons to go, lower the reasons to quit",
    "s": "Work both sides of the scale",
-   "claim": ["Every day two piles are weighed: reasons to go on and reasons to stop. You can add to one and take from the other. That is easier than becoming a more determined person."],
+   "claim": [
+    "Every day two piles are weighed: reasons to go on and reasons to stop. You can add to one and take from the other. That is easier than becoming a more determined person."
+   ],
    "points": [
-    ["There is little evidence for a general willpower. The same person sticks at chess and drops the piano.",["PK",180]],
-    ["Take away reasons to stop: a protected time, no phone, enough sleep, sessions no longer than an hour.",["PK",182]],
-    ["Add reasons to go: see yourself as someone who does this, believe that you can, and keep company with others who do.",["PK",183]],
-    ["People who keep weight off do not try harder. They redesign their days.",["PK",181]]
+    ["There is little evidence for a general willpower. The same person sticks at chess and drops the piano.", ["PK", 180]],
+    ["Take away reasons to stop: a protected time, no phone, enough sleep, sessions no longer than an hour.", ["PK", 182]],
+    ["Add reasons to go: see yourself as someone who does this, believe that you can, and keep company with others who do.", ["PK", 183]],
+    ["People who keep weight off do not try harder. They redesign their days.", ["PK", 181]],
+    [
+     "People quit for a reason and not because they are lazy. The usual four: I am bored, it is not worth the effort, it does not matter to me, I cannot do it.",
+     ["GR", 85]
+    ]
    ],
    "run": [
     "Draw two columns: why I go, why I stop.",
@@ -136,13 +158,18 @@
   {
    "t": "Make progress visible",
    "s": "Something you can point at",
-   "claim": ["Improvement is slow and memory is unfair. Unless you can see it, you will believe it is not happening. Count something, and let the count speak."],
+   "claim": [
+    "Improvement is slow and memory is unfair. Unless you can see it, you will believe it is not happening. Count something, and let the count speak."
+   ],
    "points": [
-    ["Dan McLaughlin started golf at thirty with only a putter. Six spots, three feet from the hole, 102 putts, the score in a spreadsheet. He could see himself improving when nobody else could.",["PK",188]],
-    ["Piano grades work in the same way. They are arbitrary, and it does not matter.",["PK",188]],
-    ["If it can be counted it can be turned into a game. A point for each clean chord, then beat last week.",["LB",63]],
-    ["You are what you count, so count learning, not applause. The best football coaches count smart passes, not only goals.",["LB",98]],
-    ["Evidence that you are improving is itself the fuel.",["PK",40]]
+    [
+     "Dan McLaughlin started golf at thirty with only a putter. Six spots, three feet from the hole, 102 putts, the score in a spreadsheet. He could see himself improving when nobody else could.",
+     ["PK", 188]
+    ],
+    ["Piano grades work in the same way. They are arbitrary, and it does not matter.", ["PK", 188]],
+    ["If it can be counted it can be turned into a game. A point for each clean chord, then beat last week.", ["LB", 63]],
+    ["You are what you count, so count learning, not applause. The best football coaches count smart passes, not only goals.", ["LB", 98]],
+    ["Evidence that you are improving is itself the fuel.", ["PK", 40]]
    ],
    "run": [
     "Choose one number that would go up if you were learning.",
@@ -165,12 +192,21 @@
   {
    "t": "Find your people",
    "s": "Company does what willpower cannot",
-   "claim": ["Practice is mostly lonely, which is why the hour around it should not be. Put yourself among people who are working at the same thing and who would notice if you did not turn up."],
+   "claim": [
+    "Practice is mostly lonely, which is why the hour around it should not be. Put yourself among people who are working at the same thing and who would notice if you did not turn up."
+   ],
    "points": [
-    ["At twenty-one Franklin gathered eleven curious people into a Friday club. Each brought a question, and every three months each wrote an essay. It pushed him to read more.",["PK",186]],
-    ["Check that they want to get better. A bowling team that is there for the beer will only frustrate you.",["PK",187]],
-    ["We work harder not to let friends down than not to let the bank down. Small loan groups repay for that reason.",["PP",138]],
-    ["Per Holmlöv took up karate at 69. He began because of his grandchildren and stayed because of the people he trained with.",["PK",186]]
+    [
+     "At twenty-one Franklin gathered eleven curious people into a Friday club. Each brought a question, and every three months each wrote an essay. It pushed him to read more.",
+     ["PK", 186]
+    ],
+    ["Check that they want to get better. A bowling team that is there for the beer will only frustrate you.", ["PK", 187]],
+    ["We work harder not to let friends down than not to let the bank down. Small loan groups repay for that reason.", ["PP", 138]],
+    ["Per Holmlöv took up karate at 69. He began because of his grandchildren and stayed because of the people he trained with.", ["PK", 186]],
+    [
+     "There is a hard way to get grit, which is alone, and an easy way, which is to use our wish to fit in. When everyone you know gets up at four to train, that is just what you do.",
+     ["GR", 214]
+    ]
    ],
    "run": [
     "Name two people at about your level, and one a little ahead.",
@@ -192,12 +228,17 @@
   {
    "t": "Grow a new habit over the old one",
    "s": "Do not fight it. Outgrow it",
-   "claim": ["The brain is good at laying roads and poor at digging them up. So stop trying to destroy the bad habit. Build a better one beside it and use that until it becomes the main road."],
+   "claim": [
+    "The brain is good at laying roads and poor at digging them up. So stop trying to destroy the bad habit. Build a better one beside it and use that until it becomes the main road."
+   ],
    "points": [
-    ["The old circuit stays. Attack it and you only practise thinking about it.",["LB",112]],
-    ["A shyness clinic in California does not dig through the past. It sets exercises. Ask a stranger the time. Then five strangers. Months later you drop a watermelon in a crowded shop and stand there.",["LB",112]],
-    ["Expect to feel clumsy. The old road is smooth and the new one is still mud.",["LB",113]],
-    ["For two weeks, only notice the old habit when it comes. Then use it as the signal to swap in the new one.",["LC","7"]]
+    ["The old circuit stays. Attack it and you only practise thinking about it.", ["LB", 112]],
+    [
+     "A shyness clinic in California does not dig through the past. It sets exercises. Ask a stranger the time. Then five strangers. Months later you drop a watermelon in a crowded shop and stand there.",
+     ["LB", 112]
+    ],
+    ["Expect to feel clumsy. The old road is smooth and the new one is still mud.", ["LB", 113]],
+    ["For two weeks, only notice the old habit when it comes. Then use it as the signal to swap in the new one.", ["LC", "7"]]
    ],
    "run": [
     "Name the old habit and what sets it off.",
@@ -219,11 +260,16 @@
   {
    "t": "Keep the big goal quiet",
    "s": "Tell the notebook, not the crowd",
-   "claim": ["Announcing a goal gives you some of the pleasure of reaching it. Then you have been paid in advance and the work looks less attractive. Say little and let people find out."],
+   "claim": [
+    "Announcing a goal gives you some of the pleasure of reaching it. Then you have been paid in advance and the work looks less attractive. Say little and let people find out."
+   ],
    "points": [
-    ["In a 2009 experiment 163 people had a difficult task and 45 minutes. Those who had announced their goals stopped after about 33 and felt satisfied. The quiet ones worked to the end and wanted more.",["LB",122]],
-    ["It is the grand announcement that costs you. Telling one partner what you will do on Tuesday is a commitment, and that helps.",["PP",98]],
-    ["Give any new skill eight weeks before you judge it, or let anyone else judge it.",["LB",116]]
+    [
+     "In a 2009 experiment 163 people had a difficult task and 45 minutes. Those who had announced their goals stopped after about 33 and felt satisfied. The quiet ones worked to the end and wanted more.",
+     ["LB", 122]
+    ],
+    ["It is the grand announcement that costs you. Telling one partner what you will do on Tuesday is a commitment, and that helps.", ["PP", 98]],
+    ["Give any new skill eight weeks before you judge it, or let anyone else judge it.", ["LB", 116]]
    ],
    "run": [
     "Write the big goal in the notebook. Date it.",
@@ -245,13 +291,16 @@
   {
    "t": "Rest on purpose",
    "s": "Sleep, naps and stopping in time",
-   "claim": ["Practice makes the request. Rest carries it out. The best are not only better at working. They are better at stopping, and they sleep more than everyone else."],
+   "claim": [
+    "Practice makes the request. Rest carries it out. The best are not only better at working. They are better at stopping, and they sleep more than everyone else."
+   ],
    "points": [
-    ["The two best groups of Berlin violinists slept about five hours a week more than the third, mostly in naps.",["PK",182]],
-    ["A ninety-minute nap raised memory scores by about ten percent in one study. Missing it lowered them by the same amount.",["LB",77]],
-    ["Exhaustion slows the brain and breeds shortcuts that turn into habits. When it comes creeping in, stop.",["LB",91]],
-    ["A full effort for a shorter time beats seventy percent for longer. When you can no longer focus, you are done.",["PK",167]],
-    ["Mind-wandering has its uses. Take a short walk and some water, especially after hard decisions.",["LC","2"]]
+    ["The two best groups of Berlin violinists slept about five hours a week more than the third, mostly in naps.", ["PK", 182]],
+    ["A ninety-minute nap raised memory scores by about ten percent in one study. Missing it lowered them by the same amount.", ["LB", 77]],
+    ["Exhaustion slows the brain and breeds shortcuts that turn into habits. When it comes creeping in, stop.", ["LB", 91]],
+    ["A full effort for a shorter time beats seventy percent for longer. When you can no longer focus, you are done.", ["PK", 167]],
+    ["Mind-wandering has its uses. Take a short walk and some water, especially after hard decisions.", ["LC", "2"]],
+    ["Resting is a skill with a fear in it. We are afraid to relax in case we cannot get the focus back.", ["AL", 139]]
    ],
    "run": [
     "Cap a session at an hour. If you go on, take a real break first.",
@@ -269,74 +318,136 @@
     "Business": "No proposals after nine in the evening. You will only rewrite them."
    },
    "daily": true
+  },
+  {
+   "t": "Name the thought that wants to quit",
+   "s": "Bored, not worth it, does not matter, cannot",
+   "claim": [
+    "“I am lazy” is not a diagnosis. Something more exact usually comes first, and each version of it has its own answer. Find out which one is talking before you obey it."
+   ],
+   "points": [
+    [
+     "People quit for a reason. Four thoughts come first: I am bored, it is not worth the effort, it does not matter to me, I cannot do it.",
+     ["GR", 85]
+    ],
+    ["Each has an answer: interest, practice, purpose and hope. All four can be learned.", ["GR", 86]],
+    ["Sometimes giving up is right. Duckworth was right to drop the piano, and thinks she could have done it sooner.", ["GR", 234]],
+    ["Finishing everything you start is a good way to miss something better. Change the lower goals and keep the top one.", ["GR", 235]],
+    ["Grit is stamina more than intensity. Several all-night sessions prove little. Ask what you are still working on in a year or two.", ["GR", 53]]
+   ],
+   "run": [
+    "Finish this sentence: I want to stop because...",
+    "Which is it: bored, not worth it, does not matter, or cannot? If you are only tired, rest and ask again tomorrow.",
+    "Bored: find a new turn in it. Not worth it: set one small goal you can measure. Does not matter: name who it helps. Cannot: find a cause you can fix, or ask for help.",
+    "Mark the next natural stopping point, such as the end of the term or the project.",
+    "If the thought is still true on that day, you are free to go."
+   ],
+   "drill": "Named it, made one move",
+   "goal": 4,
+   "ana": "A car that stops may be out of petrol, or have a flat tyre, or be on the wrong road. Calling it a lazy car repairs nothing.",
+   "hook": "You are about to stop, and you are calling it laziness.",
+   "lens": {
+    "Law": "Company law is dull. That is boredom, so read about one real boardroom fight before the next chapter.",
+    "Art": "“I will never get hands.” That is hope, so blame the thumb joint and not yourself.",
+    "Business": "Cold calls feel pointless. That is purpose, so name the last client you really helped."
+   },
+   "table": {
+    "title": "Which thought is it?",
+    "head": ["The thought", "What is missing", "First move"],
+    "rows": [
+     ["I am bored", "Interest", "Find the old thing with a new turn"],
+     ["It is not worth the effort", "Practice", "One narrow goal you can measure"],
+     ["It does not matter to me", "Purpose", "Name the person it helps"],
+     ["I cannot do it", "Hope", "Find a cause you can fix, or ask for help"]
+    ],
+    "ref": [["GR", 86], ["GR", 106], ["GR", 110], ["GR", 137], ["GR", 154], ["GR", 170]]
+   }
+  },
+  {
+   "t": "Say who it is for",
+   "s": "Draw a line from today’s practice to a real person",
+   "claim": [
+    "Liking the work gets you started. Knowing who it helps keeps you there when you do not like it. You do not need a grand cause. One person will do."
+   ],
+   "points": [
+    [
+     "Three bricklayers. One is laying bricks, one is building a church, one is building the house of God. A job, a career and a calling.",
+     ["GR", 134]
+    ],
+    ["A calling is not waiting to be found. Keep asking how your work connects to other people and to what you value.", ["GR", 137]],
+    [
+     "Pupils who wrote how the world could be better, and linked it to what they were learning, studied twice as long for a coming exam.",
+     ["GR", 147]
+    ],
+    ["Google staff who changed their job a little to fit their values were rated happier and more effective six weeks later.", ["GR", 148]],
+    ["The wish to help is not enough alone. Firefighters who wanted to help and also enjoyed the work did the most overtime.", ["GR", 143]]
+   ],
+   "run": [
+    "Write one sentence: whose week could be better, and how.",
+    "Draw a line from that to what you will practise today.",
+    "Change one small part of the work so that the line gets shorter.",
+    "Name someone who works this way, and write down what you admire.",
+    "Read the sentence before you start, on dull days especially."
+   ],
+   "drill": "Read the sentence, then started",
+   "goal": 5,
+   "ana": "A letter is easier to write when there is a name at the top of it.",
+   "hook": "The work is going well enough, and you cannot say why it matters.",
+   "lens": {
+    "Law": "The tenant who cannot read the lease.",
+    "Art": "The grandmother who will hang the portrait in her hall.",
+    "Business": "The shopkeeper who will get home an hour earlier."
+   }
   }
  ],
  "boundary": {
   "title": "Why did I stop?",
   "intro": "The usual reasons, sorted by what would actually fix them.",
-  "head": ["The reason","A willpower problem?","What fixes it"],
+  "head": ["The reason", "A willpower problem?", "What fixes it"],
   "rows": [
-   [
-    "No time",
-    "No",
-    "A fixed slot, and a smaller version.",
-    ["PK",181]
-   ],
-   [
-    "I forgot",
-    "No",
-    "A cue you cannot miss.",
-    ["LC","7"]
-   ],
-   [
-    "It is boring",
-    "No",
-    "Count it. Make it a game with a reset.",
-    ["LB",63]
-   ],
-   [
-    "I am not improving",
-    "No",
-    "A visible measure. Or it is a plateau.",
-    ["PK",188]
-   ],
-   [
-    "I missed a week and feel guilty",
-    "No",
-    "Restart with the tiny version today. No catching up.",
-    ["LB",60]
-   ],
-   [
-    "Nobody else is doing it",
-    "No",
-    "One partner, one fixed time.",
-    ["PK",186]
-   ],
-   [
-    "I am exhausted",
-    "No",
-    "Sleep. Shorter sessions.",
-    ["PK",167]
-   ],
-   [
-    "I was injured, ill or in a slump",
-    "No",
-    "Return to the old level first, then decide.",
-    ["PK",185]
-   ],
+   ["No time", "No", "A fixed slot, and a smaller version.", ["PK", 181]],
+   ["I forgot", "No", "A cue you cannot miss.", ["LC", "7"]],
+   ["It is boring", "No", "Count it. Make it a game with a reset.", ["LB", 63]],
+   ["I am not improving", "No", "A visible measure. Or it is a plateau.", ["PK", 188]],
+   ["I missed a week and feel guilty", "No", "Restart with the tiny version today. No catching up.", ["LB", 60]],
+   ["Nobody else is doing it", "No", "One partner, one fixed time.", ["PK", 186]],
+   ["I am exhausted", "No", "Sleep. Shorter sessions.", ["PK", 167]],
+   ["I was injured, ill or in a slump", "No", "Return to the old level first, then decide.", ["PK", 185]],
    [
     "I do not want this any more",
     "Perhaps a real answer",
     "Colvin’s two questions: what do you really want, and what do you really believe?",
-    ["TO",232]
+    ["TO", 232]
    ]
   ]
  },
  "challenge": [
-  ["You missed five days. Do you make up the time on Saturday?","No. The daily rhythm is what you are building. Do today’s five minutes and let the missed days stay missed.",["LB",60]],
-  ["Your friend has iron discipline and you have none. True?","Look at their room, their hours and their friends first. Discipline is often good furniture.",["PK",180]],
-  ["Should you tell people about your goal?","Announcing the dream can cost you. Telling one person what you will do on Tuesday helps. Different things.",["LB",122]]
+  [
+   "You missed five days. Do you make up the time on Saturday?",
+   "No. The daily rhythm is what you are building. Do today’s five minutes and let the missed days stay missed.",
+   ["LB", 60]
+  ],
+  [
+   "Your friend has iron discipline and you have none. True?",
+   "Look at their room, their hours and their friends first. Discipline is often good furniture.",
+   ["PK", 180]
+  ],
+  [
+   "Should you tell people about your goal?",
+   "Announcing the dream can cost you. Telling one person what you will do on Tuesday helps. Different things.",
+   ["LB", 122]
+  ]
  ],
- "extra": ["Clear, James. Atomic Habits (2018), and Duhigg, Charles. The Power of Habit (2012), are the sources Winkelman uses for the habit loop.","The goal-announcing experiments: Gollwitzer, P. M., Sheeran, P., Michalski, V., and Seifert, A. E., “When Intentions Go Public”, Psychological Science, 2009."],
- "caveats": ["The Little Book of Talent mentions thirty days for a new habit. Later research suggests that it varies widely and often takes longer, so do not hold yourself to the number.","The nap figures come from one study as reported by Coyle.","“There is little evidence of a general willpower” is Ericsson’s view. The Little Book of Talent, by contrast, takes grit seriously as something you can measure and grow. The books do not fully agree."]
+ "extra": [
+  "Clear, James. Atomic Habits (2018), and Duhigg, Charles. The Power of Habit (2012), are the sources Winkelman uses for the habit loop.",
+  "The goal-announcing experiments: Gollwitzer, P. M., Sheeran, P., Michalski, V., and Seifert, A. E., “When Intentions Go Public”, Psychological Science, 2009.",
+  "Credé, M., Tynan, M. C., and Harms, P. D., “Much Ado about Grit: A Meta-Analytic Synthesis of the Grit Literature”, Journal of Personality and Social Psychology, 2017 (online 2016)."
+ ],
+ "caveats": [
+  "The Little Book of Talent mentions thirty days for a new habit. Later research suggests that it varies widely and often takes longer, so do not hold yourself to the number.",
+  "The nap figures come from one study as reported by Coyle.",
+  "“There is little evidence of a general willpower” is Ericsson’s view. The Little Book of Talent, by contrast, takes grit seriously as something you can measure and grow. The books do not fully agree.",
+  "Grit predicts less than its fame suggests. A review of 88 samples and about 67,000 people found a modest link with marks (0.18) and a very large overlap with plain conscientiousness (0.84). Keeping at it mattered more than keeping the same interest. So use these moves as habits. Do not treat grit as a score that decides who succeeds.",
+  "Matching each thought to its answer is Duckworth’s. The first moves in the table are gathered from her later chapters, and tiredness is my addition."
+ ]
 }

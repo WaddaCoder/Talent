@@ -2,26 +2,34 @@
  "id": "session",
  "n": 4,
  "title": "Run a deep practice session",
- "sub": "Twelve moves, from the first cold attempt to the last note",
+ "sub": "From the first cold attempt to the last note",
  "when": "I am about to practise",
  "unit": "Practise",
  "icon": "barbell",
- "tags": "start practice drill revise revision",
+ "tags": "start practice drill revise revision concentration tired breaks focus",
  "hero": "Practice with your fingers and you need all day. Practice with your mind and you will do as much in one and a half hours.",
  "heroBy": "Leopold Auer to the young Nathan Milstein, in Talent Is Overrated",
- "heroRef": ["TO",86],
+ "heroRef": ["TO", 86],
  "note": "Twelve moves, from the first cold attempt to the last note. Run them in order once, then dip in where you need to.",
- "groups": [[0,"Before the first rep"],[3,"The work"],[9,"Stretch it and close"]],
+ "groups": [[0, "Before the first rep"], [3, "The work"], [9, "Stretch it and close"], [12, "Two refinements"]],
  "rails": [
   {
    "t": "Start cold",
    "s": "Find out what stuck before you warm up",
-   "claim": ["How well you did at the end of the last session is not what you learned. That was you with the lesson still ringing in your ears. The honest test is the first attempt today, with no notes and no reminder."],
+   "claim": [
+    "How well you did at the end of the last session is not what you learned. That was you with the lesson still ringing in your ears. The honest test is the first attempt today, with no notes and no reminder."
+   ],
    "points": [
-    ["Winkelman calls it a silent set: open a later session with one or more sets and no coaching at all.",["LC","1"]],
-    ["Worse than last time means you were leaning on the help, or it needs longer. The same means you learned it, so change something to go further. Better means the practice worked and took time to settle.",["LC","1"]],
-    ["Do not remind yourself first. Once you peek, you have lost the chance to see what was learned.",["LC","1"]],
-    ["Musicians tune the ear as well as the instrument. Close your eyes, hear a true string, then one slightly out, and notice how much you want to fix it. Practise with that itch.",["TC",101]]
+    ["Winkelman calls it a silent set: open a later session with one or more sets and no coaching at all.", ["LC", "1"]],
+    [
+     "Worse than last time means you were leaning on the help, or it needs longer. The same means you learned it, so change something to go further. Better means the practice worked and took time to settle.",
+     ["LC", "1"]
+    ],
+    ["Do not remind yourself first. Once you peek, you have lost the chance to see what was learned.", ["LC", "1"]],
+    [
+     "Musicians tune the ear as well as the instrument. Close your eyes, hear a true string, then one slightly out, and notice how much you want to fix it. Practise with that itch.",
+     ["TC", 101]
+    ]
    ],
    "run": [
     "Put the notes out of reach.",
@@ -43,28 +51,29 @@
   {
    "t": "Set one objective",
    "s": "Swap “work on it” for something you can fail",
-   "claim": ["Everyone has a purpose when they practise. An objective is narrower. It is small enough for today, clear enough to miss, and chosen before you choose the activity."],
+   "claim": [
+    "Everyone has a purpose when they practise. An objective is narrower. It is small enough for today, clear enough to miss, and chosen before you choose the activity."
+   ],
    "points": [
-    ["Four tests: you can measure it, you can manage it in the time you have, it tells you the one or two things to attend to, and you made it first.",["PP",45]],
-    ["Coyle’s daily version is the smallest achievable perfection: one chunk you can get right every time, not one you can “work on”.",["LB",57]],
-    ["The poorest performers set no goal, middling ones aim at an outcome such as winning the order, and the best aim at the process.",["TO",142]],
-    ["Add a number and the count does the judging, not your mood.",["PP",48]]
+    [
+     "Four tests: you can measure it, you can manage it in the time you have, it tells you the one or two things to attend to, and you made it first.",
+     ["PP", 45]
+    ],
+    ["Coyle’s daily version is the smallest achievable perfection: one chunk you can get right every time, not one you can “work on”.", ["LB", 57]],
+    ["The poorest performers set no goal, middling ones aim at an outcome such as winning the order, and the best aim at the process.", ["TO", 142]],
+    ["Add a number and the count does the judging, not your mood.", ["PP", 48]],
+    ["Experts choose one narrow part of the performance, usually a weakness, and set a stretch goal for it.", ["GR", 110]]
    ],
    "table": {
     "title": "From purpose to objective",
-    "head": ["Purpose","Objective"],
+    "head": ["Purpose", "Objective"],
     "rows": [
-     ["Get better at passing","The receiver need not move on eight of ten passes"],
-     ["Learn the piece","Play it through at speed, no mistakes, three times running"],
-     ["Take five strokes off my handicap","Find out why my drives miss, then reduce the hook"],
-     ["Prepare for surgery","Run the pre-operative checklist with a full team and fix the small errors"]
+     ["Get better at passing", "The receiver need not move on eight of ten passes"],
+     ["Learn the piece", "Play it through at speed, no mistakes, three times running"],
+     ["Take five strokes off my handicap", "Find out why my drives miss, then reduce the hook"],
+     ["Prepare for surgery", "Run the pre-operative checklist with a full team and fix the small errors"]
     ],
-    "ref": [
-     ["PP",45],
-     ["PK",33],
-     ["PK",34],
-     ["PP",46]
-    ]
+    "ref": [["PP", 45], ["PK", 33], ["PK", 34], ["PP", 46]]
    },
    "run": [
     "Finish this sentence: today I will do ___ cleanly ___ times out of ___.",
@@ -85,13 +94,21 @@
   {
    "t": "See the whole first",
    "s": "Load the finished thing before you take it apart",
-   "claim": ["Before you cut a skill into pieces, watch or listen to it complete, until you can imagine yourself doing it. The parts make sense only when you know what they are parts of."],
+   "claim": [
+    "Before you cut a skill into pieces, watch or listen to it complete, until you can imagine yourself doing it. The parts make sense only when you know what they are parts of."
+   ],
    "points": [
-    ["Hotbeds see the task as one big chunk first, then divide it, then play with its speed.",["TC",90]],
-    ["An eight-year-old player had a backhand just like Roger Federer’s. Nobody had taught it. The family watched tapes of nearly all of Federer’s matches.",["TC",90]],
-    ["Timothy Gallwey taught beginners by showing the stroke and saying nothing. Fifty-year-olds were playing passable games within twenty minutes.",["TC",91]],
-    ["Wooden’s order was whole, part, whole: show it, break it up and teach each part, then build it back.",["CW",280]],
-    ["It loads the blueprint. It does not replace the work. Watching and imagining build less skill than doing and fixing.",["TC",97]]
+    ["Hotbeds see the task as one big chunk first, then divide it, then play with its speed.", ["TC", 90]],
+    [
+     "An eight-year-old player had a backhand just like Roger Federer’s. Nobody had taught it. The family watched tapes of nearly all of Federer’s matches.",
+     ["TC", 90]
+    ],
+    [
+     "Timothy Gallwey taught beginners by showing the stroke and saying nothing. Fifty-year-olds were playing passable games within twenty minutes.",
+     ["TC", 91]
+    ],
+    ["Wooden’s order was whole, part, whole: show it, break it up and teach each part, then build it back.", ["CW", 280]],
+    ["It loads the blueprint. It does not replace the work. Watching and imagining build less skill than doing and fixing.", ["TC", 97]]
    ],
    "run": [
     "Choose one example you would be proud to have made.",
@@ -112,14 +129,26 @@
   {
    "t": "Cut it to one chunk",
    "s": "The smallest piece you can master alone",
-   "claim": ["A hard skill is a string of small ones. Take one piece out, master it alone, then join it to the next. You are not lowering the bar. You are finding the part of it you can lift."],
+   "claim": [
+    "A hard skill is a string of small ones. Take one piece out, master it alone, then join it to the next. You are not lowering the bar. You are finding the part of it you can lift."
+   ],
    "fig": "chunk",
    "points": [
-    ["Two questions do the cutting. What is the smallest single element I can master? What other chunks link to it?",["LB",55]],
-    ["Musicians at Meadowmount cut the score into strips, draw them from an envelope or a hat at random, learn each one, then put them back in order.",["TC",94]],
-    ["Even stitching a wound splits up: holding the instruments, tying knots, closing, working through scar tissue. Surgeons learn them one at a time.",["PP",62]],
-    ["Take out the exciting part. Wooden had players practise shooting moves with no ball, because the urge to score drowned out the footwork.",["PP",65]],
-    ["Watch for workarounds. A clever detour often hides a chunk you never learned.",["PP",64]]
+    ["Two questions do the cutting. What is the smallest single element I can master? What other chunks link to it?", ["LB", 55]],
+    [
+     "Musicians at Meadowmount cut the score into strips, draw them from an envelope or a hat at random, learn each one, then put them back in order.",
+     ["TC", 94]
+    ],
+    [
+     "Even stitching a wound splits up: holding the instruments, tying knots, closing, working through scar tissue. Surgeons learn them one at a time.",
+     ["PP", 62]
+    ],
+    [
+     "Take out the exciting part. Wooden had players practise shooting moves with no ball, because the urge to score drowned out the footwork.",
+     ["PP", 65]
+    ],
+    ["Watch for workarounds. A clever detour often hides a chunk you never learned.", ["PP", 64]],
+    ["Learn one chess piece on an empty board until its moves are natural. Then add another. Do not begin with all thirty-two.", ["AL", 106]]
    ],
    "run": [
     "Write the skill as a list of steps.",
@@ -140,31 +169,31 @@
   {
    "t": "Find the sweet spot",
    "s": "Hard enough to miss, easy enough to fix",
-   "claim": ["You learn fastest where you succeed often but not always. Count for a minute and you will know which side of the line you are on. Then move the difficulty, not the effort."],
+   "claim": [
+    "You learn fastest where you succeed often but not always. Count for a minute and you will know which side of the line you are on. Then move the difficulty, not the effort."
+   ],
    "fig": "stairs",
    "points": [
-    ["Coyle’s test uses one word, “barely”. If you tried your absolute hardest, what could you almost do? Aim a little past that.",["LB",53]],
-    ["The staircase that took Steve Faloon from about eight digits to eighty-two: a right answer adds one, a miss drops two. He was always near the edge, never drowning.",["PK",23]],
-    ["Tichy’s circles say the same: progress happens in the learning zone, not in comfort and not in panic.",["TO",82]],
-    ["Difficulty has to be right for this person today, which is why someone else’s drill may do nothing for you.",["RE",33]]
+    ["Coyle’s test uses one word, “barely”. If you tried your absolute hardest, what could you almost do? Aim a little past that.", ["LB", 53]],
+    [
+     "The staircase that took Steve Faloon from about eight digits to eighty-two: a right answer adds one, a miss drops two. He was always near the edge, never drowning.",
+     ["PK", 23]
+    ],
+    ["Tichy’s circles say the same: progress happens in the learning zone, not in comfort and not in panic.", ["TO", 82]],
+    ["Difficulty has to be right for this person today, which is why someone else’s drill may do nothing for you.", ["RE", 33]]
    ],
    "table": {
     "title": "Read your success rate",
-    "head": ["You get it right","Zone","What to do"],
+    "head": ["You get it right", "Zone", "What to do"],
     "rows": [
-     ["Every time","Comfort","Make it harder. A perfect score means it is too easy."],
-     ["80 to 99%","Comfort","Add speed, length or a constraint, unless today’s job is to lock it in."],
-     ["50 to 79%","Sweet spot","Stay here."],
-     ["1 to 49%","Survival","Remove a variable, cut the chunk or slow down."],
-     ["Never","Survival","Stop. This is the wrong chunk for today."],
-     ["You cannot tell","No feedback","Fix that first. You are bowling through a curtain."]
+     ["Every time", "Comfort", "Make it harder. A perfect score means it is too easy."],
+     ["80 to 99%", "Comfort", "Add speed, length or a constraint, unless today’s job is to lock it in."],
+     ["50 to 79%", "Sweet spot", "Stay here."],
+     ["1 to 49%", "Survival", "Remove a variable, cut the chunk or slow down."],
+     ["Never", "Survival", "Stop. This is the wrong chunk for today."],
+     ["You cannot tell", "No feedback", "Fix that first. You are bowling through a curtain."]
     ],
-    "ref": [
-     ["LB",51],
-     ["LB",52],
-     ["PP",36],
-     ["TO",84]
-    ]
+    "ref": [["LB", 51], ["LB", 52], ["PP", 36], ["TO", 84]]
    },
    "run": [
     "Do ten reps and count the clean ones.",
@@ -185,14 +214,20 @@
   {
    "t": "Slow it right down",
    "s": "Slower than feels reasonable, then faster",
-   "claim": ["Speed hides errors. Slow practice makes them large enough to see, and teaches you how the parts connect. Once it is clean, the speed comes back in steps."],
+   "claim": [
+    "Speed hides errors. Slow practice makes them large enough to see, and teaches you how the parts connect. Once it is clean, the speed comes back in steps."
+   ],
    "points": [
-    ["“It’s not how fast you can do it. It’s how slow you can do it correctly.” Tom Martinez, football coach.",["TC",95]],
-    ["Meadowmount’s test for practising a passage: if someone walking by can recognise the tune, you are going too fast.",["TC",95]],
-    ["At Spartak in Moscow, everyone from five-year-olds to professionals swings in slow motion at a ball that is not there.",["TC",92]],
-    ["Ben Hogan practised so slowly that the ball moved about an inch.",["LB",72]],
-    ["Then climb. Go as fast as you can while it is still right.",["PP",36]],
-    ["When four players touched the ball in two seconds before a lay-up, Wooden gave a nod, a whistle and “Now do it again. Faster.”",["CW",159]]
+    ["“It’s not how fast you can do it. It’s how slow you can do it correctly.” Tom Martinez, football coach.", ["TC", 95]],
+    ["Meadowmount’s test for practising a passage: if someone walking by can recognise the tune, you are going too fast.", ["TC", 95]],
+    ["At Spartak in Moscow, everyone from five-year-olds to professionals swings in slow motion at a ball that is not there.", ["TC", 92]],
+    ["Ben Hogan practised so slowly that the ball moved about an inch.", ["LB", 72]],
+    ["Then climb. Go as fast as you can while it is still right.", ["PP", 36]],
+    ["When four players touched the ball in two seconds before a lay-up, Wooden gave a nod, a whistle and “Now do it again. Faster.”", ["CW", 159]],
+    [
+     "Waitzkin’s rule for punches and for chess is the same: you must be able to do it slowly before you can hope to do it right at speed.",
+     ["AL", 92]
+    ]
    ],
    "run": [
     "Do the chunk at about half speed.",
@@ -213,15 +248,27 @@
   {
    "t": "Reach, look, fix",
    "s": "The loop every good rep runs through",
-   "claim": ["Pick a target. Reach for it. Look hard at the gap. Fix one thing and go again. A session is this loop, run many times, and nothing else counts as much."],
+   "claim": [
+    "Pick a target. Reach for it. Look hard at the gap. Fix one thing and go again. A session is this loop, run many times, and nothing else counts as much."
+   ],
    "fig": "loop",
    "points": [
-    ["Clarissa, a thirteen-year-old clarinettist of average ability, did a month’s practice in about five minutes. She stopped at every wrong note, found it, fixed it and went back.",["LB",52]],
-    ["The gap matters most in the first instant. People who look straight at an error learn significantly more than people who look away.",["LB",67]],
-    ["Ericsson’s version for people with no teacher: focus, feedback, fix it.",["PK",172]],
-    ["Turn the fault into an instruction. “Stay between your man and the goal” can be done. “Don’t get caught out” cannot.",["PP",114]],
-    ["Go into each rep with one focus, and point it at the target instead of at your own body.",["LC","4"]],
-    ["When experts miss, they do not blame luck or themselves. They look for the part of the strategy to fix.",["TC",96]]
+    [
+     "Clarissa, a thirteen-year-old clarinettist of average ability, did a month’s practice in about five minutes. She stopped at every wrong note, found it, fixed it and went back.",
+     ["LB", 52]
+    ],
+    [
+     "The gap matters most in the first instant. People who look straight at an error learn significantly more than people who look away.",
+     ["LB", 67]
+    ],
+    ["Ericsson’s version for people with no teacher: focus, feedback, fix it.", ["PK", 172]],
+    ["Turn the fault into an instruction. “Stay between your man and the goal” can be done. “Don’t get caught out” cannot.", ["PP", 114]],
+    ["Go into each rep with one focus, and point it at the target instead of at your own body.", ["LC", "4"]],
+    ["When experts miss, they do not blame luck or themselves. They look for the part of the strategy to fix.", ["TC", 96]],
+    [
+     "Before you look at the answer, say where you were unsure. A doctor kept failing a simulation despite hours of feedback. Asked that one question, he got the next round right.",
+     ["GR", 111]
+    ]
    ],
    "run": [
     "Say the target in a few words.",
@@ -243,13 +290,16 @@
   {
    "t": "Fix it five times",
    "s": "One right after one wrong is a draw",
-   "claim": ["Being told what went wrong is critique. Doing it again, right, is correction. Only the second one trains you. One good rep does not cancel one bad one, so correct in multiples."],
+   "claim": [
+    "Being told what went wrong is critique. Doing it again, right, is correction. Only the second one trains you. One good rep does not cancel one bad one, so correct in multiples."
+   ],
    "points": [
-    ["After a fix, do it five more times.",["PP",55]],
-    ["Three misses and then a hit is one in four. It is a warning, not a win.",["PP",35]],
-    ["Redo it now. Advice fades on the walk to the back of the line, so go to the front.",["PP",55]],
-    ["The sandwich: do it right, do it wrong on purpose, do it right again. The mistake loses its disguise.",["LB",83]],
-    ["At the first perfect rep, freeze and replay how it felt. That is the new starting line. “Practice begins when you get it right.”",["LB",76]]
+    ["After a fix, do it five more times.", ["PP", 55]],
+    ["Three misses and then a hit is one in four. It is a warning, not a win.", ["PP", 35]],
+    ["Redo it now. Advice fades on the walk to the back of the line, so go to the front.", ["PP", 55]],
+    ["The sandwich: do it right, do it wrong on purpose, do it right again. The mistake loses its disguise.", ["LB", 83]],
+    ["At the first perfect rep, freeze and replay how it felt. That is the new starting line. “Practice begins when you get it right.”", ["LB", 76]],
+    ["One doctor’s trainer called it a day only after four perfect runs in a row. After that comes a new stretch goal.", ["GR", 112]]
    ],
    "run": [
     "Miss. Name it.",
@@ -272,11 +322,17 @@
    "s": "Take off your watch and keep score",
    "claim": ["Time on the clock measures patience. Count good reps instead, and make the count something you want to beat."],
    "points": [
-    ["Five intense reps of the new song, not twenty minutes of piano. Twenty-five good swings per club, not an hour of golf balls.",["LB",54]],
-    ["If it can be counted, it can be turned into a game. Score the week, then try to beat it.",["LB",63]],
-    ["Playing a passage twenty times is a chore. Playing it perfectly five times in a row, with a miss sending you to zero, is a contest.",["LB",88]],
-    ["Tiger Woods rarely hit more than 25 balls in a row. Then he stopped to think about what he had just done.",["TO",85]],
-    ["Dan McLaughlin putted from six spots, seventeen rounds, 102 putts, and logged every score. The spreadsheet showed him what to work on.",["PK",188]]
+    ["Five intense reps of the new song, not twenty minutes of piano. Twenty-five good swings per club, not an hour of golf balls.", ["LB", 54]],
+    ["If it can be counted, it can be turned into a game. Score the week, then try to beat it.", ["LB", 63]],
+    [
+     "Playing a passage twenty times is a chore. Playing it perfectly five times in a row, with a miss sending you to zero, is a contest.",
+     ["LB", 88]
+    ],
+    ["Tiger Woods rarely hit more than 25 balls in a row. Then he stopped to think about what he had just done.", ["TO", 85]],
+    [
+     "Dan McLaughlin putted from six spots, seventeen rounds, 102 putts, and logged every score. The spreadsheet showed him what to work on.",
+     ["PK", 188]
+    ]
    ],
    "run": [
     "Set a target in reps or in a row, never in minutes.",
@@ -300,30 +356,26 @@
    "claim": ["When a chunk becomes comfortable, you do not need a new one. Take something away, or turn something up, and the old one is hard again."],
    "table": {
     "title": "Seven constraints",
-    "head": ["Constraint","What it does"],
+    "head": ["Constraint", "What it does"],
     "rows": [
-     ["Shrink the space","More reps, more urgency, a clearer goal"],
-     ["Close your eyes","Removes distraction and wakes the other senses"],
-     ["Mime it","Leaves only the essential action"],
-     ["Exaggerate it","Shows you where the edges are"],
-     ["Hide the result","Wooden’s no-shot drill: run the play, never shoot, and attention stays on the process"],
-     ["Break the rhythm","Uneven notes force each link to be made quickly"],
-     ["Overspeed","Ten to twenty percent faster than comfortable shows what is slowing you"]
+     ["Shrink the space", "More reps, more urgency, a clearer goal"],
+     ["Close your eyes", "Removes distraction and wakes the other senses"],
+     ["Mime it", "Leaves only the essential action"],
+     ["Exaggerate it", "Shows you where the edges are"],
+     ["Hide the result", "Wooden’s no-shot drill: run the play, never shoot, and attention stays on the process"],
+     ["Break the rhythm", "Uneven notes force each link to be made quickly"],
+     ["Overspeed", "Ten to twenty percent faster than comfortable shows what is slowing you"]
     ],
-    "ref": [
-     ["LB",70],
-     ["LB",74],
-     ["LB",75],
-     ["LB",79],
-     ["CW",263],
-     ["TC",94],
-     ["PK",176]
-    ]
+    "ref": [["LB", 70], ["LB", 74], ["LB", 75], ["LB", 79], ["CW", 263], ["TC", 94], ["PK", 176]]
    },
    "points": [
-    ["Barcelona trained ball control in a room slightly bigger than a bathroom: two players, one ball, longest possession wins.",["LB",70]],
-    ["Climbers who ran out of hard routes made the old ones harder, with less equipment or a stopwatch.",["RE",25]],
-    ["Ask two things: what is the least space these reps need, and where is extra space getting in the way?",["LB",71]]
+    ["Barcelona trained ball control in a room slightly bigger than a bathroom: two players, one ball, longest possession wins.", ["LB", 70]],
+    ["Climbers who ran out of hard routes made the old ones harder, with less equipment or a stopwatch.", ["RE", 25]],
+    ["Ask two things: what is the least space these reps need, and where is extra space getting in the way?", ["LB", 71]],
+    [
+     "Take away your stronger side. A right-handed player can play left-handed for a few months, without waiting for an injury to force it.",
+     ["AL", 102]
+    ]
    ],
    "run": [
     "Take a chunk you now get right four times in five.",
@@ -344,14 +396,25 @@
   {
    "t": "Put it back together",
    "s": "From drill to the real thing, in steps",
-   "claim": ["A chunk mastered alone is not yet a skill. Join it to its neighbours, then mix it with others, then use it where you cannot see it coming. Go in steps. Jumping from the first drill to the big day is chaos."],
+   "claim": [
+    "A chunk mastered alone is not yet a skill. Join it to its neighbours, then mix it with others, then use it where you cannot see it coming. Go in steps. Jumping from the first drill to the big day is chaos."
+   ],
    "fig": "ladder",
    "points": [
-    ["A drill distorts the game so you can fix one thing many times. A scrimmage copies the game and tells you whether you are ready. Use the first to learn and the second to check.",["PP",53]],
-    ["In one study, basketball novices who went from blocked passes to random ones did best two days later, though nobody could see a difference during practice.",["LC","1"]],
-    ["Choosing the right move is a skill of its own. Start each run the same way, then let it take a different turn.",["PP",68]],
-    ["Make the setting real: the room, the posture, the noise. What you learn in one place comes back best in the same place.",["PP",69]],
-    ["A warning. If the parts are closely woven, drilling one alone may not carry over, and could even hurt the whole. Practise the joins too.",["RE",345]]
+    [
+     "A drill distorts the game so you can fix one thing many times. A scrimmage copies the game and tells you whether you are ready. Use the first to learn and the second to check.",
+     ["PP", 53]
+    ],
+    [
+     "In one study, basketball novices who went from blocked passes to random ones did best two days later, though nobody could see a difference during practice.",
+     ["LC", "1"]
+    ],
+    ["Choosing the right move is a skill of its own. Start each run the same way, then let it take a different turn.", ["PP", 68]],
+    ["Make the setting real: the room, the posture, the noise. What you learn in one place comes back best in the same place.", ["PP", 69]],
+    [
+     "A warning. If the parts are closely woven, drilling one alone may not carry over, and could even hurt the whole. Practise the joins too.",
+     ["RE", 345]
+    ]
    ],
    "run": [
     "Do the chunk with the piece before it and the piece after it.",
@@ -374,12 +437,16 @@
    "s": "Quit fresh, write it down, sleep on it",
    "claim": ["Tired practice teaches tired habits. When the focus goes, the session is over, whatever the clock says. The last two minutes are for tomorrow."],
    "points": [
-    ["Fatigue brings errors, and errors bring shortcuts that become habits. When exhaustion creeps in, quit.",["LB",91]],
-    ["Full effort for less time beats seventy percent for longer. Beginners should start short and build up.",["PK",167]],
-    ["Experts work in sessions of about an hour, then a break, with a ceiling of about four hours a day.",["RE",37]],
-    ["Wooden’s staff met every day to go over yesterday’s practice: what worked, what needs more, what to add. Only then did they plan today’s.",["CW",257]],
-    ["End with something you enjoy, like a sweet after a meal.",["LB",94]],
-    ["Just before sleep, play a film in your head of the thing done perfectly.",["LB",93]]
+    ["Fatigue brings errors, and errors bring shortcuts that become habits. When exhaustion creeps in, quit.", ["LB", 91]],
+    ["Full effort for less time beats seventy percent for longer. Beginners should start short and build up.", ["PK", 167]],
+    ["Experts work in sessions of about an hour, then a break, with a ceiling of about four hours a day.", ["RE", 37]],
+    [
+     "Wooden’s staff met every day to go over yesterday’s practice: what worked, what needs more, what to add. Only then did they plan today’s.",
+     ["CW", 257]
+    ],
+    ["End with something you enjoy, like a sweet after a meal.", ["LB", 94]],
+    ["Just before sleep, play a film in your head of the thing done perfectly.", ["LB", 93]],
+    ["Duckworth reports the same limits: about an hour before a break, and three to five hours in a day even for the best.", ["GR", 115]]
    ],
    "run": [
     "Stop at the first run of careless misses.",
@@ -396,73 +463,126 @@
     "Art": "Stop with one drawing unfinished. You will want to come back to it.",
     "Business": "After the last call, write the one line to rehearse before the first call tomorrow."
    }
+  },
+  {
+   "t": "Work in waves",
+   "s": "Hard, then nothing at all, then hard again",
+   "claim": [
+    "Concentration works in pulses. Push, let go completely for a minute, and come back. The rest is not lost time. It is what makes the next push possible."
+   ],
+   "points": [
+    ["One question from a sports psychologist changed Waitzkin’s whole approach. Is your thinking better after you have relaxed?", ["AL", 133]],
+    ["His own records answered it. Good games had crisp thinks of two to ten minutes. Long ones, over twenty, often led to an error.", ["AL", 134]],
+    [
+     "After about fourteen minutes on one problem his thinking began to repeat itself. That was the sign to let go briefly and start fresh.",
+     ["AL", 135]
+    ],
+    ["The centre where he trained found that top performers in nearly every field use recovery periods as a matter of routine.", ["AL", 134]],
+    ["It works for reading too. When you lose focus on a book, put it down, breathe and pick it up again.", ["AL", 137]]
+   ],
+   "run": [
+    "Note the time when you start a hard piece of thinking.",
+    "Work until your thoughts begin to repeat. Note the time again. That is your wave, for now.",
+    "Let go completely for one minute: stand up, drink water, wash your face. No phone.",
+    "Come back and look at the problem as if it were new.",
+    "Stop when a minute no longer refreshes you. Then you need a proper break."
+   ],
+   "drill": "Wave and full release",
+   "goal": 4,
+   "ana": "Nobody rows by pulling all the time. The blade has to come out of the water before the next stroke.",
+   "hook": "You have been staring at the same problem and thinking the same thought.",
+   "lens": {
+    "Law": "One problem question, one minute at the window, then the next.",
+    "Art": "Step back from the easel before you are stuck, not after.",
+    "Business": "After each call, stand up before you dial again."
+   },
+   "fig": "waves"
+  },
+  {
+   "t": "Make smaller circles",
+   "s": "Learn it large, then shrink it without losing the power",
+   "claim": [
+    "First learn the full, slow, exaggerated version, until you know how right feels. Then take a little away at a time. What survives is the part that was doing the work."
+   ],
+   "points": [
+    [
+     "Waitzkin’s name for it is making smaller circles. Absorb the full movement, then shrink it a little at a time without losing its power.",
+     ["AL", 92]
+    ],
+    ["His order for a punch: slow and large, then faster, then against a bag, until only the feeling is left and thinking stops.", ["AL", 93]],
+    ["Shrink in steps so small that you hardly notice them, and check each one against the feeling of the full version.", ["AL", 94]],
+    ["A trained singer who cannot hear the speakers still sings well, because she knows how each note should feel.", ["AL", 93]],
+    ["Get one small thing truly right and the feeling of it becomes your standard for everything else.", ["AL", 166]]
+   ],
+   "run": [
+    "Do the full version slowly, with every part in it.",
+    "Repeat until you know how a right one feels.",
+    "Make it a little shorter or smaller.",
+    "Compare it with the feeling of the full one. If something is lost, go back one step.",
+    "Keep going until you cannot take away any more."
+   ],
+   "drill": "Smaller, still whole",
+   "goal": 5,
+   "ana": "Stock on a low flame. Every hour there is less in the pot, and it tastes of more.",
+   "hook": "You can do it, but it is long, loud or full of effort.",
+   "lens": {
+    "Law": "A two-page case note, then half a page, then three lines that still hold the reasoning.",
+    "Art": "A figure in forty lines, then twenty, then eight.",
+    "Business": "A ten-minute pitch, then two minutes, then one sentence."
+   }
   }
  ],
  "boundary": {
   "title": "Deep practice, or just busy?",
   "intro": "Eight things people call practice, and what each one really does.",
-  "head": ["What you are doing","Does it build the skill?","Why"],
+  "head": ["What you are doing", "Does it build the skill?", "Why"],
   "rows": [
-   [
-    "Playing it through again",
-    "Hardly",
-    " “I just played it” is naive practice. Repetition alone keeps you where you are.",
-    ["PK",33]
-   ],
+   ["Playing it through again", "Hardly", " “I just played it” is naive practice. Repetition alone keeps you where you are.", ["PK", 33]],
    [
     "Performing or competing",
     "A little",
     "The aim is today’s result, so you use what already works. The shot you missed may not come round again for several matches.",
-    ["RE",34]
+    ["RE", 34]
    ],
-   [
-    "Playing for fun, or flow",
-    "Not much",
-    "Pleasant and worth having, but there is no explicit goal and no correction.",
-    ["RE",38]
-   ],
-   [
-    "A scrimmage or mock",
-    "Tests it",
-    "It shows whether you are ready. It is usually the slower teacher.",
-    ["PP",54]
-   ],
-   [
-    "Watching or reading a model",
-    "Prepares it",
-    "It gives you the picture. The skill comes from trying to reproduce it and failing.",
-    ["PK",173]
-   ],
-   [
-    "Purposeful practice alone",
-    "Yes",
-    "Clear goal, full focus, feedback, outside your comfort zone.",
-    ["PK",40]
-   ],
-   [
-    "Deliberate practice with a teacher",
-    "Yes, most",
-    "All of that, plus someone who knows the way and designs the next step.",
-    ["PK",115]
-   ],
+   ["Playing for fun, or flow", "Not much", "Pleasant and worth having, but there is no explicit goal and no correction.", ["RE", 38]],
+   ["A scrimmage or mock", "Tests it", "It shows whether you are ready. It is usually the slower teacher.", ["PP", 54]],
+   ["Watching or reading a model", "Prepares it", "It gives you the picture. The skill comes from trying to reproduce it and failing.", ["PK", 173]],
+   ["Purposeful practice alone", "Yes", "Clear goal, full focus, feedback, outside your comfort zone.", ["PK", 40]],
+   ["Deliberate practice with a teacher", "Yes, most", "All of that, plus someone who knows the way and designs the next step.", ["PK", 115]],
    [
     "The real activity, when that is the skill",
     "Yes, if you study it",
     "Sight-reading was best predicted by accompanying others and by repertoire, not by drills. Do it, spot the weak points, then drill those.",
-    ["RE",51]
+    ["RE", 51]
    ]
   ]
  },
  "challenge": [
-  ["You do ten reps and all ten are clean. Good session?","Good rehearsal, not a learning session. At a hundred percent you are in the comfort zone. Add speed, length or a constraint, unless you were deliberately locking it in.",["LB",51]],
-  ["You miss three times, then get it right and move on. What have you practised?","Mostly the miss. One in four is a worry, not a win. Fix it, then do five clean ones.",["PP",35]],
-  ["Your drill scores rise all week and the real thing does not improve. What do you check first?","Whether you ever left the drill. Mix the chunks, copy the real setting, then run a cold first attempt to see what truly stuck.",["LC","1"]]
+  [
+   "You do ten reps and all ten are clean. Good session?",
+   "Good rehearsal, not a learning session. At a hundred percent you are in the comfort zone. Add speed, length or a constraint, unless you were deliberately locking it in.",
+   ["LB", 51]
+  ],
+  [
+   "You miss three times, then get it right and move on. What have you practised?",
+   "Mostly the miss. One in four is a worry, not a win. Fix it, then do five clean ones.",
+   ["PP", 35]
+  ],
+  [
+   "Your drill scores rise all week and the real thing does not improve. What do you check first?",
+   "Whether you ever left the drill. Mix the chunks, copy the real setting, then run a cold first attempt to see what truly stuck.",
+   ["LC", "1"]
+  ]
  ],
- "extra": ["Behind several of these: Ericsson, Krampe and Tesch-Römer, “The Role of Deliberate Practice in the Acquisition of Expert Performance”, Psychological Review, 1993."],
+ "extra": [
+  "Behind several of these: Ericsson, Krampe and Tesch-Römer, “The Role of Deliberate Practice in the Acquisition of Expert Performance”, Psychological Review, 1993."
+ ],
  "caveats": [
   "“How to run it” steps are my arrangement of the drills on the cited pages. Where a step gives a number the page does not, such as “about half speed”, the number is mine.",
   "The 50 and 80 percent lines are Coyle’s rule of thumb, repeated by Winkelman. They are not a measured threshold, and Practice Perfect aims for a higher rate. See Clashes.",
   "Many of the stories, such as Clarissa and Meadowmount, are reported cases and not controlled studies.",
-  "How much of expertise practice explains is still disputed. See Clashes."
+  "How much of expertise practice explains is still disputed. See Clashes.",
+  "Fourteen minutes was one chess player’s limit, found from his own records. Find yours.",
+  "Waves and smaller circles come from Waitzkin’s own experience as a competitor. He reports no controlled test of them."
  ]
 }

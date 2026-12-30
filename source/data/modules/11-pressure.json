@@ -6,22 +6,27 @@
  "when": "I have a big day coming, or just had one",
  "unit": "Perform",
  "icon": "shield-check",
- "tags": "nervous nerves anxiety exam moot interview pitch performance stage fail",
+ "tags": "nervous nerves anxiety exam moot interview pitch performance stage fail anger angry irritated focus routine calm mistake setback",
  "hero": "How you practise is how you play.",
  "heroBy": "John Wooden’s understanding, as Steve Jamison puts it",
- "heroRef": ["CW",156],
+ "heroRef": ["CW", 156],
  "note": "On the day you do not rise to the occasion. You fall back on what is automatic. So most of this module happens before the day.",
- "groups": [[0,"Weeks before"],[3,"The day itself"],[7,"Straight after"]],
+ "groups": [[0, "Weeks before"], [3, "The day itself"], [7, "Straight after"], [9, "Train your head"]],
  "rails": [
   {
    "t": "Make it automatic first",
    "s": "Under stress you get your habits, not your plans",
-   "claim": ["Pressure takes away spare attention. Whatever still needs attention falls over. So decide what has to work on the day and practise that well past the point where you can do it."],
+   "claim": [
+    "Pressure takes away spare attention. Whatever still needs attention falls over. So decide what has to work on the day and practise that well past the point where you can do it."
+   ],
    "points": [
-    ["Under load the mind falls back on habit. Good service staff are calm with an angry customer because they have practised calm, not because they decide to be calm.",["PP",40]],
-    ["A fast ball arrives in about four-tenths of a second, and awareness takes about half a second. You cannot think your way to it.",["PP",41]],
-    ["Doing the details right becomes a habit, and habits stand up under pressure.",["CW",150]],
-    ["Johan Cruyff’s gift was the speed of his basics. Talented friends failed when they had half a metre instead of two.",["PP",43]]
+    [
+     "Under load the mind falls back on habit. Good service staff are calm with an angry customer because they have practised calm, not because they decide to be calm.",
+     ["PP", 40]
+    ],
+    ["A fast ball arrives in about four-tenths of a second, and awareness takes about half a second. You cannot think your way to it.", ["PP", 41]],
+    ["Doing the details right becomes a habit, and habits stand up under pressure.", ["CW", 150]],
+    ["Johan Cruyff’s gift was the speed of his basics. Talented friends failed when they had half a metre instead of two.", ["PP", 43]]
    ],
    "run": [
     "List what must work even if you are shaking.",
@@ -42,25 +47,37 @@
   {
    "t": "Rehearse the conditions",
    "s": "Same clock, same clothes, same awkwardness",
-   "claim": ["Practice in peace prepares you for peace. Bring in the noise, the clock, the audience and the shoes, one at a time, until the day itself feels familiar."],
+   "claim": [
+    "Practice in peace prepares you for peace. Bring in the noise, the clock, the audience and the shoes, one at a time, until the day itself feels familiar."
+   ],
    "fig": "conditions",
    "points": [
-    ["Before the 2011 raid on Bin Laden’s house, the team rehearsed for three weeks in full-size copies, dozens of times, under varied conditions.",["LB",107]],
-    ["People trained with an outward focus held up in a stressful test. So train the focus you will want on the day.",["LC","4"]],
-    ["Shoot the free throws in the middle of a scrimmage, when you are tired and someone has just fouled you.",["LB",89]],
-    ["An empty room is better than nothing. One real person is better than an empty room, and best is someone who will be there on the day.",["PP",153]]
+    [
+     "Before the 2011 raid on Bin Laden’s house, the team rehearsed for three weeks in full-size copies, dozens of times, under varied conditions.",
+     ["LB", 107]
+    ],
+    ["People trained with an outward focus held up in a stressful test. So train the focus you will want on the day.", ["LC", "4"]],
+    ["Shoot the free throws in the middle of a scrimmage, when you are tired and someone has just fouled you.", ["LB", 89]],
+    [
+     "An empty room is better than nothing. One real person is better than an empty room, and best is someone who will be there on the day.",
+     ["PP", 153]
+    ],
+    [
+     "Failing a course and told to drop it, Duckworth stayed. She practised the hardest problems against the clock until nothing in the exam could surprise her. She aced the final.",
+     ["GR", 152]
+    ]
    ],
    "table": {
     "title": "Turn the dials up one at a time",
-    "head": ["Dial","Gentle","Full"],
+    "head": ["Dial", "Gentle", "Full"],
     "rows": [
-     ["Clock","No limit","Ten percent less than you will have"],
-     ["Audience","Phone camera","Someone whose opinion you mind"],
-     ["Interruptions","None","Questions at the worst moment"],
-     ["Second chances","Restart freely","One attempt, whatever happens"],
-     ["Body","Rested","After stairs, or at the end of the day"]
+     ["Clock", "No limit", "Ten percent less than you will have"],
+     ["Audience", "Phone camera", "Someone whose opinion you mind"],
+     ["Interruptions", "None", "Questions at the worst moment"],
+     ["Second chances", "Restart freely", "One attempt, whatever happens"],
+     ["Body", "Rested", "After stairs, or at the end of the day"]
     ],
-    "ref": [["PP",53],["PP",153],["LB",89]]
+    "ref": [["PP", 53], ["PP", 153], ["LB", 89]]
    },
    "run": [
     "Choose two dials.",
@@ -82,12 +99,20 @@
   {
    "t": "Drill the disasters",
    "s": "Plan the five things that could go wrong",
-   "claim": ["Surprise is what turns a small mistake into a collapse. Decide in advance what you will do when it happens, and practise doing it. Then it is only an item on the list."],
+   "claim": [
+    "Surprise is what turns a small mistake into a collapse. Decide in advance what you will do when it happens, and practise doing it. Then it is only an item on the list."
+   ],
    "points": [
-    ["Practise failing well. Service staff rehearse the call that cannot be solved: apologise, pass it on quickly, move to the next.",["PP",126]],
-    ["Surgeons picture the operation first and mark the trouble spots. When the body disagrees with the picture, they slow down and think again.",["PK",89]],
-    ["George, a new principal, wrote the staff’s likely comments on cards and answered each aloud before his first meeting. Bad answer? He did it again at once.",["PP",52]],
-    ["Batters who knew the state of the game in advance decided faster and more accurately. Expecting things buys time.",["RE",341]]
+    ["Practise failing well. Service staff rehearse the call that cannot be solved: apologise, pass it on quickly, move to the next.", ["PP", 126]],
+    [
+     "Surgeons picture the operation first and mark the trouble spots. When the body disagrees with the picture, they slow down and think again.",
+     ["PK", 89]
+    ],
+    [
+     "George, a new principal, wrote the staff’s likely comments on cards and answered each aloud before his first meeting. Bad answer? He did it again at once.",
+     ["PP", 52]
+    ],
+    ["Batters who knew the state of the game in advance decided faster and more accurately. Expecting things buys time.", ["RE", 341]]
    ],
    "run": [
     "Write five cards: what could go wrong.",
@@ -109,12 +134,17 @@
   {
    "t": "Set a job, not a result",
    "s": "Something you control from start to finish",
-   "claim": ["Before you go in, give yourself a task that you can do whatever happens. “Win” is a wish. “Ask three open questions” is a job, and a busy mind has less room for fear."],
+   "claim": [
+    "Before you go in, give yourself a task that you can do whatever happens. “Win” is a wish. “Ask three open questions” is a job, and a busy mind has less room for fear."
+   ],
    "points": [
-    ["The best performers go in with a process goal and a plan for the technique: which words to listen for, which questions to ask.",["TO",142]],
-    ["Wooden did not talk about winning. Never, says one of his players. Give practice the best you have, give the game the best you have.",["CW",173]],
-    ["Look up at the scoreboard and someone steals the ball.",["CW",174]],
-    ["Prepare for every opponent in the same way. Respect all and fear none.",["CW",174]]
+    ["The best performers go in with a process goal and a plan for the technique: which words to listen for, which questions to ask.", ["TO", 142]],
+    [
+     "Wooden did not talk about winning. Never, says one of his players. Give practice the best you have, give the game the best you have.",
+     ["CW", 173]
+    ],
+    ["Look up at the scoreboard and someone steals the ball.", ["CW", 174]],
+    ["Prepare for every opponent in the same way. Respect all and fear none.", ["CW", 174]]
    ],
    "run": [
     "Write one sentence: my job today is to ___.",
@@ -135,12 +165,20 @@
   {
    "t": "Look outward when it matters",
    "s": "Watch the target, not yourself",
-   "claim": ["Choking is usually attention turned inward. You begin to supervise something that was running well by itself. Put your eyes and your mind on the target and leave the machinery alone."],
+   "claim": [
+    "Choking is usually attention turned inward. You begin to supervise something that was running well by itself. Put your eyes and your mind on the target and leave the machinery alone."
+   ],
    "points": [
-    ["In a batting simulator, experts in a slump could describe their own swing better than when they were hitting well. They had been watching it.",["LC","4"]],
-    ["For skilled batters the best focus was the flight of the ball and the worst was their own hands. For beginners it was the other way about.",["LC","4"]],
-    ["Skilled golfers did best thinking of ball flight and target, even when they were anxious.",["LC","5"]],
-    ["You cannot choke on a thought you are not thinking, so stock your head with better ones in practice.",["LC","4"]]
+    [
+     "In a batting simulator, experts in a slump could describe their own swing better than when they were hitting well. They had been watching it.",
+     ["LC", "4"]
+    ],
+    [
+     "For skilled batters the best focus was the flight of the ball and the worst was their own hands. For beginners it was the other way about.",
+     ["LC", "4"]
+    ],
+    ["Skilled golfers did best thinking of ball flight and target, even when they were anxious.", ["LC", "5"]],
+    ["You cannot choke on a thought you are not thinking, so stock your head with better ones in practice.", ["LC", "4"]]
    ],
    "run": [
     "Choose one outward cue in practice, weeks ahead.",
@@ -161,12 +199,21 @@
   {
    "t": "Stay level",
    "s": "Intensity, yes. Drama, no",
-   "claim": ["A peak is always followed by a valley. The people who perform well most often are the ones who look the same when they are winning and when they are losing. It is a practised look, and it spreads."],
+   "claim": [
+    "A peak is always followed by a valley. The people who perform well most often are the ones who look the same when they are winning and when they are losing. It is a practised look, and it spreads."
+   ],
    "points": [
-    ["UCLA fell behind 18 to 2. Wooden sat there with his rolled-up programme as if nothing had happened. His players decided there was nothing to worry about, and in games like that they lost only once.",["CW",141]],
-    ["He gave no rousing speeches. Every artificial peak brings a valley.",["CW",142]],
-    ["It was not his nature. It took him years, and he said that he never mastered it completely.",["CW",143]],
-    ["When something surprises you, ask yourself: do I understand this? Am I angry? Do I need a different plan?",["TO",143]]
+    [
+     "UCLA fell behind 18 to 2. Wooden sat there with his rolled-up programme as if nothing had happened. His players decided there was nothing to worry about, and in games like that they lost only once.",
+     ["CW", 141]
+    ],
+    ["He gave no rousing speeches. Every artificial peak brings a valley.", ["CW", 142]],
+    ["It was not his nature. It took him years, and he said that he never mastered it completely.", ["CW", 143]],
+    ["When something surprises you, ask yourself: do I understand this? Am I angry? Do I need a different plan?", ["TO", 143]],
+    [
+     "Level is not the same as numb. Waitzkin names three choices: be ruled by the feeling, shut it out, or use it. He came to trust the third.",
+     ["AL", 148]
+    ]
    ],
    "run": [
     "Choose a neutral reset: one slow breath out, shoulders down, feet flat.",
@@ -187,12 +234,17 @@
   {
    "t": "Remind, do not teach",
    "s": "Nothing new on the day",
-   "claim": ["The day is for using what you have. New advice, new kit and new ideas compete with what you know, just when you can least afford it. Allow yourself reminders of a word or two and nothing else."],
+   "claim": [
+    "The day is for using what you have. New advice, new kit and new ideas compete with what you know, just when you can least afford it. Allow yourself reminders of a word or two and nothing else."
+   ],
    "points": [
-    ["You cannot learn and perform at once. Teach in practice. In the game, only cue and remind.",["PP",152]],
-    ["Before one final Wooden drew where to stand for the national anthem and said not a word about the opponent. The teaching was finished.",["CW",271]],
-    ["Tennis majors ban coaching during matches. One father once held up a banana to remind his daughter to eat.",["PP",152]],
-    ["For a talk, agree three signals with a friend at the back: slower, stand still, look up.",["PP",153]]
+    ["You cannot learn and perform at once. Teach in practice. In the game, only cue and remind.", ["PP", 152]],
+    [
+     "Before one final Wooden drew where to stand for the national anthem and said not a word about the opponent. The teaching was finished.",
+     ["CW", 271]
+    ],
+    ["Tennis majors ban coaching during matches. One father once held up a banana to remind his daughter to eat.", ["PP", 152]],
+    ["For a talk, agree three signals with a friend at the back: slower, stand still, look up.", ["PP", 153]]
    ],
    "run": [
     "Stop learning new material the day before.",
@@ -205,22 +257,19 @@
    "goal": 3,
    "ana": "Nobody has ever been helped by a new recipe while the guests were taking their coats off.",
    "hook": "You are cramming at the door.",
-   "lens": {
-    "Law": "Card: “Read. Issue. Apply.”",
-    "Art": "Card: “Big. Dark. Stop.”",
-    "Business": "Card: “Ask. Wait. Date.”"
-   }
+   "lens": {"Law": "Card: “Read. Issue. Apply.”", "Art": "Card: “Big. Dark. Stop.”", "Business": "Card: “Ask. Wait. Date.”"}
   },
   {
    "t": "Practise straight after",
    "s": "While the mistakes are still warm",
    "claim": ["The hour after a performance is the most honest teacher you will meet. Everything is fresh. Ten minutes now is worth an evening next week."],
    "points": [
-    ["Jack Nicklaus said that his most useful practice came right after a real round.",["LB",92]],
-    ["The Top Gun questions: What did you notice? What did you do? Why? What were your mistakes? What could you have done differently?",["PK",131]],
-    ["Ordinary golfers blame the weather and their luck far more than champions do. Look for the part of the plan that failed.",["TO",145]],
-    ["See it as data, not as a story. “We played well” teaches nothing. “Four of nine” does.",["PP",158]],
-    ["Then respond by adapting. Average performers avoid the situation next time.",["TO",145]]
+    ["Jack Nicklaus said that his most useful practice came right after a real round.", ["LB", 92]],
+    ["The Top Gun questions: What did you notice? What did you do? Why? What were your mistakes? What could you have done differently?", ["PK", 131]],
+    ["Ordinary golfers blame the weather and their luck far more than champions do. Look for the part of the plan that failed.", ["TO", 145]],
+    ["See it as data, not as a story. “We played well” teaches nothing. “Four of nine” does.", ["PP", 158]],
+    ["Then respond by adapting. Average performers avoid the situation next time.", ["TO", 145]],
+    ["Not between rounds on the same day. Then you rest. One more lesson squeezed in only wears people out.", ["AL", 139]]
    ],
    "run": [
     "Within the hour write three facts, with numbers if you can.",
@@ -244,11 +293,15 @@
    "s": "When it goes badly",
    "claim": ["A bad day tells you about a day. Look at it squarely, take out what is useful, and do not let it write your biography."],
    "points": [
-    ["Arakawa won Olympic gold in 2006. At a very cautious estimate she had fallen on hard ice twenty thousand times on the way.",["TO",215]],
-    ["Things turn out best for those who make the best of how things turn out.",["CW",179]],
-    ["When the dunk was banned, Abdul-Jabbar lost his best weapon. Wooden told him that it would make him more complete. The answer was the sky-hook.",["CW",180]],
-    ["A failure rate and a skill level are two different numbers. The skier who never falls is not pushing.",["PP",123]],
-    ["Take mistakes seriously and never personally.",["LB",67]]
+    ["Arakawa won Olympic gold in 2006. At a very cautious estimate she had fallen on hard ice twenty thousand times on the way.", ["TO", 215]],
+    ["Things turn out best for those who make the best of how things turn out.", ["CW", 179]],
+    [
+     "When the dunk was banned, Abdul-Jabbar lost his best weapon. Wooden told him that it would make him more complete. The answer was the sky-hook.",
+     ["CW", 180]
+    ],
+    ["A failure rate and a skill level are two different numbers. The skier who never falls is not pushing.", ["PP", 123]],
+    ["Take mistakes seriously and never personally.", ["LB", 67]],
+    ["Aim to come back from every setback stronger. If the body must rest, train the mental side.", ["AL", 101]]
    ],
    "run": [
     "Give yourself the evening off. No analysis.",
@@ -266,68 +319,178 @@
     "Art": "Rejected? Ask one juror one question, then submit the next piece.",
     "Business": "Lost the account? Ask why, thank them, and call two others the same day."
    }
+  },
+  {
+   "t": "Build your focus switch",
+   "s": "A short routine that turns concentration on",
+   "claim": [
+    "You already have something that leaves you calm and absorbed. Put the same few steps in front of it every day until the steps bring the calm with them. Then take the steps to work."
+   ],
+   "points": [
+    ["Do not hunt for the perfect song or ritual. Work backwards from something that already makes you calm and focused.", ["AL", 141]],
+    [
+     "Dennis, a businessman, felt it when playing catch with his son. His steps: a light snack, 15 minutes of breathing, 10 of stretching, 10 of Bob Dylan, then the game.",
+     ["AL", 142]
+    ],
+    ["He did it every day for about a month. Then he used the same steps before an important meeting.", ["AL", 142]],
+    ["It worked, because the routine had become linked to the state that always followed it.", ["AL", 143]],
+    ["Then shorten it slowly, so that each version is nearly the same as the last. Dennis got down to about twelve minutes.", ["AL", 145]],
+    ["Keep both. Use the long one when there is time and the short one when there is not.", ["AL", 147]]
+   ],
+   "run": [
+    "Name one thing that already leaves you calm and absorbed.",
+    "Put four short steps before it, such as a snack, slow breathing, a stretch and one song.",
+    "Do the steps, then the thing, every day for about a month.",
+    "Now do the same steps before something that matters.",
+    "Shorten one step at a time. If the calm goes missing, go back to the last version that worked."
+   ],
+   "drill": "Steps, then the calm thing",
+   "goal": 7,
+   "ana": "The smell of a kitchen makes you hungry before you see any food. Nobody taught your stomach that. It noticed.",
+   "hook": "You need to be at your best at a set hour, and your mind arrives late.",
+   "lens": {
+    "Law": "The short version outside the exam hall or the courtroom.",
+    "Art": "The same steps before every drawing session, so that the pencil starts warm.",
+    "Business": "The short version in the car before a client meeting."
+   },
+   "daily": true,
+   "fig": "trigger"
+  },
+  {
+   "t": "Stop the second mistake",
+   "s": "The first one is seldom what sinks you",
+   "claim": [
+    "After a slip you go on judging things as they were before it. You try to win back what has gone, and that is how one error becomes four. Look again at what is true now."
+   ],
+   "points": [
+    ["The first error seldom loses the game. The second, third and fourth do, because you are still upset about the first.", ["AL", 54]],
+    ["After a slip you keep judging the position by what it was. You reject sound moves and push for a win that has gone.", ["AL", 55]],
+    ["Ways to come back: two or three deep breaths, cold water on the face, or a fifty-yard sprint outside.", ["AL", 56]],
+    ["Picture two lines side by side, time and your attention. After a mistake attention stops and time goes on.", ["AL", 57]],
+    ["Good performers build on a missed line. If you depend on perfection, one error brings fear and confusion.", ["AL", 55]]
+   ],
+   "run": [
+    "Say to yourself: that was then.",
+    "Take two or three slow breaths, or put cold water on your face.",
+    "Look again as if you had just walked in. What is true now?",
+    "Choose the next move from there, and not from where you were.",
+    "Leave the review for afterwards."
+   ],
+   "drill": "Slip, breath, fresh look",
+   "goal": 8,
+   "ana": "You miss your turning. The satnav does not sulk about it. It says: recalculating.",
+   "hook": "You have just made a mistake and you are still thinking about it.",
+   "lens": {
+    "Law": "You misread question one. Close it, breathe, and read question two as a new paper.",
+    "Art": "One wrong line. Stop before you “fix” the three good ones around it.",
+    "Business": "You quoted the wrong price. Correct it in one sentence and go back to what the client needs."
+   }
+  },
+  {
+   "t": "Use the irritation",
+   "s": "Anger and nerves are fuel, once you can hold them",
+   "claim": [
+    "A calm that needs a quiet world will break when the world is loud. So practise with the thing that annoys or frightens you, until the feeling points you at the work and not away from it."
+   ],
+   "points": [
+    ["The stages: be thrown by it, block it, watch it pass, then use it. Waitzkin took years over them.", ["AL", 156]],
+    [
+     "Under his anger was fear. He did not know how to handle an attack to the neck, so partners practised it on him for months. A year later he met it calmly.",
+     ["AL", 152]
+    ],
+    ["Someone who gets into your head does you a favour. They have shown you a weakness.", ["AL", 153]],
+    ["Expect nerves and plan to use them. A method that needs perfect calm breaks under enough pressure.", ["AL", 153]],
+    ["Pitchers threw at Keith Hernandez to scare him. It made him play harder, and they learned to stop.", ["AL", 155]],
+    ["Concentration can be like a dry twig, which snaps, or like grass in a storm, which bends.", ["AL", 49]]
+   ],
+   "run": [
+    "Name the feeling. Do not act on it and do not hide it.",
+    "Ask what you are afraid of underneath.",
+    "Have someone you trust do that exact thing to you in practice, gently at first.",
+    "Keep working while they do it.",
+    "On the day, when the feeling comes, take it as the signal to look harder at the task."
+   ],
+   "drill": "Provoked, kept working",
+   "goal": 5,
+   "ana": "You can cover the whole thorny road with leather, or you can make yourself a pair of sandals.",
+   "hook": "One person, noise or remark can throw you off completely.",
+   "lens": {
+    "Law": "A friend interrupts your argument rudely, every thirty seconds.",
+    "Art": "Ask for the comment you dread, then draw for ten minutes.",
+    "Business": "Rehearse with a colleague playing your worst client."
+   }
+  },
+  {
+   "t": "Explain it small",
+   "s": "One cause, for now, that you can fix",
+   "claim": [
+    "It is not the setback that decides what you do next. It is the sentence you tell yourself about it. “I am hopeless” leaves you nothing to do. “I spent too long on question one” gives you a job."
+   ],
+   "points": [
+    ["Optimists meet as many bad events as pessimists. They look for causes that are temporary and specific.", ["GR", 154]],
+    ["“I am a loser” is permanent and covers everything. “I managed my time badly” is specific, and can be fixed.", ["GR", 154]],
+    ["How we explain the event, more than the event, shapes how we feel and what we do next. That can be practised.", ["GR", 155]],
+    ["Everyone has a pessimist inside. Give yours a name, so that you can say when it has turned up.", ["GR", 162]],
+    ["If arguing with the voice does not work, notice it, let it be there and act anyway.", ["GR", 268]],
+    ["A deep habit of pessimism will not go after reading a chapter. For that Duckworth recommends a therapist.", ["GR", 170]],
+    ["When nobody is there to encourage you, say to yourself what you would say to a friend in the same trouble.", ["GR", 270]]
+   ],
+   "run": [
+    "Write down the first explanation that comes to you, however harsh.",
+    "Test it. Does it say always? Does it cover everything about you?",
+    "Rewrite it as one cause that is temporary and specific, and true.",
+    "Turn that cause into one change for next time.",
+    "If the voice goes on, say what you would say to a friend, and carry on."
+   ],
+   "drill": "Rewritten smaller",
+   "goal": 3,
+   "ana": "A good mechanic says “the fan belt has gone”. A bad one says “cars, eh?” and shuts the bonnet.",
+   "hook": "Something went badly and you hear yourself say always, never or “I am just”.",
+   "lens": {
+    "Law": "Not “I am bad at exams” but “I spent forty minutes on question one”.",
+    "Art": "Not “I have no eye” but “I drew the features before the head was right”.",
+    "Business": "Not “I cannot sell” but “I gave a price before I asked what they needed”."
+   }
   }
  ],
  "boundary": {
   "title": "Is this nerves or something else?",
   "intro": "Every way a performance can fall short of practice, and what to fix.",
-  "head": ["What happened","A pressure problem?","Fix it by"],
+  "head": ["What happened", "A pressure problem?", "Fix it by"],
   "rows": [
-   [
-    "Fine alone, shaky with people",
-    "Yes",
-    "Adding an audience in small steps.",
-    ["PP",153]
-   ],
-   [
-    "You began watching yourself",
-    "Yes, choking",
-    "An outward cue that you have trained.",
-    ["LC","4"]
-   ],
-   [
-    "Mind went blank halfway",
-    "Partly",
-    "Landmarks, so that you can rejoin.",
-    ["PK",97]
-   ],
-   [
-    "Ran out of time",
-    "No",
-    "Practising with less time than you will have.",
-    ["PP",53]
-   ],
-   [
-    "Met something you had never seen",
-    "No",
-    "Wider practice and disaster cards.",
-    ["PP",67]
-   ],
-   [
-    "It was never solid",
-    "No",
-    "More basics. One success in four is a warning, not a result.",
-    ["PP",35]
-   ],
-   [
-    "Tired or hungry",
-    "No",
-    "Sleep, food, and an earlier night.",
-    ["PK",167]
-   ],
-   [
-    "You performed well and still lost",
-    "No",
-    "Nothing. Do not repair what is not broken.",
-    ["CW",178]
-   ]
+   ["Fine alone, shaky with people", "Yes", "Adding an audience in small steps.", ["PP", 153]],
+   ["You began watching yourself", "Yes, choking", "An outward cue that you have trained.", ["LC", "4"]],
+   ["Mind went blank halfway", "Partly", "Landmarks, so that you can rejoin.", ["PK", 97]],
+   ["Ran out of time", "No", "Practising with less time than you will have.", ["PP", 53]],
+   ["Met something you had never seen", "No", "Wider practice and disaster cards.", ["PP", 67]],
+   ["It was never solid", "No", "More basics. One success in four is a warning, not a result.", ["PP", 35]],
+   ["Tired or hungry", "No", "Sleep, food, and an earlier night.", ["PK", 167]],
+   ["You performed well and still lost", "No", "Nothing. Do not repair what is not broken.", ["CW", 178]]
   ]
  },
  "challenge": [
-  ["The night before a big day you find a better method. Use it?","Not tomorrow. Write it down for next week. Tomorrow you use what is automatic.",["PP",152]],
-  ["An expert misses twice and starts to think hard about technique. Will it help?","Probably not. That is how a slump feeds itself. Back to the target. Technique can wait for practice.",["LC","4"]],
-  ["You feel nervous. Does that mean you are not ready?","No. Readiness is what you can do in full conditions. Check your log, not your stomach.",["PP",54]]
+  [
+   "The night before a big day you find a better method. Use it?",
+   "Not tomorrow. Write it down for next week. Tomorrow you use what is automatic.",
+   ["PP", 152]
+  ],
+  [
+   "An expert misses twice and starts to think hard about technique. Will it help?",
+   "Probably not. That is how a slump feeds itself. Back to the target. Technique can wait for practice.",
+   ["LC", "4"]
+  ],
+  [
+   "You feel nervous. Does that mean you are not ready?",
+   "No. Readiness is what you can do in full conditions. Check your log, not your stomach.",
+   ["PP", 54]
+  ]
  ],
- "extra": ["Beilock, Sian. Choke (2010) is the popular book on why skilled people fail under pressure."],
- "caveats": ["The five dials are my summary of advice from several books. “Ten percent less” is my number.","Whether choking comes mainly from self-watching or from distraction is still argued. The Language of Coaching leans to the first. Both probably happen.","This module is about performance nerves. Anxiety that spreads into ordinary life deserves a professional, not an app."]
+ "extra": ["Beilock, Sian. Choke (2010) is the popular book on why skilled people fail under pressure.", "Seligman, Martin. Learned Optimism (1991) is the popular book behind explaining setbacks small."],
+ "caveats": [
+  "The five dials are my summary of advice from several books. “Ten percent less” is my number.",
+  "Whether choking comes mainly from self-watching or from distraction is still argued. The Language of Coaching leans to the first. Both probably happen.",
+  "This module is about performance nerves. Anxiety that spreads into ordinary life deserves a professional, not an app.",
+  "The focus switch and using anger are one competitor’s methods, tried on himself and a few people he coached. They are not tested findings.",
+  "The snack, the breathing and the exercise should suit your own health."
+ ]
 }
