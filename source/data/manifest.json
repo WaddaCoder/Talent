@@ -30,5 +30,6 @@
  "clashes": "clashes.json",
  "people": "people.json",
  "about": "about.json",
- "changelog": [["2.0","The main points of all eight books are now inside the app, by chapter. Every page number opens in the app, search covers all of it, and nothing links out to notes. Content moved to JSON files."],["1.1","Install button and help for the home screen. Lighter icons."],["1.0","First full version: twelve modules, 105 moves, practice log."]]
+ "changelog": [["2.1","New colours: a white page, a yellow top card, and one bright colour for each of the four stages. New app icon to match."],
+  ["2.0","The main points of all eight books are now inside the app, by chapter. Every page number opens in the app, search covers all of it, and nothing links out to notes. Content moved to JSON files."],["1.1","Install button and help for the home screen. Lighter icons."],["1.0","First full version: twelve modules, 105 moves, practice log."]]
 }

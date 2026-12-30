@@ -29,6 +29,8 @@ document.getElementById('dn').onclick=()=>size(step-1);document.getElementById('
 /* ---- moves: every rail in every module, by key such as session-4 ---- */
 const MOVES=MODULES.flatMap(m=>M[m.id].rails.map((r,i)=>({k:m.id+'-'+(i+1),m,r,n:i+1})));
 const move=k=>MOVES.find(x=>x.k===k);
+/* the colour of the stage a module belongs to, see styles.css */
+const stage=m=>'s-'+m.unit.split(' ')[0].toLowerCase();
 const modNo=m=>MODULES.indexOf(m)+1;
 const daily=k=>!!move(k)?.r.daily;
 const saved=()=>get('saved',[]).filter(move);
@@ -59,8 +61,8 @@ const fieldBar=()=>`<div class="tools fields" role="group" aria-label="Your fiel
 const fieldCall=x=>`<div class="call lens"><b>In your field: <span data-fn>${field}</span></b><span class="tag">my example</span><br><span data-fl="${x.k}">${esc(x.r.lens[field])}</span></div>`;
 const saveBtn=k=>{const on=saved().includes(k);return `<button class="pill save ${on?'on':''}" data-save-move="${k}" aria-pressed="${on}">${ic('star')}<span>${on?'Saved':'Save'}</span></button>`};
 const doBtn=k=>`<button class="pill go" data-drill="${k}">${daily(k)?'Track this daily':'Practise this now'}</button>`;
-const moveRow=x=>`<a class="row mv" href="#do-${x.k}">${ic(x.m.icon)}<span><b>${esc(x.r.hook)}</b><small>${esc(x.r.t)}</small></span></a>`;
-function modCard(m){return `<a class="card" href="#m-${m.id}"><span class="num">${modNo(m)}</span>${ic(m.icon,'big')}<span><b>${esc(m.title)}</b><small>${esc(m.sub)}</small></span></a>`}
+const moveRow=x=>`<a class="row mv ${stage(x.m)}" href="#do-${x.k}">${ic(x.m.icon)}<span><b>${esc(x.r.hook)}</b><small>${esc(x.r.t)}</small></span></a>`;
+function modCard(m){return `<a class="card ${stage(m)}" href="#m-${m.id}"><span class="num">${modNo(m)}</span>${ic(m.icon,'big')}<span><b>${esc(m.title)}</b><small>${esc(m.sub)}</small></span></a>`}
 function week(dates){const did=new Set(dates);return `<div class="week" role="img" aria-label="Days practised in the last seven">${[6,5,4,3,2,1,0].map(i=>{const d=ago(i);return `<span class="${did.has(day(d))?'did ':''}${i?'':'now'}"><i></i>${i?d.toLocaleDateString(undefined,{weekday:'narrow'}):'Today'}</span>`}).join('')}</div>`}
 const searchBox=b=>`<input type="search" id="q" ${b?`data-in="${b.id}"`:''} placeholder="${b?'Search this book':'Search moves and all eight books'}" aria-label="Search" autocomplete="off"><div id="res"></div>`;
 /* ---- the way back: each history entry has a number, and pos keeps the scroll place and search it was left with ---- */
@@ -76,7 +78,7 @@ function home(){const nx=live||lastNext(),units=[...new Set(MODULES.map(m=>m.uni
 function now(at){const s=saved(),open=at||get('now','');
  return `<h1>What is going on right now?</h1><p class="mute">Tap the line that sounds like today. ${MOVES.length} cards, each with steps you can start on.</p>${fieldBar()}${searchBox()}
  <div id="mods">${s.length?`<h2>Saved</h2>${s.map(k=>moveRow(move(k))).join('')}`:''}<h2>${s.length?'Everything else':'Where are you?'}</h2>
- ${MODULES.map(m=>`<details class="sit" data-now="${m.id}" id="now-${m.id}" ${open===m.id?'open':''}><summary>${ic(m.icon)}<span>${esc(m.when)}</span></summary>${MOVES.filter(x=>x.m===m).map(moveRow).join('')}</details>`).join('')}</div>`}
+ ${MODULES.map(m=>`<details class="sit ${stage(m)}" data-now="${m.id}" id="now-${m.id}" ${open===m.id?'open':''}><summary>${ic(m.icon)}<span>${esc(m.when)}</span></summary>${MOVES.filter(x=>x.m===m).map(moveRow).join('')}</details>`).join('')}</div>`}
 
 function card(k){const x=move(k),i=MOVES.indexOf(x),p=MOVES[i-1],q=MOVES[i+1],same=y=>y&&y.m===x.m;
  return `<p><a class="ref" href="#now-${x.m.id}">Right now</a></p><div class="hero quick"><small class="where">${ic(x.m.icon)}<a class="ref" href="#m-${x.m.id}">${esc(x.m.title)}</a><span>Move ${x.n}</span></small><h1>${esc(x.r.t)}</h1><p class="when">${esc(x.r.hook)}</p>
@@ -208,19 +210,19 @@ function search(raw){const res=document.getElementById('res'),mods=document.getE
   ||'<p class="mute">Nothing found. Try one plain word, such as slow, exam or nervous.</p>'}
 
 /* ---- routing ---- */
-function draw(keepY,was){const h=location.hash.slice(1)||'home';let tab='home',html,at=null,x,y;
+function draw(keepY,was){const h=location.hash.slice(1)||'home';let tab='home',html,at=null,x,y,own=null;
  if(h==='practice'){tab='practice';html=practice()}
  else if(h==='now'||/^now-/.test(h)){tab='now';const id=h.slice(4);at=MODULES.some(m=>m.id===id)?h:null;html=now(at&&id)}
- else if(/^do-/.test(h)&&(x=move(h.slice(3)))){tab='now';html=card(x.k)}
+ else if(/^do-/.test(h)&&(x=move(h.slice(3)))){tab='now';own=x.m;html=card(x.k)}
  else if((x=/^b-(\w+)$/.exec(h))&&book(x[1])){tab='books';html=bookPage(book(x[1]))}
  else if((x=/^c-(\w+)-(\d+)$/.exec(h))&&book(x[1])?.chapters[x[2]-1]){tab='books';html=chapter(book(x[1]),x[2]-1)}
  else if((x=/^p-(\w+)-(\d+)$/.exec(h))&&(y=POINTS.find(z=>z.b.id===x[1]&&z.p[0]===+x[2]))){tab='books';html=chapter(y.b,y.i,+x[2]);at=y.b.unit==='ch'?null:h}
  else if(h==='books'){tab='books';html=books()}
  else if(h==='clashes'||/^clash-/.test(h)){tab='clashes';html=clashes();at=h==='clashes'?null:h}
  else if(h==='about')html=about();
- else if(/^r-/.test(h)&&(x=move(h.slice(2)))){const o=openSet(x.m.id);o.add(x.n);set('open_'+x.m.id,[...o]);html=module(x.m);at=h}
- else{const m=/^m-/.test(h)&&MODULES.find(x=>'m-'+x.id===h);html=m?module(m):home()}
- main.innerHTML=html;document.querySelectorAll('nav a').forEach(a=>a.dataset.tab===tab?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ else if(/^r-/.test(h)&&(x=move(h.slice(2)))){const o=openSet(x.m.id);o.add(x.n);set('open_'+x.m.id,[...o]);own=x.m;html=module(x.m);at=h}
+ else{const m=/^m-/.test(h)&&MODULES.find(x=>'m-'+x.id===h);own=m;html=m?module(m):home()}
+ main.className='wrap'+(own?' '+stage(own):'');main.innerHTML=html;document.querySelectorAll('nav a').forEach(a=>a.dataset.tab===tab?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  const el=at&&document.getElementById(at);if(el){if(el.tagName==='DETAILS')el.open=true;el.scrollIntoView()}else if(!keepY)scrollTo(0,0);
  if(was){const i=document.getElementById('q');if(i&&was.q){i.value=was.q;more=was.more;search(was.q)}scrollTo(0,was.y)}}
 const go=h=>{if(location.hash==='#'+h)draw();else location.hash=h};

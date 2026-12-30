@@ -1,7 +1,7 @@
 {
  "name": "Talent and Practice",
- "version": "2.0",
- "date": "2026-12-29",
+ "version": "2.1",
+ "date": "2026-12-30",
  "fields": [
   [
    "Law",
@@ -44,6 +44,10 @@
  "people": "people.json",
  "about": "about.json",
  "changelog": [
+  [
+   "2.1",
+   "New colours: a white page, a yellow top card, and one bright colour for each of the four stages. New app icon to match."
+  ],
   [
    "2.0",
    "The main points of all eight books are now inside the app, by chapter. Every page number opens in the app, search covers all of it, and nothing links out to notes. Content moved to JSON files."
