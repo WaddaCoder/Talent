@@ -98,3 +98,4 @@ mark{background:#FFE375;color:inherit;border-radius:3px;padding:0 1px}
 .hero{border-color:transparent}
 /* a tinted button on a tinted panel needs its own ground */
 .hero .pill:not(.on,.go),.run .pill:not(.on,.go),.pg.hit .pill{background:var(--panel)}.sec .side,.fork .q{background:var(--tint)}
+.who{display:flex;flex-wrap:wrap;gap:8px 14px;margin:0;align-items:flex-start}.who>div{flex:1 1 calc(150px*var(--fs));min-width:0}.face{width:96px;height:96px;border-radius:12px;flex:none;display:block}span.face{display:grid;place-items:center;color:var(--main);background:color-mix(in srgb,var(--main) 10%,#fff)}.face svg{width:52px;height:52px;fill:currentColor;display:block}

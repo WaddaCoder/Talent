@@ -1,42 +1,18 @@
 [
- ["Benjamin Franklin", "No teacher, so he made one. He took notes on articles he admired, waited, rewrote them and compared.", ["PK", 168]],
- [
-  "Larisa Preobrazhenskaya",
-  "Spartak Tennis Club, Moscow. Slow-motion strokes with an imaginary ball, and no tournaments for three years.",
-  ["TC", 92]
- ],
- ["John Wooden", "Practice planned on 3x5 cards, to the minute. Yesterday reviewed before today was planned.", ["CW", 255]],
- ["Dorothy DeLay", "Raised the metronome a little after each clean run, until a doubting student was faster than Perlman.", ["PK", 38]],
- ["Hans Jensen", "Cello teacher. Two minutes a day, toughest passage first, every tiny mistake fixed. Six weeks to a hard étude.", ["LB", 60]],
- ["Chris Rock", "Built two hours one minute at a time in small clubs, keeping the laughs and cutting the rest.", ["TO", 89]],
- ["Natalie Coughlin", "Stopped daydreaming through her laps and compared every stroke with the ideal one.", ["PK", 166]],
- ["Barry Zimmerman", "Studied how learners coach themselves: what they do before, during and after the work.", ["TO", 141]],
- [
-  "Bob Mankoff",
-  "About two thousand rejections before his first cartoon was accepted. He studied what the accepted ones shared, then worked on his own style.",
-  ["GR", 71]
- ],
- [
-  "John Irving",
-  "A C minus in English, and severely dyslexic. He allowed himself two or three times as long, and made rewriting the thing he does best.",
-  ["GR", 47]
- ],
- ["Tigran Petrosian", "World chess champion. Sat quietly each morning, noticed his mood and chose a plan to suit it.", ["AL", 157]],
- [
-  "Yuri Razuvaev",
-  "Chess trainer. Studied a pupil’s games before teaching anything, looking for the core of the style and what blocked it.",
-  ["AL", 68]
- ],
- [
-  "Desmond Douglas",
-  "The slowest reactions in the England table tennis team by laboratory test, and thought to be the fastest player in the world. He had learned to read the ball early.",
-  ["BO", 40]
- ],
- [
-  "Chen Xinhua",
-  "Coach. Fired a bucket of a hundred balls at his player, always just past the edge of speed and reach. Later he spent two months on one stroke.",
-  ["BO", 94]
- ],
- ["Oliver Smithies", "Scientist. Kept Saturday mornings for experiments that did not have to be sensible.", ["RA", 230]],
- ["Gunpei Yokoi", "Inventor at Nintendo. Took something cheap, old and well understood, and used it where nobody had.", ["RA", 168]]
+ ["Benjamin Franklin", "No teacher, so he made one. He took notes on articles he admired, waited, rewrote them and compared.", ["PK", 168], "people/franklin.jpg"],
+ ["Larisa Preobrazhenskaya", "Spartak Tennis Club, Moscow. Slow-motion strokes with an imaginary ball, and no tournaments for three years.", ["TC", 92], "icon:tennis-ball"],
+ ["John Wooden", "Practice planned on 3x5 cards, to the minute. Yesterday reviewed before today was planned.", ["CW", 255], "people/wooden.jpg"],
+ ["Dorothy DeLay", "Raised the metronome a little after each clean run, until a doubting student was faster than Perlman.", ["PK", 38], "people/delay.jpg"],
+ ["Hans Jensen", "Cello teacher. Two minutes a day, toughest passage first, every tiny mistake fixed. Six weeks to a hard étude.", ["LB", 60], "icon:music-notes"],
+ ["Chris Rock", "Built two hours one minute at a time in small clubs, keeping the laughs and cutting the rest.", ["TO", 89], "people/rock.jpg"],
+ ["Natalie Coughlin", "Stopped daydreaming through her laps and compared every stroke with the ideal one.", ["PK", 166], "people/coughlin.jpg"],
+ ["Barry Zimmerman", "Studied how learners coach themselves: what they do before, during and after the work.", ["TO", 141], "icon:repeat"],
+ ["Bob Mankoff", "About two thousand rejections before his first cartoon was accepted. He studied what the accepted ones shared, then worked on his own style.", ["GR", 71], "icon:pencil-line"],
+ ["John Irving", "A C minus in English, and severely dyslexic. He allowed himself two or three times as long, and made rewriting the thing he does best.", ["GR", 47], "people/irving.jpg"],
+ ["Tigran Petrosian", "World chess champion. Sat quietly each morning, noticed his mood and chose a plan to suit it.", ["AL", 157], "people/petrosian.jpg"],
+ ["Yuri Razuvaev", "Chess trainer. Studied a pupil’s games before teaching anything, looking for the core of the style and what blocked it.", ["AL", 68], "people/razuvaev.jpg"],
+ ["Desmond Douglas", "The slowest reactions in the England table tennis team by laboratory test, and thought to be the fastest player in the world. He had learned to read the ball early.", ["BO", 40], "people/douglas.jpg"],
+ ["Chen Xinhua", "Coach. Fired a bucket of a hundred balls at his player, always just past the edge of speed and reach. Later he spent two months on one stroke.", ["BO", 94], "icon:ping-pong"],
+ ["Oliver Smithies", "Scientist. Kept Saturday mornings for experiments that did not have to be sensible.", ["RA", 230], "people/smithies.jpg"],
+ ["Gunpei Yokoi", "Inventor at Nintendo. Took something cheap, old and well understood, and used it where nobody had.", ["RA", 168], "icon:game-controller"]
 ]

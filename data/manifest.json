@@ -1,6 +1,6 @@
 {
  "name": "Talent and Practice",
- "version": "4.0",
+ "version": "4.1",
  "date": "2026-12-31",
  "fields": [
   [
@@ -48,6 +48,10 @@
  "people": "people.json",
  "about": "about.json",
  "changelog": [
+  [
+   "4.1",
+   "Outline drawings on the people cards, with an icon where no free photo exists. Picture credits in About."
+  ],
   [
    "4.0",
    "Two new books, Bounce and Range, with thirteen new moves, a way to tell whether practice is the right answer at all, seven new clashes and four more people worth copying."
