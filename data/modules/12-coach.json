@@ -159,7 +159,11 @@
     ["The second they reach the new spot, even still groping, push them to the next level.", ["TC", 199]],
     ["If A does not work, try B, then C. Each attempt is a slightly different signal.", ["TC", 198]],
     ["Put them into a stretch as often as you can. Less talking, more reaching.", ["LB", 100]],
-    ["Demanding teachers raise skill. Supportive ones raise happiness and effort. The best do both, so these are two dials and not one.", ["GR", 189]]
+    ["Demanding teachers raise skill. Supportive ones raise happiness and effort. The best do both, so these are two dials and not one.", ["GR", 189]],
+    [
+     "Take help away in small steps. A young skater learned a triple jump on a harness, and her coach removed a little of the support each time.",
+     ["BO", 96]
+    ]
    ],
    "run": [
     "Mark the moment it is right: “There. That one.”",
@@ -196,7 +200,8 @@
     [
      "Essays went back with a note: I have high expectations and I know you can reach them. Twice as many pupils revised, 80 percent against 40.",
      ["GR", 190]
-    ]
+    ],
+    ["Praise for talent carries a hidden message: if this is hard for me, I must not be clever.", ["BO", 144]]
    ],
    "run": ["Name the action.", "Name what it did.", "Stop there. No “but”.", "Then: “Do it again.”", "Once a session, thank someone for a useful mistake."],
    "drill": "Named the action",
@@ -254,7 +259,9 @@
     ],
     ["Brazilian futsal coaches hardly speak. The game says it for them.", ["TC", 202]],
     ["Good questions while you wait: what was your idea, was there another way, did you look for the threat?", ["AL", 20]],
-    ["Being told that you can cope is not enough. People need to master something hard for themselves.", ["GR", 167]]
+    ["Being told that you can cope is not enough. People need to master something hard for themselves.", ["GR", 167]],
+    ["Your hints can do the thinking for them. Everyone feels successful and nobody has learned the idea.", ["RA", 76]],
+    ["Teachers in Japan left about half of the hard questions hard, and sometimes gave one problem a whole lesson.", ["RA", 77]]
    ],
    "run": [
     "Ask yourself: is this an exact skill or a flexible one?",
@@ -353,6 +360,7 @@
   "The five stages of handing over are my own arrangement.",
   "Wooden’s laws are listed slightly differently in different books: sometimes four, sometimes with correction added.",
   "The butterfly story is folklore. It has no single source.",
-  "Praising learning over talent is good manners and good sense, but do not expect wonders. One review of 63 studies put the average effect of growth mindset lessons on marks at 0.05, which is very small. Other researchers, using the same data, found about 0.09, and more for students at risk."
+  "Praising learning over talent is good manners and good sense, but do not expect wonders. One review of 63 studies put the average effect of growth mindset lessons on marks at 0.05, which is very small. Other researchers, using the same data, found about 0.09, and more for students at risk.",
+  "The study in which children praised for being clever did worse afterwards has not repeated well: a 2019 study of 624 children did not find its main effects. Keep the wording as good manners."
  ]
 }

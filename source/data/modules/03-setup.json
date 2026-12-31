@@ -6,12 +6,12 @@
  "when": "My practice time keeps leaking away",
  "unit": "Aim",
  "icon": "toolbox",
- "tags": "schedule desk phone distraction time plan",
+ "tags": "schedule desk phone distraction time plan estimate deadline luck help",
  "hero": "If you do not have the time to do it right, when will you find the time to do it over?",
  "heroBy": "John Wooden",
  "heroRef": ["CW", 156],
  "note": "Ten minutes here saves an hour of wandering later. Set it up once and reuse it.",
- "groups": [[0, "Time and place"], [3, "The plan"], [6, "The tools"]],
+ "groups": [[0, "Time and place"], [3, "The plan"], [6, "The tools"], [8, "Before something big"]],
  "rails": [
   {
    "t": "Fix the time and guard it",
@@ -97,6 +97,10 @@
     [
      "If the real place is noisy, train for noise. Several times a week Waitzkin studied chess with loud music on, both music he liked and music he did not.",
      ["AL", 50]
+    ],
+    [
+     "Matching the room helps, and it is not enough. Syed prepared on the arena’s own flooring and still froze. The mind needs a rehearsal too.",
+     ["BO", 194]
     ]
    ],
    "run": [
@@ -292,6 +296,72 @@
     "Art": "“Forty Hands”, “Blind Contour”, “Three Values”.",
     "Business": "“First Twenty Seconds”, “Price and Pause”, “Next Step”."
    }
+  },
+  {
+   "t": "Guess how long it took other people",
+   "s": "Put your own plan away and look at theirs",
+   "claim": [
+    "Your plan is the story in which nothing goes wrong. Other people’s results already contain the illness, the late reply and the broken printer. Start from their number and adjust it a little."
+   ],
+   "points": [
+    [
+     "Daniel Kahneman’s team thought their textbook would take about two years. The expert among them knew that similar teams had needed at least seven. It took eight.",
+     ["RA", 99]
+    ],
+    ["Before you estimate, stop looking at your own plan. Ask how long this kind of thing took other people, and start from there.", ["RA", 99]],
+    ["The more inside details people have, the more extreme their judgement becomes.", ["RA", 100]],
+    ["About 90 percent of large infrastructure projects worldwide cost more than planned, by 28 percent on average.", ["RA", 100]],
+    ["Do not choose the single best comparison. Collect a whole group of similar cases and look at the usual result.", ["RA", 102]]
+   ],
+   "run": [
+    "Put your own plan out of sight.",
+    "List three to five similar projects, by you or by other people.",
+    "Write how long each one really took. Take the middle one as your start.",
+    "Change it a little for what is truly different this time.",
+    "Write your guess down, and compare it when you finish."
+   ],
+   "drill": "Guess written and checked",
+   "goal": 3,
+   "ana": "Every wedding in the family has started two hours late. Yours has a printed schedule. When should the guests eat?",
+   "hook": "You are planning something big and it all looks quite quick.",
+   "lens": {
+    "Law": "How long did your last three essays really take, from first reading to last footnote?",
+    "Art": "Count the hours of the last commission and not of the ideal one.",
+    "Business": "Ask three owners how long it took them to break even."
+   }
+  },
+  {
+   "t": "Count your lucky breaks, then arrange some",
+   "s": "Talent often had a key to the hall",
+   "claim": [
+    "Behind most gifted people there is a table in the garage, a patient brother and a coach who lived nearby. Some of that is luck. Some of it you can arrange by the end of the month."
+   ],
+   "points": [
+    [
+     "Syed first told his rise in table tennis as a lone triumph. Then he retold it with the parts he had left out, starting with a full-size table in the family garage.",
+     ["BO", 16]
+    ],
+    ["Add an older brother who loved the game as much, and a school teacher who happened to be the country’s top coach.", ["BO", 17]],
+    ["Then a shabby one-table club. Every member had a key, so it was open day and night.", ["BO", 18]],
+    ["Look closely at someone who beat the odds and you usually find unusual help.", ["BO", 21]],
+    ["Hard work in a poor system does not get you there. Method and access matter as well as effort.", ["BO", 103]]
+   ],
+   "run": [
+    "Take someone you admire. List the help they had: tools, people, teacher, place, hours.",
+    "Write your own list beside it.",
+    "Circle one gap that you could close this month.",
+    "Close it: a table, a key, a partner, a teacher.",
+    "Thank somebody on your list. They have been doing half the work."
+   ],
+   "drill": "One gap closed",
+   "goal": 1,
+   "ana": "A seed on a windowsill and a seed in a cupboard. Nobody asks which one had more talent.",
+   "hook": "You think that they have a gift and you do not.",
+   "lens": {
+    "Law": "A study partner who argues back, and a library desk that you can use every evening.",
+    "Art": "Good light, and a board that stays up, so that starting takes no time.",
+    "Business": "One person a stage ahead of you who will look at your proposals."
+   }
   }
  ],
  "boundary": {
@@ -332,6 +402,7 @@
  "caveats": [
   "The one-hour card is my own arrangement of ideas from three books. Move the blocks to suit you.",
   "“Twenty-five minutes of it” is an illustration, not a finding.",
-  "The Godden and Baddeley study was cited from general knowledge, not from the books, and later attempts to repeat it have given mixed results."
+  "The Godden and Baddeley study was cited from general knowledge, not from the books, and later attempts to repeat it have given mixed results.",
+  "The two-hours-late wedding is my joke and not a finding."
  ]
 }

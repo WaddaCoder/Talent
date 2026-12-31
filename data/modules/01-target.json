@@ -6,12 +6,12 @@
  "when": "I do not know what to work on",
  "unit": "Aim",
  "icon": "target",
- "tags": "goal focus priority what to learn passion interest purpose goals pyramid",
+ "tags": "goal focus priority what to learn passion interest purpose goals pyramid career choose field specialise generalist",
  "hero": "Never mistake activity for achievement.",
  "heroBy": "John Wooden, quoted in Practice Perfect",
  "heroRef": ["PP", 32],
  "note": "The first question is not how to practise. It is what to practise, and what to leave alone.",
- "groups": [[0, "Pick the mountain"], [2, "Pick the path"], [5, "Pick today’s step"], [8, "Keep the fire lit"]],
+ "groups": [[0, "Pick the mountain"], [2, "Pick the path"], [5, "Pick today’s step"], [8, "Keep the fire lit"], [10, "Read the ground first"]],
  "rails": [
   {
    "t": "Stare at who you want to become",
@@ -32,7 +32,12 @@
      "It works on adults. Green Berets spent weeks shadowing General Electric executives with no job except to watch, and came back noticeably better at leading and communicating.",
      ["LB", 16]
     ],
-    ["Video beats a poster. Bookmark a few clips and watch them before practice or last thing at night.", ["LB", 16]]
+    ["Video beats a poster. Bookmark a few clips and watch them before practice or last thing at night.", ["LB", 16]],
+    [
+     "The spark is likeness. Students worked 65 percent longer on an impossible puzzle when the former student they had read about shared their birthday.",
+     ["BO", 130]
+    ],
+    ["So pick someone who is like you in some small way. This person is like me and did it, so perhaps I can.", ["BO", 131]]
    ],
    "run": [
     "Name one person who already does what you want to do. A real one, not a brand.",
@@ -75,6 +80,10 @@
     [
      "Above the next skill there has to be an aim. Keep asking why you want it until the only answer left is “just because”. That is your top goal.",
      ["GR", 62]
+    ],
+    [
+     "If you cannot name the direction yet, do not force it. A long-term goal is safer after a period of discovery. See “Test before you commit”.",
+     ["RA", 136]
     ]
    ],
    "run": [
@@ -380,7 +389,11 @@
     ["One spark is not enough. A new interest needs setting off again and again, and it grows better with people who share it.", ["GR", 97]],
     ["Asking every few days whether this is your passion is too early.", ["GR", 97]],
     ["Boredom after a while is natural. We are built to look for what is new.", ["GR", 103]],
-    ["To deepen an interest, look for the old thing with a slightly new turn before you move on.", ["GR", 106]]
+    ["To deepen an interest, look for the old thing with a slightly new turn before you move on.", ["GR", 106]],
+    [
+     "Three stages to copy from elite athletes: try several things with light structure, learn your own strengths and tastes, then commit and raise the amount of technical practice.",
+     ["RA", 15]
+    ]
    ],
    "run": [
     "Ask where your mind wanders, and what you cannot stand.",
@@ -397,6 +410,92 @@
     "Law": "Follow one doctrine through four cases and watch it change shape.",
     "Art": "Paint the same cup in morning, noon and evening light.",
     "Business": "Ask five customers the same question and collect the differences."
+   }
+  },
+  {
+   "t": "Kind or wicked?",
+   "s": "One question that tells you how to practise",
+   "claim": [
+    "In a kind field the same patterns come back, the rules are clear, and you find out at once whether you were right. Drill it. In a wicked field one of those is missing, and drilling can teach you the wrong thing with great confidence."
+   ],
+   "points": [
+    ["A kind field: the same patterns come back, the rules are clear, and feedback is quick and accurate. Golf and chess are examples.", ["RA", 26]],
+    ["A wicked field: the rules are unclear or incomplete, patterns may not repeat, and feedback is late, wrong or both.", ["RA", 27]],
+    [
+     "A famous doctor diagnosed typhoid by feeling patients’ tongues, and was right again and again. His own hands were spreading the disease.",
+     ["RA", 27]
+    ],
+    [
+     "Very early, narrow practice makes sense where the rules and right answers are known and do not change: chess, golf, and playing classical music.",
+     ["RA", 34]
+    ],
+    ["You can make a wicked field a little kinder. Write down what you expect, with a number, then compare it with what happens.", ["RA", 199]],
+    ["When rules changed slightly, expert bridge players and experienced accountants adapted less well than newcomers.", ["RA", 36]]
+   ],
+   "run": [
+    "Name one part of your work and not the whole of it.",
+    "Ask three things. Do the patterns repeat? Are the rules clear? Is the feedback quick and true?",
+    "Three times yes: narrow down and repeat.",
+    "Any no: vary the practice, and go and find the feedback that you are not being given.",
+    "Be careful with a run of easy success. Check it against something outside yourself."
+   ],
+   "drill": "One part of my work sorted",
+   "goal": 3,
+   "ana": "Golf hands you a scorecard. Most of life lets you walk off the course feeling pleased with yourself.",
+   "hook": "You practise hard and cannot tell whether practice is even the right answer here.",
+   "lens": {
+    "Law": "Citation and drafting are close to kind, so drill them. Advice to clients is not, so find out later how each case ended.",
+    "Art": "An accurate ellipse is kind, so drill it. Finding your own subject is not, so make many small, different pictures.",
+    "Business": "Product facts are kind, so drill them. Pricing is not, so write down your guess before the client answers."
+   },
+   "fig": "kind",
+   "table": {
+    "title": "Seven fields, from kind to wicked",
+    "head": ["Field", "What is missing", "How to practise"],
+    "rows": [
+     ["Golf, chess, playing classical music", "Nothing", "Narrow, repeat, correct"],
+     ["Tennis", "An opponent changes things", "Drill the basics, then vary the situation"],
+     ["Surgery, flying", "Little, if the routine and the team stay the same", "Specialise, and keep the team together"],
+     ["Work where the rules have just changed", "The old patterns", "Vary the challenge, keep one foot outside"],
+     ["Emergency room", "You seldom hear what happened next", "Follow up and find out"],
+     ["The typhoid doctor", "The feedback is quick and false", "Try to prove yourself wrong"],
+     ["Forecasting, inventing", "Rules, patterns and quick answers", "Go broad, compare, run small trials"]
+    ],
+    "ref": [["RA", 26], ["RA", 35], ["RA", 182], ["RA", 36], ["RA", 27], ["RA", 189], ["RA", 180]]
+   }
+  },
+  {
+   "t": "Test before you commit",
+   "s": "Try on a few futures and keep the receipt",
+   "claim": [
+    "You cannot think your way to the right field. You find out by doing small pieces of it. So before the big promise, run the cheapest honest trial you can, and choose the best match for now."
+   ],
+   "points": [
+    ["Act first and then think. You cannot find your best match by self-analysis alone.", ["RA", 142]],
+    ["Keep first trials small and cheap: an evening course, a short project, a conversation with someone who does the job.", ["RA", 143]],
+    ["Four short questions. Who am I now? What do I enjoy? What would I like to learn? What are my choices?", ["RA", 136]],
+    ["The best match now does not have to last forever. In a year you may move on, if you find something better.", ["RA", 136]],
+    [
+     "At every age people see how much they have changed and expect to change little from now on. Plan for a self who will want different things.",
+     ["RA", 138]
+    ],
+    ["Do not feel behind. Compare yourself with who you were yesterday, not with a younger person who is not you.", ["RA", 247]]
+   ],
+   "run": [
+    "Answer the four questions, a line each: who I am now, what I enjoy, what I want to learn, what my choices are.",
+    "Pick one possible version of yourself to try.",
+    "Make the trial small: an evening, a project, a conversation. Put a date on it.",
+    "Do it first. Think about it afterwards, on paper.",
+    "Choose the best match for now, and look again in a year."
+   ],
+   "drill": "Small trial done",
+   "goal": 3,
+   "ana": "Nobody marries a career on the first date. Have coffee with it.",
+   "hook": "You feel that you must choose now, and nothing you read makes the choice clearer.",
+   "lens": {
+    "Law": "Two days in court and two in a contracts office before you name your field.",
+    "Art": "One month each of ink, clay and pastel.",
+    "Business": "Sell ten by hand before you build the shop."
    }
   }
  ],
@@ -432,11 +531,19 @@
    ["PP", 48]
   ]
  ],
- "extra": ["On the vital few: the 80/20 rule is usually credited to Vilfredo Pareto and was popularised by Joseph Juran. Practice Perfect uses it as a rule of thumb.", "Duckworth and colleagues, “Grit: Perseverance and Passion for Long-Term Goals”, Journal of Personality and Social Psychology, 2007, is the original paper."],
+ "extra": [
+  "On the vital few: the 80/20 rule is usually credited to Vilfredo Pareto and was popularised by Joseph Juran. Practice Perfect uses it as a rule of thumb.",
+  "Duckworth and colleagues, “Grit: Perseverance and Passion for Long-Term Goals”, Journal of Personality and Social Psychology, 2007, is the original paper.",
+  "Kahneman, D., and Klein, G., “Conditions for Intuitive Expertise: A Failure to Disagree”, American Psychologist, 2009.",
+  "Hogarth, Robin. Educating Intuition (2001) is where kind and wicked come from.",
+  "Güllich, A., Macnamara, B. N., and Hambrick, D. Z., “What Makes a Champion? Early Multidisciplinary Practice, Not Early Specialization, Predicts World-Class Performance”, Perspectives on Psychological Science, 2022 (online 2021)."
+ ],
  "caveats": [
   "“One session in four” for strengths is my number. The book gives none.",
   "The 80/20 split is a rule of thumb, not a measurement of your field.",
   "Hard and soft are Coyle’s words. Researchers often speak of closed and open skills, which is close but not identical.",
-  "The list of 25 goals often credited to Warren Buffett is a story and not a record. Grit itself says “reportedly”, so the app leaves his name off the move."
+  "The list of 25 goals often credited to Warren Buffett is a story and not a record. Grit itself says “reportedly”, so the app leaves his name off the move.",
+  "Kind and wicked are the two ends of a scale. The seven rows are my sorting of the book’s examples, and most real work is a mixture.",
+  "An early start in chess can help without deciding everything. In a review of 6,096 athletes, adult world-class performers had begun their main sport later than national-class ones and had done more coached practice in other sports. For juniors it was the other way round. These studies compare groups. They do not prove that trying many sports was the cause."
  ]
 }

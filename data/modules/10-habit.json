@@ -6,12 +6,12 @@
  "when": "I keep stopping",
  "unit": "Keep going",
  "icon": "repeat",
- "tags": "lazy motivation discipline tired procrastinate procrastination quit quit bored boredom lazy grit meaning purpose",
+ "tags": "lazy motivation discipline tired procrastinate procrastination quit quit bored boredom lazy grit meaning purpose flat empty after success play experiment curiosity",
  "hero": "Inspiration is for amateurs.",
  "heroBy": "The painter Chuck Close, quoted in The Little Book of Talent",
  "heroRef": ["LB", 109],
  "note": "Nobody keeps going on willpower alone. The people who keep going have arranged things so that they need less of it.",
- "groups": [[0, "Make it easy to start"], [3, "Make it hard to stop"], [6, "Look after the engine"], [9, "When you want to stop"]],
+ "groups": [[0, "Make it easy to start"], [3, "Make it hard to stop"], [6, "Look after the engine"], [9, "When you want to stop"], [11, "Keep it fresh"]],
  "rails": [
   {
    "t": "Make it smaller than your excuse",
@@ -333,7 +333,8 @@
     ["Each has an answer: interest, practice, purpose and hope. All four can be learned.", ["GR", 86]],
     ["Sometimes giving up is right. Duckworth was right to drop the piano, and thinks she could have done it sooner.", ["GR", 234]],
     ["Finishing everything you start is a good way to miss something better. Change the lower goals and keep the top one.", ["GR", 235]],
-    ["Grit is stamina more than intensity. Several all-night sessions prove little. Ask what you are still working on in a year or two.", ["GR", 53]]
+    ["Grit is stamina more than intensity. Several all-night sessions prove little. Ask what you are still working on in a year or two.", ["GR", 53]],
+    ["One more question sorts most cases. Am I tired of the effort, or have I seen a better match for me?", ["RA", 122]]
    ],
    "run": [
     "Finish this sentence: I want to stop because...",
@@ -398,6 +399,69 @@
     "Art": "The grandmother who will hang the portrait in her hall.",
     "Business": "The shopkeeper who will get home an hour earlier."
    }
+  },
+  {
+   "t": "Plan the morning after the win",
+   "s": "The top of the hill is windy and there is no café",
+   "claim": [
+    "You reach the thing you wanted, and by Thursday you feel flat. That is common and it does not mean you chose wrongly. It helps to have something small already waiting."
+   ],
+   "points": [
+    ["The cyclist Victoria Pendleton gave years to an Olympic gold, won it and felt lost.", ["BO", 221]],
+    ["Expect a hollow feeling after a big win, a promotion or a purchase. It is common, and it does not mean you chose the wrong goal.", ["BO", 222]],
+    ["Syed’s guess is that the drop after a win frees you to start on the next thing.", ["BO", 225]],
+    ["Moments after winning the league, Alex Ferguson was talking about the next season.", ["BO", 226]]
+   ],
+   "run": [
+    "Before the big day, tell yourself that the drop may come.",
+    "Before the result arrives, write down one next thing, small and interesting.",
+    "Celebrate properly. Leave a few days empty.",
+    "Start the small thing within the week.",
+    "If the low mood stays for weeks, that is for a doctor and not for an app."
+   ],
+   "drill": "Next thing written first",
+   "goal": 1,
+   "ana": "The guests have gone and the house is quiet. It goes better if there is one good book on the table.",
+   "hook": "You got what you wanted, and you feel flat.",
+   "lens": {
+    "Law": "The semester ends. Have one case waiting that you want to read for its own sake.",
+    "Art": "The portrait is framed. The next sheet is already on the board.",
+    "Business": "The deal is signed. The first call of the next one is in the diary."
+   }
+  },
+  {
+   "t": "The Saturday morning experiment",
+   "s": "Be sensible for the rest of the week",
+   "claim": [
+    "If every hour has to be useful, you will only ever find what you were looking for. Keep one small slot in which nothing has to work, and use what is already lying about."
+   ],
+   "points": [
+    [
+     "Oliver Smithies kept Saturday mornings for experiments with no plan and whatever was lying about. He did not have to be sensible on a Saturday.",
+     ["RA", 230]
+    ],
+    ["One of them, a jelly made from starch, became a tool which changed biology.", ["RA", 231]],
+    ["His advice has two halves. Use the skills you have on a different problem, or keep the problem and learn different skills for it.", ["RA", 231]],
+    ["Most of the playful experiments come to nothing. That is the price.", ["RA", 233]],
+    ["Read something outside your field every day. Arturo Casadevall tells his team to do this, and most say they have no time.", ["RA", 241]],
+    ["Keep one foot outside your own field. It protects skill from hardening into habit.", ["RA", 36]]
+   ],
+   "run": [
+    "Block one hour a week. No target and no audience.",
+    "Take a skill you have to a new problem, or your problem to a new skill.",
+    "Use only what is already lying about.",
+    "Let it fail. Most of them will.",
+    "Write down one thing that surprised you."
+   ],
+   "drill": "Odd hour kept",
+   "goal": 4,
+   "ana": "The cook’s best sauce began as leftovers on the one night with no guests.",
+   "hook": "You are doing everything right and it has all become a little dry.",
+   "lens": {
+    "Law": "Read a judgment from a country in which you will never practise.",
+    "Art": "Draw with the wrong hand, or with a twig.",
+    "Business": "Rewrite your offer as a story for a child of six."
+   }
   }
  ],
  "boundary": {
@@ -448,6 +512,8 @@
   "The nap figures come from one study as reported by Coyle.",
   "“There is little evidence of a general willpower” is Ericsson’s view. The Little Book of Talent, by contrast, takes grit seriously as something you can measure and grow. The books do not fully agree.",
   "Grit predicts less than its fame suggests. A review of 88 samples and about 67,000 people found a modest link with marks (0.18) and a very large overlap with plain conscientiousness (0.84). Keeping at it mattered more than keeping the same interest. So use these moves as habits. Do not treat grit as a score that decides who succeeds.",
-  "Matching each thought to its answer is Duckworth’s. The first moves in the table are gathered from her later chapters, and tiredness is my addition."
+  "Matching each thought to its answer is Duckworth’s. The first moves in the table are gathered from her later chapters, and tiredness is my addition.",
+  "The flat feeling after a win is explained in Bounce by its author’s own reasoning, not by a test.",
+  "We hear about the odd experiment that changed biology and not about the thousands that changed nothing. The hour is worth having for its own sake."
  ]
 }

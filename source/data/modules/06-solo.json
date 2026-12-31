@@ -6,12 +6,12 @@
  "when": "I have nobody to teach me",
  "unit": "Practise",
  "icon": "user-focus",
- "tags": "alone self taught no teacher",
+ "tags": "alone self taught no teacher rare cases",
  "hero": "Focus. Feedback. Fix it.",
  "heroBy": "Anders Ericsson’s three Fs for practising without a teacher",
  "heroRef": ["PK", 172],
  "note": "No teacher near you, or none you can afford? Benjamin Franklin had the same problem and left us the instructions.",
- "groups": [[0, "Franklin’s bench"], [3, "Borrow a master’s eye"], [6, "Use the world"]],
+ "groups": [[0, "Franklin’s bench"], [3, "Borrow a master’s eye"], [6, "Use the world"], [8, "Fill the gaps"]],
  "rails": [
   {
    "t": "Rebuild it from hints",
@@ -122,7 +122,9 @@
     ["Colvin calls it the chess model, and it suits any skill that turns on decisions.", ["TO", 136]],
     ["Use the news. For each event in your field ask “what would you do?”, write your answer down, and check later.", ["TO", 137]],
     ["The writing matters. Memory edits the past in our favour.", ["TO", 137]],
-    ["If theirs differs, do not only note that you were wrong. Work out what they saw.", ["TO", 136]]
+    ["If theirs differs, do not only note that you were wrong. Work out what they saw.", ["TO", 136]],
+    ["This is how the Polgar girls trained. Set up a grandmaster’s game, choose your move, then look at theirs and ask why they differ.", ["BO", 115]],
+    ["Commit before you look. The more certain you were of a wrong answer, the better the right one sticks.", ["RA", 80]]
    ],
    "run": [
     "Open a real problem that an expert has solved.",
@@ -261,6 +263,35 @@
     "Law": "Before the tutorial, write your answer. During it, note where you differed. Afterwards, rewrite one paragraph.",
     "Art": "On a commission, choose one thing to do better than last time, and check only that.",
     "Business": "Before each call, one question to try. After it, one line on how it landed."
+   }
+  },
+  {
+   "t": "Do the rare ones in one sitting",
+   "s": "A year of awkward cases in an evening",
+   "claim": [
+    "The hard case turns up twice a year, so you get two tries a year and forget the first before the second. Collect twenty of them and do them in one go, with the answers beside you."
+   ],
+   "points": [
+    ["Family doctors who diagnosed a year’s worth of heart cases in one weekend course became far more accurate.", ["BO", 121]],
+    ["An amateur plays one ball from a bad lie and moves on. A professional plays up to six and compares each with what was intended.", ["BO", 116]],
+    ["Ericsson’s plan for reading scans is a library with known answers: many cases an hour, and the truth at once.", ["BO", 120]],
+    ["You could also sort the library, and do twenty of the one kind you keep missing.", ["BO", 120]]
+   ],
+   "run": [
+    "Name the case that you meet seldom and handle badly.",
+    "Collect ten or twenty examples that already have a known answer.",
+    "Do them one after another. Commit to an answer each time.",
+    "Check each one at once, before the next.",
+    "Come back to the same pile in a month, shuffled."
+   ],
+   "drill": "Rare case, answered and checked",
+   "goal": 10,
+   "ana": "You could learn to park by waiting for a tight space. Or you could borrow two dustbins and a quiet road.",
+   "hook": "The hard case turns up twice a year, and you get it wrong twice a year.",
+   "lens": {
+    "Law": "Twenty past problems on one awkward exception, in one evening, answers beside you.",
+    "Art": "Thirty foreshortened hands from photographs, each checked against the photograph.",
+    "Business": "The ten objections that throw you, answered aloud one after another with a colleague."
    }
   }
  ],

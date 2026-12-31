@@ -6,12 +6,12 @@
  "when": "I cannot tell how I am doing",
  "unit": "Practise",
  "icon": "chat-circle-text",
- "tags": "marks criticism comments review mirror",
+ "tags": "marks criticism comments review mirror inconsistent random errors",
  "hero": "There is no failure, only feedback.",
  "heroBy": "Robert Allen, quoted in The Language of Coaching",
  "heroRef": ["LC", "2"],
  "note": "Feedback is only information until you do the thing again. This module is about the again.",
- "groups": [[0, "Get it"], [4, "Use it"], [7, "Keep it"]],
+ "groups": [[0, "Get it"], [4, "Use it"], [7, "Keep it"], [9, "Make the misses speak"]],
  "rails": [
   {
    "t": "Know which kind you need",
@@ -70,7 +70,9 @@
     [
      "Surgeons improve with experience more than most doctors do, probably because bleeding does not wait until next month to report back.",
      ["PK", 154]
-    ]
+    ],
+    ["The cure for slow feedback is a library of cases with known answers: many an hour, and the truth at once.", ["BO", 120]],
+    ["Fast feedback is not the same as a hint. Two monkeys given hints did best in training and then knew almost nothing in the test.", ["RA", 81]]
    ],
    "run": [
     "Ask of your practice: how long until I know?",
@@ -318,6 +320,43 @@
     "Art": "Write the tutor’s main point on the back of the drawing before you put it away.",
     "Business": "End every review with one sentence that starts “By Thursday I will”."
    }
+  },
+  {
+   "t": "Make it the same before you make it clever",
+   "s": "A steady method turns every miss into a clue",
+   "claim": [
+    "If you do it a little differently each time, a miss could mean anything. Hold everything still and the misses begin to land in one place. Then they are telling you something."
+   ],
+   "points": [
+    [
+     "Chen made Syed drop his varied forehand slice and learn one that was the same every time, down to the bend of the knee. It took two months.",
+     ["BO", 113]
+    ],
+    ["While the stroke kept changing, he could not tell what had caused a mistake.", ["BO", 113]],
+    [
+     "Once it was the same each time, every error pointed to its cause. His run of clean strokes went from fifteen to more than two hundred.",
+     ["BO", 114]
+    ],
+    ["Only when the basic stroke was steady did Chen allow variations. Then each variation was drilled until it was steady too.", ["BO", 117]],
+    ["Many activities give no clear feedback, including most jobs. There you have to go and get it.", ["BO", 114]]
+   ],
+   "run": [
+    "Choose one basic action that you do often.",
+    "Fix all of it: the same start, the same order, the same finish.",
+    "Repeat it unchanged until the misses begin to look alike.",
+    "Change the one thing that they point to.",
+    "Only then add a variation, and make that steady too."
+   ],
+   "drill": "Same start, same finish",
+   "goal": 10,
+   "ana": "You cannot find the squeak while the whole band is playing.",
+   "hook": "It goes wrong in a different way every time, and you cannot tell why.",
+   "lens": {
+    "Law": "Use one fixed skeleton for ten problem questions. If the marks always drop at the same step, you have found it.",
+    "Art": "Draw twenty heads from the same angle with the same method before you turn the head.",
+    "Business": "Use the same opening line on twenty calls. Change it on the twenty-first."
+   },
+   "fig": "cluster"
   }
  ],
  "boundary": {
@@ -356,6 +395,7 @@
  "caveats": [
   "The claim that scan readers get less accurate with experience is told in Practice Perfect through Joshua Foer. Peak reports a large 2004 study that found no link either way, so treat it as “no better”, not as proven decline.",
   "“Room for one correction, perhaps two” is the coaching books’ working rule. It is not a measured limit.",
-  "In motor-learning research, constant feedback can make people lean on it. That is why several books also use silent sets."
+  "In motor-learning research, constant feedback can make people lean on it. That is why several books also use silent sets.",
+  "“Same first, varied later” is one coach’s order for one stroke. Range argues for variety. See “One kick, or mix it up?” in Clashes."
  ]
 }

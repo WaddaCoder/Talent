@@ -17,7 +17,7 @@ const set=(k,v)=>{try{localStorage.setItem('tp_'+k,JSON.stringify(v))}catch(e){}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ic=(n,c='')=>`<span class="ic ${c}" aria-hidden="true">${ICONS[n]}</span>`;
 const book=id=>BOOKS.find(b=>b.id===id);
-const SHORT={TC:'Talent Code',LB:'Little Book',TO:'Overrated',PK:'Peak',PP:'Practice Perfect',CW:'Wooden',LC:'Language of Coaching',RE:'Road to Excellence',GR:'Grit',AL:'Art of Learning'};
+const SHORT={TC:'Talent Code',LB:'Little Book',TO:'Overrated',PK:'Peak',PP:'Practice Perfect',CW:'Wooden',LC:'Language of Coaching',RE:'Road to Excellence',GR:'Grit',AL:'Art of Learning',BO:'Bounce',RA:'Range'};
 const at=(b,p)=>(b.unit==='ch'?'ch. ':'p. ')+p;
 const ref=r=>r?`<a class="ref" href="#p-${r[0]}-${r[1]}">${SHORT[r[0]]}, ${at(book(r[0]),r[1])}</a>`:'';
 const FN=FIELDS.map(f=>f[0]);
@@ -152,8 +152,8 @@ function restore(t){let d;try{d=JSON.parse(t)}catch(e){return 'That text is not 
  set('saved',[...new Set([...saved(),...(Array.isArray(d.saved)?d.saved:[]).filter(k=>typeof k==='string'&&move(k))])]);
  return `Added ${n} ${n===1?'session':'sessions'}. Nothing already here was removed.`}
 
-const H=[178,140,166,150,158,188,170,182,154,174];
-function books(){return `<h1>Books</h1><p class="mute">${BOOKS.length} books, ${POINTS.length.toLocaleString('en')} main points, chapter by chapter. All of it is in the app.</p>${searchBox()}<div id="mods"><div class="shelf">${BOOKS.map((b,i)=>`<a href="#b-${b.id}" style="background:${b.spine};height:${Math.round(H[i]/1.9)}%" aria-label="${esc(b.title)}">${esc(b.id==='CW'?'Coach Wooden':b.title.replace(/^The /,''))}</a>`).join('')}</div>
+const H=[178,140,166,150,158,188,170,182,154,174,144,164];
+function books(){return `<h1>Books</h1><p class="mute">${BOOKS.length} books, ${POINTS.length.toLocaleString('en')} main points, chapter by chapter. All of it is in the app.</p>${searchBox()}<div id="mods"><div class="shelf">${BOOKS.map((b,i)=>`<a href="#b-${b.id}" style="background:${b.spine};height:${Math.round(H[i]/1.9)}%" aria-label="${esc(b.title)}">${esc({CW:'Coach Wooden',TO:'Talent Is Overrated'}[b.id]||SHORT[b.id])}</a>`).join('')}</div>
  <div class="grid">${BOOKS.map(b=>`<a class="card" href="#b-${b.id}">${cover(b)}<span><b>${esc(b.title)}</b><small>${esc(b.author)}, ${esc(b.year)}</small><small>${b.chapters.length} chapters, ${count(b)} points</small></span></a>`).join('')}</div>
  <h2>People worth copying</h2><div class="two">${PEOPLE.map(p=>`<div class="row" style="margin:0"><b>${esc(p[0])}</b><p style="margin:4px 0">${esc(p[1])}</p>${ref(p[2])}</div>`).join('')}</div></div>`}
 /* the title always stands beside it, so the picture needs no words of its own */

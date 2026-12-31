@@ -6,12 +6,12 @@
  "when": "I am stuck",
  "unit": "Keep going",
  "icon": "trend-up",
- "tags": "stuck bored no progress slump errors mistakes losing",
+ "tags": "stuck bored no progress slump errors mistakes losing quit leave switch change career",
  "hero": "Try differently, not harder.",
  "heroBy": "Anders Ericsson’s advice at every barrier",
  "heroRef": ["PK", 37],
  "note": "Being stuck is normal, and it is information. Something specific is holding you back. This module is about finding out what.",
- "groups": [[0, "Find the block"], [3, "Break it"], [6, "Do not quit here"], [8, "Look underneath"]],
+ "groups": [[0, "Find the block"], [3, "Break it"], [6, "Do not quit here"], [8, "Look underneath"], [10, "Stay or go"]],
  "rails": [
   {
    "t": "Expect it, then name it",
@@ -27,7 +27,8 @@
     ["Twenty years on autopilot can leave you slightly worse than five, because unused precision decays.", ["PK", 32]],
     ["Early gains are always quicker than later ones, in the laboratory and in life. Slower is not stuck.", ["RE", 335]],
     ["Learning curves are full of small plateaus, then a sudden step up.", ["GR", 260]],
-    ["Results level off while you absorb what the next jump needs.", ["AL", 46]]
+    ["Results level off while you absorb what the next jump needs.", ["AL", 46]],
+    ["Good enough is where progress stops. Syed’s mother learned to type seventy words a minute and stayed there for thirty years.", ["BO", 107]]
    ],
    "run": [
     "Look at your log for the last four weeks. Is it flat, or only slower?",
@@ -144,7 +145,15 @@
     ],
     ["Bodybuilders change the exercise, weight, reps and schedule before they get stuck.", ["PK", 175]],
     ["The abilities a skill needs change as you improve, so what got you here may not be what is needed next.", ["RE", 342]],
-    ["Try, try again, then try something different.", ["GR", 68]]
+    ["Try, try again, then try something different.", ["GR", 68]],
+    [
+     "A saxophonist who learned to breathe in through the nose while blowing out held one note for 45 minutes. A new method can remove a limit that effort cannot.",
+     ["BO", 109]
+    ],
+    [
+     "The method you trust most may be the thing in the way. Under pressure people go back to what they know best, even when it is wrong for the moment.",
+     ["RA", 212]
+    ]
    ],
    "run": [
     "Write down exactly how you practise it now.",
@@ -245,7 +254,8 @@
     ["Wrestlers improved by training with partners close to their own level. Elite ones travelled 17 hours a week to find them.", ["RE", 101]],
     ["If you have stopped improving for a long time with the same teacher, look for a new one.", ["PK", 163]],
     ["At the OK Plateau, using somebody’s feedback is one of the surest ways to switch the autopilot off.", ["PP", 98]],
-    ["Waitzkin and his father looked for opponents a little stronger than he was, so losing stayed a normal part of life.", ["AL", 41]]
+    ["Waitzkin and his father looked for opponents a little stronger than he was, so losing stayed a normal part of life.", ["AL", 41]],
+    ["The simplest way to stretch is to play with people better than you. Mia Hamm did it all her life.", ["BO", 103]]
    ],
    "run": [
     "Find one person who used to be stuck here.",
@@ -367,6 +377,37 @@
     "Art": "A month with the medium you avoid.",
     "Business": "Ten calls with the new script before you compare it with the old one."
    }
+  },
+  {
+   "t": "Write your exit terms first",
+   "s": "Decide on a good day what a bad day may not decide",
+   "claim": [
+    "Stopping is not always weakness and staying is not always courage. The trouble is that you usually judge it at the worst possible moment. So write down now what would make you leave."
+   ],
+   "points": [
+    ["Before you begin, write down the conditions under which you will stop. Then a hard day cannot make the decision for you.", ["RA", 122]],
+    ["A bad day is no reason to stop. A change of direction after real experience is no defect either.", ["RA", 129]],
+    ["Leaving can be a response to information. You learned who you are and what the work is, and the match was wrong.", ["RA", 121]],
+    ["Time already spent is a poor reason to continue, like a poker player who stays in because of the chips already on the table.", ["RA", 127]],
+    ["A person who changes to better-fitting work loses some skill at first, then improves faster than before.", ["RA", 117]],
+    ["Grit agrees about the timing. You may quit, but only at a natural stopping point and never on a bad day.", ["GR", 209]]
+   ],
+   "run": [
+    "Before you begin, or today, write what would make you stop. Use a date or a number.",
+    "On a bad day, do nothing about it.",
+    "On a good day, read your terms. Ask: am I only tired, or have I seen a better match?",
+    "Leave out the time you have already spent. It is gone either way.",
+    "If you go, write down what you are taking with you."
+   ],
+   "drill": "Terms written, read on a good day",
+   "goal": 2,
+   "ana": "Never sign the divorce papers on a Monday morning.",
+   "hook": "You are half in and half out, and it is wearing you down.",
+   "lens": {
+    "Law": "“I will finish the term, then decide about the moot team.”",
+    "Art": "“Twelve portraits, then I may stop portraits.”",
+    "Business": "“If three of my first ten clients do not renew, I close it.”"
+   }
   }
  ],
  "boundary": {
@@ -406,6 +447,10 @@
   "The reading of the three tests extends two tests that were done with one person memorising digits. Treat the table as a guide, not a diagnosis.",
   "“Rarely found a fixed limit” is Ericsson’s view. His critics argue that people who hit limits drop out before anyone studies them. See Clashes.",
   "The violin student’s story is told in Peak without a name or date.",
-  "The Art of Learning is a memoir. Its author trained with a broken hand and through pain. The app does not suggest that."
+  "The Art of Learning is a memoir. Its author trained with a broken hand and through pain. The app does not suggest that.",
+  "The coin toss study in Range followed volunteers who were already undecided. It does not show that quitting makes people happy in general."
+ ],
+ "extra": [
+  "Levitt, Steven D., “Heads or Tails: The Impact of a Coin Toss on Major Life Decisions and Subsequent Happiness”, Review of Economic Studies, 2021."
  ]
 }

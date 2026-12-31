@@ -23,7 +23,8 @@
   "t": "Should a skill become automatic?",
   "a": ["Lemov, Woolway and Yezzi", "Yes. Train until the body acts first, and the mind is free for the harder problem.", ["PP", 42]],
   "b": ["Colvin", "Automatic is where improvement stops. The great ones keep the ability to notice and adjust.", ["TO", 103]],
-  "use": "Automate the basics. Stay awake in the part you are trying to improve."
+  "use": "Automate the basics. Stay awake in the part you are trying to improve. Bounce adds the timing: take conscious control in practice, and never on the day.",
+  "useRef": ["BO", 204]
  },
  {
   "t": "Work on weaknesses or strengths?",
@@ -69,5 +70,66 @@
   "a": ["Winner", "Yes. The rage to master comes with the gift. You cannot force an ordinary child to draw all day.", ["RE", 300]],
   "b": ["Duckworth", "No. The most verbally gifted spellers did not study more than the others.", ["GR", 21]],
   "use": "Either way, notice what you go back to without being told. That is where the hours will come from."
+ },
+ {
+  "t": "Go deep, or go broad?",
+  "a": [
+   "Syed",
+   "Go deep. Moving ministers between departments is like moving Tiger Woods between golf, baseball, football and hockey, and expecting an expert in each.",
+   ["BO", 64]
+  ],
+  "b": ["Epstein", "Go broad first. Britain’s Olympic rise was helped by adult late developers who were allowed to try new sports.", ["RA", 14]],
+  "use": "This is one book answering another by name. Go deep where the rules hold still and the answer comes back fast. Go broad while you are still choosing, and where the rules keep changing.",
+  "useRef": ["RA", 26]
+ },
+ {
+  "t": "Start early, or sample first?",
+  "a": ["The Polgars, in Peak", "Early. With an early start, much time and great love of one subject, any child could excel.", ["PK", 191]],
+  "b": [
+   "Epstein",
+   "Sample first. Future elite athletes usually do less focused practice in their eventual sport when young, then narrow and speed up.",
+   ["RA", 15]
+  ],
+  "use": "An early start can help in chess, golf and playing classical music. Nearly everywhere else, sample first. Even Bounce warns against too hard, too young. If you are starting as an adult, ask whether your field is kind, and forget your age.",
+  "useRef": ["BO", 76]
+ },
+ {
+  "t": "Stick with it, or switch?",
+  "a": ["Duckworth", "Stick. Hold the same top goal for a very long time, and let most smaller goals serve it.", ["GR", 63]],
+  "b": ["Epstein", "Switch when you learn something. Leaving can be a response to information, and not weakness.", ["RA", 121]],
+  "use": "They agree on the part that matters: a bad day is no reason. Finish the season, then judge the fit and not the mood.",
+  "useRef": ["RA", 129]
+ },
+ {
+  "t": "Big goal first, or next experiment first?",
+  "a": ["Duckworth", "Goal first. Picture a pyramid, with today’s tasks at the bottom serving the aims above.", ["GR", 61]],
+  "b": ["Epstein", "Experiment first. Work forward from promising options, not backward from a grand goal.", ["RA", 144]],
+  "use": "If you can already name the goal, build the pyramid. If you cannot, run small trials until you can.",
+  "useRef": ["RA", 136]
+ },
+ {
+  "t": "One kick, or mix it up?",
+  "a": ["Coyle", "One kick practised ten thousand times beats ten thousand kicks practised once.", ["LB", 108]],
+  "b": [
+   "Epstein",
+   "Mix it up. Pianists who practised jumps of several distances later played the target jump better than those who practised only that one.",
+   ["RA", 88]
+  ],
+  "use": "Hold a movement steady until you can do it and read your misses. Then mix, to make it last. The order is mine. It fits Range’s own exception: a badly learned physical habit is hard to undo.",
+  "useRef": ["RA", 304]
+ },
+ {
+  "t": "Can you trust an expert’s gut?",
+  "a": ["Klein, in Bounce", "Yes. Fire commanders hardly compared options. They read the scene and acted.", ["BO", 52]],
+  "b": ["Tetlock, in Range", "No. The average expert was a poor forecaster, whatever their experience, degrees or access to secrets.", ["RA", 189]],
+  "use": "Trust a gut feeling as far as that kind of feeling has been marked right or wrong before. Fire answers at once. Politics takes years, and then everyone argues about what it said.",
+  "useRef": ["RA", 26]
+ },
+ {
+  "t": "Must you believe you will win?",
+  "a": ["Syed", "In the act, yes. A performer cannot afford doubt.", ["BO", 181]],
+  "b": ["Waitzkin", "Be careful. Overconfidence is brittle, and when things go wrong there is little underneath.", ["AL", 24]],
+  "use": "Be sure about the action and not about the result. Doubt belongs in the plan.",
+  "useRef": ["BO", 189]
  }
 ]

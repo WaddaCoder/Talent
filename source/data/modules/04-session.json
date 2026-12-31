@@ -6,12 +6,12 @@
  "when": "I am about to practise",
  "unit": "Practise",
  "icon": "barbell",
- "tags": "start practice drill revise revision concentration tired breaks focus",
+ "tags": "start practice drill revise revision concentration tired breaks focus distracted small problem",
  "hero": "Practice with your fingers and you need all day. Practice with your mind and you will do as much in one and a half hours.",
  "heroBy": "Leopold Auer to the young Nathan Milstein, in Talent Is Overrated",
  "heroRef": ["TO", 86],
  "note": "Twelve moves, from the first cold attempt to the last note. Run them in order once, then dip in where you need to.",
- "groups": [[0, "Before the first rep"], [3, "The work"], [9, "Stretch it and close"], [12, "Two refinements"]],
+ "groups": [[0, "Before the first rep"], [3, "The work"], [9, "Stretch it and close"], [12, "Refinements"]],
  "rails": [
   {
    "t": "Start cold",
@@ -180,7 +180,8 @@
      ["PK", 23]
     ],
     ["Tichy’s circles say the same: progress happens in the learning zone, not in comfort and not in panic.", ["TO", 82]],
-    ["Difficulty has to be right for this person today, which is why someone else’s drill may do nothing for you.", ["RE", 33]]
+    ["Difficulty has to be right for this person today, which is why someone else’s drill may do nothing for you.", ["RE", 33]],
+    ["The best skaters fall more often in training, because they keep trying jumps they cannot yet do.", ["BO", 97]]
    ],
    "table": {
     "title": "Read your success rate",
@@ -268,7 +269,8 @@
     [
      "Before you look at the answer, say where you were unsure. A doctor kept failing a simulation despite hours of feedback. Asked that one question, he got the next round right.",
      ["GR", 111]
-    ]
+    ],
+    ["Picture the shot first, as Jack Nicklaus did even in practice. Then the result has something exact to be compared with.", ["BO", 117]]
    ],
    "run": [
     "Say the target in a few words.",
@@ -375,7 +377,9 @@
     [
      "Take away your stronger side. A right-handed player can play left-handed for a few months, without waiting for an injury to force it.",
      ["AL", 102]
-    ]
+    ],
+    ["Two more: Chen widened Syed’s side of the table by half, and a college coach put six defenders against five.", ["BO", 94]],
+    ["Pianists who practised jumps of several distances later played the target jump better than those who practised only that jump.", ["RA", 88]]
    ],
    "run": [
     "Take a chunk you now get right four times in five.",
@@ -414,6 +418,14 @@
     [
      "A warning. If the parts are closely woven, drilling one alone may not carry over, and could even hurt the whole. Practise the joins too.",
      ["RE", 345]
+    ],
+    [
+     "Strong problem solvers first decide what kind of problem it is, and only then choose a method. So mix the types, and say the type aloud before you begin.",
+     ["RA", 88]
+    ],
+    [
+     "It will feel worse. About 80 percent of learners were sure that blocks had worked better for them. About 80 percent had in fact done better with mixing.",
+     ["RA", 88]
     ]
    ],
    "run": [
@@ -530,6 +542,36 @@
     "Art": "A figure in forty lines, then twenty, then eight.",
     "Business": "A ten-minute pitch, then two minutes, then one sentence."
    }
+  },
+  {
+   "t": "Keep someone flying the plane",
+   "s": "Do not let a light bulb eat the hour",
+   "claim": [
+    "Attention runs out. When a small fault takes all of it, the big things go wrong quietly. So give the fault to one person or one time limit, and keep somebody watching the dials."
+   ],
+   "points": [
+    ["In 1972 an airliner’s whole crew worked on a faulty light. Nobody noticed that the autopilot was off and the plane was sinking.", ["BO", 241]],
+    ["The wheels had been down all along. Only the bulb had failed.", ["BO", 243]],
+    ["Crews are now trained to divide the work: one person deals with the fault while the others fly the plane.", ["BO", 243]],
+    ["Attention has a limit. When it is full, you can miss what is right in front of you.", ["BO", 239]],
+    ["Long practice does the same inside one head. It hands routine work to the automatic part, so that you can watch for trouble.", ["BO", 244]]
+   ],
+   "run": [
+    "When something small breaks, say so aloud.",
+    "Together: give it to one person. Everyone else keeps to the main job.",
+    "Alone: give it a time limit and set an alarm.",
+    "When the alarm goes, read the big dials: time left, the goal, the people.",
+    "Ask: what have I stopped watching?"
+   ],
+   "drill": "Alarm set, dials read",
+   "goal": 4,
+   "ana": "Three people looking for one lost contact lens, and nobody watching the milk.",
+   "hook": "A small problem has eaten the whole hour.",
+   "lens": {
+    "Law": "Ten minutes on one stubborn sub-issue, then back to the clock and the other questions.",
+    "Art": "The eye is perfect and the head is crooked. Step back every ten minutes.",
+    "Business": "One person fixes the projector while another goes on talking to the client."
+   }
   }
  ],
  "boundary": {
@@ -575,7 +617,9 @@
   ]
  ],
  "extra": [
-  "Behind several of these: Ericsson, Krampe and Tesch-Römer, “The Role of Deliberate Practice in the Acquisition of Expert Performance”, Psychological Review, 1993."
+  "Behind several of these: Ericsson, Krampe and Tesch-Römer, “The Role of Deliberate Practice in the Acquisition of Expert Performance”, Psychological Review, 1993.",
+  "Brunmair, M., and Richter, T., “Similarity Matters: A Meta-Analysis of Interleaved Learning and Its Moderators”, Psychological Bulletin, 2019.",
+  "Macnamara, B. N., and Maitra, M., “The role of deliberate practice in expert performance: revisiting Ericsson, Krampe and Tesch-Römer (1993)”, Royal Society Open Science, 2019."
  ],
  "caveats": [
   "“How to run it” steps are my arrangement of the drills on the cited pages. Where a step gives a number the page does not, such as “about half speed”, the number is mine.",
@@ -583,6 +627,9 @@
   "Many of the stories, such as Clarissa and Meadowmount, are reported cases and not controlled studies.",
   "How much of expertise practice explains is still disputed. See Clashes.",
   "Fourteen minutes was one chess player’s limit, found from his own records. Find yours.",
-  "Waves and smaller circles come from Waitzkin’s own experience as a competitor. He reports no controlled test of them."
+  "Waves and smaller circles come from Waitzkin’s own experience as a competitor. He reports no controlled test of them.",
+  "Mixing is not magic. One review found a clear gain for telling pictures apart (0.67), a smaller one for maths (0.34), and the opposite for word lists (minus 0.39), which did better in blocks. Mix when you must tell similar things apart. Learn a vocabulary list in blocks.",
+  "When the Berlin violin study was repeated in 2019, the best players had practised no more than the good ones. Practice explained about 26 percent of the differences, against 48 percent in the original. It matters a great deal, and it is not everything.",
+  "Bounce says “purposeful practice” for what Ericsson calls deliberate practice. In Peak those are two different grades. The app uses Ericsson’s words."
  ]
 }

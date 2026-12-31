@@ -6,12 +6,12 @@
  "when": "It will not stay in my head",
  "unit": "Practise",
  "icon": "brain",
- "tags": "memory remember forget revise recall",
+ "tags": "memory remember forget revise recall analogy comparison new problem ideas",
  "hero": "What sets experts apart is the quality and quantity of their mental pictures.",
  "heroBy": "The idea at the centre of Peak, in short",
  "heroRef": ["PK", 77],
  "note": "An expert does not have a better memory or faster eyes. They have a better picture of what good looks like, and they check everything against it.",
- "groups": [[0, "See patterns"], [3, "Build the map"], [6, "Test the map"]],
+ "groups": [[0, "See patterns"], [3, "Build the map"], [6, "Test the map"], [8, "Reach further"]],
  "rails": [
   {
    "t": "Learn patterns, not pieces",
@@ -29,7 +29,8 @@
     ["Patterns nest inside patterns, like teams in units in departments. The higher you go, the more you can hold at once.", ["PK", 73]],
     ["Grouping is a free upgrade. NBAMLBNHLNFL is twelve letters or four leagues.", ["LC", "3"]],
     ["A grandmaster consciously looks at less than a weaker expert and sees more, because the rest is already stored.", ["AL", 108]],
-    ["That also keeps it interesting. For a beginner, new means never seen before. For an expert, new means nuance.", ["GR", 105]]
+    ["That also keeps it interesting. For a beginner, new means never seen before. For an expert, new means nuance.", ["GR", 105]],
+    ["Patterns have a border. Firefighters who read house fires superbly can misjudge a fire in a skyscraper.", ["RA", 27]]
    ],
    "run": [
     "Take ten examples of the thing you study.",
@@ -61,7 +62,11 @@
     ],
     ["Surgeons can train the same way: play an operation to a decision point, stop, and ask what you would do next.", ["PK", 143]],
     ["Shown photographs of fires, novices saw flames and colour. Experts saw a story: what led here, and what is coming.", ["TO", 149]],
-    ["Hitters do not have unusual eyes or reflexes. They read the pitcher before the ball leaves the hand.", ["PK", 78]]
+    ["Hitters do not have unusual eyes or reflexes. They read the pitcher before the ball leaves the hand.", ["PK", 78]],
+    [
+     "Knowing where to look is only half of it. Told which clues to watch, Syed got slower. You have to learn what the clue means as well.",
+     ["BO", 42]
+    ]
    ],
    "run": [
     "Pick a recording, a case or a game you have not seen.",
@@ -96,6 +101,10 @@
     [
      "Give a place to anything that has no place. Walk through your own home and leave each item somewhere absurd. The memory champions do.",
      ["LC", "3"]
+    ],
+    [
+     "The best hook may be far away. Most people do not notice that something they already know would help. Ask yourself: where have I seen a problem with this shape before?",
+     ["RA", 97]
     ]
    ],
    "run": [
@@ -227,7 +236,11 @@
     ],
     ["The pattern is: picture it, monitor it, notice the mismatch, list the options, choose.", ["PK", 157]],
     ["Many top performers run a film of the ideal performance just before they fall asleep.", ["LB", 93]],
-    ["It adds to practice and never replaces it.", ["PK", 173]]
+    ["It adds to practice and never replaces it.", ["PK", 173]],
+    [
+     "A fire officer pulled his crew out of a house just before the floor fell in. His alarm was a mismatch: too hot and too quiet for a small kitchen fire.",
+     ["BO", 54]
+    ]
    ],
    "run": [
     "Close your eyes and run it from start to finish at real speed.",
@@ -275,6 +288,43 @@
     "Law": "Explain consideration to someone at dinner who sells vegetables.",
     "Art": "Explain why the shadow is cooler than the light, to a child, with a torch.",
     "Business": "Explain what you sell to someone with no interest in buying it."
+   }
+  },
+  {
+   "t": "Borrow from far away",
+   "s": "Find three problems with the same shape",
+   "claim": [
+    "When a problem is new, the thing it looks like is often a poor guide. Look for things that work the same way underneath, even in a kitchen or an army. Then ask where the likeness breaks."
+   ],
+   "points": [
+    [
+     "How do you destroy a tumour with rays that would also burn healthy tissue? About 10 percent solve it alone. After a story of an army that splits up to attack a fortress, 30 percent do. After a second similar story, half do.",
+     ["RA", 96]
+    ],
+    ["Told directly to use the two stories, 80 percent solved it. So tell yourself directly.", ["RA", 97]],
+    ["When Johannes Kepler was stuck he collected comparisons, then questioned each one until it broke or taught him something.", ["RA", 93]],
+    ["One comparison can trap you. Use several.", ["RA", 98]],
+    [
+     "Good problem solvers sort problems by how they work, not by how they look. A bank’s interest rate and a bathtub’s drain can belong in the same pile.",
+     ["RA", 103]
+    ],
+    ["Describe your problem so that people from other fields can understand it. The way it is worded decides who can help you.", ["RA", 151]]
+   ],
+   "run": [
+    "Say your problem in one line with no technical words.",
+    "Ask what kind of problem it is: a blockage, a leak, a queue, a translation?",
+    "Find three others of that kind, one of them from a very different field.",
+    "For each one ask: how was it solved there?",
+    "Then ask where the likeness breaks, and keep only what survives."
+   ],
+   "drill": "Three likenesses found",
+   "goal": 3,
+   "ana": "Everyone in the trench is digging deeper. The answer is in the next trench, and somebody has to stand up to see it.",
+   "hook": "You have tried everything that people in your field usually try.",
+   "lens": {
+    "Law": "A duty to warn, seen as a lighthouse, a medicine label and a wet-floor sign.",
+    "Art": "Composition seen as deciding who sits next to whom at a dinner.",
+    "Business": "Slow sales seen as a queue, a leak and a locked door."
    }
   }
  ],

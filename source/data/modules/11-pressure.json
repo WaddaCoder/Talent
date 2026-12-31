@@ -6,7 +6,7 @@
  "when": "I have a big day coming, or just had one",
  "unit": "Perform",
  "icon": "shield-check",
- "tags": "nervous nerves anxiety exam moot interview pitch performance stage fail anger angry irritated focus routine calm mistake setback",
+ "tags": "nervous nerves anxiety exam moot interview pitch performance stage fail anger angry irritated focus routine calm mistake setback choke choking doubt decision indecisive ritual superstition",
  "hero": "How you practise is how you play.",
  "heroBy": "John Wooden’s understanding, as Steve Jamison puts it",
  "heroRef": ["CW", 156],
@@ -26,7 +26,12 @@
     ],
     ["A fast ball arrives in about four-tenths of a second, and awareness takes about half a second. You cannot think your way to it.", ["PP", 41]],
     ["Doing the details right becomes a habit, and habits stand up under pressure.", ["CW", 150]],
-    ["Johan Cruyff’s gift was the speed of his basics. Talented friends failed when they had half a metre instead of two.", ["PP", 43]]
+    ["Johan Cruyff’s gift was the speed of his basics. Talented friends failed when they had half a metre instead of two.", ["PP", 43]],
+    [
+     "A test for automatic: can you do it while counting or chatting? A boy with six years of table tennis behind him could. A beginner could not.",
+     ["BO", 202]
+    ],
+    ["Then learn to put it down. A habit practised very deeply stops looking like a choice. That is its strength and also its danger.", ["RA", 213]]
    ],
    "run": [
     "List what must work even if you are shaking.",
@@ -301,7 +306,11 @@
     ],
     ["A failure rate and a skill level are two different numbers. The skier who never falls is not pushing.", ["PP", 123]],
     ["Take mistakes seriously and never personally.", ["LB", 67]],
-    ["Aim to come back from every setback stronger. If the body must rest, train the mental side.", ["AL", 101]]
+    ["Aim to come back from every setback stronger. If the body must rest, train the mental side.", ["AL", 101]],
+    [
+     "The order matters. Straight after, keep the good parts. Back in training, work on what went wrong. Before the next event, build belief again.",
+     ["BO", 187]
+    ]
    ],
    "run": [
     "Give yourself the evening off. No analysis.",
@@ -335,7 +344,11 @@
     ["He did it every day for about a month. Then he used the same steps before an important meeting.", ["AL", 142]],
     ["It worked, because the routine had become linked to the state that always followed it.", ["AL", 143]],
     ["Then shorten it slowly, so that each version is nearly the same as the last. Dennis got down to about twelve minutes.", ["AL", 145]],
-    ["Keep both. Use the long one when there is time and the short one when there is not.", ["AL", 147]]
+    ["Keep both. Use the long one when there is time and the short one when there is not.", ["AL", 147]],
+    [
+     "Syed’s own version took fifteen minutes: slow breathing, then his best matches replayed in his head, then today’s opponent, then a few words to himself.",
+     ["BO", 179]
+    ]
    ],
    "run": [
     "Name one thing that already leaves you calm and absorbed.",
@@ -354,7 +367,16 @@
     "Business": "The short version in the car before a client meeting."
    },
    "daily": true,
-   "fig": "trigger"
+   "fig": "trigger",
+   "table": {
+    "title": "Your ritual: keep it or drop it?",
+    "head": ["The ritual", "It can calm or focus you", "It cannot act on you"],
+    "rows": [
+     ["Costs little", "Keep it", "Harmless. Smile and leave it"],
+     ["Costs you something", "Shorten it until it is cheap", "Drop it. One team began a half with nine men"]
+    ],
+    "ref": [["BO", 218], ["BO", 219], ["BO", 220]]
+   }
   },
   {
    "t": "Stop the second mistake",
@@ -451,6 +473,70 @@
     "Art": "Not “I have no eye” but “I drew the features before the head was right”.",
     "Business": "Not “I cannot sell” but “I gave a price before I asked what they needed”."
    }
+  },
+  {
+   "t": "Choose with doubt, act without it",
+   "s": "Two hats, and never both at once",
+   "claim": [
+    "Doubt is a good adviser and a bad driver. Let it speak while you are choosing. Then close the meeting, and carry out the choice as if there had never been another."
+   ],
+   "points": [
+    [
+     "Nick Faldo chose each shot coldly, with his weaknesses in mind. Once he had chosen, he hit it as if there had never been any doubt.",
+     ["BO", 189]
+    ],
+    ["A scientist makes progress by doubting. A performer in the act cannot afford to. These are two jobs for two different times.", ["BO", 181]],
+    ["Doubt feeds itself. You doubt the putt, you tighten, you miss, and next time the doubt is stronger.", ["BO", 177]],
+    ["A golfer aims to hole the putt and still hits it softly enough to be safe if it misses. The two thoughts can live together.", ["BO", 188]],
+    ["Strong belief has limits. It does not guarantee a win, and it cannot prevent bad things.", ["BO", 185]]
+   ],
+   "run": [
+    "Set the point at which choosing ends.",
+    "Before it, be cold. Count your weaknesses and what could go wrong. Then pick.",
+    "At that point say “chosen”.",
+    "Carry it out as if it were the only choice there ever was.",
+    "Take any fault to your next practice and not to your next attempt."
+   ],
+   "drill": "Chosen, then no reopening",
+   "goal": 8,
+   "ana": "A judge and a singer share one coat peg. The judge goes home before the concert.",
+   "hook": "You keep reopening the decision while you are carrying it out.",
+   "lens": {
+    "Law": "Choose your line of argument in the reading time. Once the pen moves, write it as if it were the only one.",
+    "Art": "Settle the pose in small thumbnails. Then draw the line in one go.",
+    "Business": "Settle your lowest price the night before. In the room, say the price once and stop talking."
+   }
+  },
+  {
+   "t": "Make the big day small",
+   "s": "For years it is everything. For ten minutes it is only a game",
+   "claim": [
+    "Caring got you to practice. In the last few minutes the same caring grabs the controls and you start steering each finger. So put it down for a while, on purpose, and pick it up again afterwards."
+   ],
+   "points": [
+    ["Choking is not a dip in form. It looks as if a different person is playing, and it comes only under heavy pressure.", ["BO", 196]],
+    ["The trouble is not too little focus. It is too much, aimed at the wrong thing.", ["BO", 205]],
+    ["Before her Olympic race the skater Sarah Lindsay kept telling herself that it was only speed skating.", ["BO", 209]],
+    ["To train for years you must believe that it means everything. In the last few minutes you put that belief down.", ["BO", 211]],
+    ["Syed’s own version was to sit quietly and think of what matters more: health, family, friends.", ["BO", 211]],
+    ["It did not work every time, but he never choked so badly again.", ["BO", 212]]
+   ],
+   "run": [
+    "In the months before, let it matter as much as it likes.",
+    "In the last few minutes sit somewhere quiet and slow your breathing.",
+    "Name three things that matter more than this.",
+    "Say it plainly: it is only an exam, only a drawing, only a meeting.",
+    "Go in and think about your plan, and not about how you are moving."
+   ],
+   "drill": "Said “it is only”, then went in",
+   "goal": 3,
+   "ana": "You can carry a full cup across the room perfectly well, until somebody tells you what the carpet cost.",
+   "hook": "This one matters so much that you can feel your hands.",
+   "lens": {
+    "Law": "“It is only three hours and four questions.”",
+    "Art": "“It is only paper. There is more in the drawer.”",
+    "Business": "“It is only a conversation. There are other clients.”"
+   }
   }
  ],
  "boundary": {
@@ -491,6 +577,8 @@
   "Whether choking comes mainly from self-watching or from distraction is still argued. The Language of Coaching leans to the first. Both probably happen.",
   "This module is about performance nerves. Anxiety that spreads into ordinary life deserves a professional, not an app.",
   "The focus switch and using anger are one competitor’s methods, tried on himself and a few people he coached. They are not tested findings.",
-  "The snack, the breathing and the exercise should suit your own health."
+  "The snack, the breathing and the exercise should suit your own health.",
+  "“It is only a game” is one psychologist’s method and two athletes’ word. I found no direct test of it. It is for people who tighten up, not for people who already coast.",
+  "The ritual table is my sorting of four cases. The book gives the examples."
  ]
 }

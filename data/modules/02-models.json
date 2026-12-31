@@ -30,7 +30,8 @@
      "If you cannot see what the best do differently, look at how they train. Paavo Nurmi used a stopwatch and intervals. Others copied the training, and the whole sport got faster.",
      ["PK", 123]
     ],
-    ["Try what you find. If it works, keep it. If it does not, stop. No loyalty required.", ["PK", 123]]
+    ["Try what you find. If it works, keep it. If it does not, stop. No loyalty required.", ["PK", 123]],
+    ["Copy what they did at your stage and not what they do now. The better question is what the Olympian was doing at 12.", ["RA", 63]]
    ],
    "run": [
     "Write three names of people who are clearly good at this.",
@@ -186,7 +187,8 @@
     [
      "A six-year study of swimmers came to the same answer. Excellence is dozens of small, ordinary skills, drilled into habit and fitted together.",
      ["GR", 40]
-    ]
+    ],
+    ["David Beckham’s free kick looks natural. It is a deliberate technique, practised over and over.", ["BO", 74]]
    ],
    "run": [
     "Name the thing you admire in five words or fewer.",
@@ -261,7 +263,9 @@
     [
      "A limit on this. Told to ask what Karpov would do, Waitzkin copied a temperament that was not his, and lost his instincts. Copy a technique exactly. Be slower to copy a whole personality.",
      ["AL", 60]
-    ]
+    ],
+    ["Even Mozart copied first. His early piano concertos were arrangements of other people’s music, and his own voice came much later.", ["BO", 70]],
+    ["Improvised arts often go the other way round: imitate and play about first, and bring in the formal rules later.", ["RA", 71]]
    ],
    "run": [
     "Choose one small thing the model does.",
@@ -298,6 +302,10 @@
     [
      "The Brontës filled tiny homemade books with thousands of pages as children. The early stories were not very good. That is the encouraging part.",
      ["LB", 35]
+    ],
+    [
+     "Picasso made forty-five numbered sketches for Guernica. They show the picture being built, layer by layer, from things he already knew.",
+     ["BO", 111]
     ]
    ],
    "run": [
@@ -407,6 +415,7 @@
   "The Picasso line is quoted in the book. Its true origin is uncertain and versions of it are credited to several people.",
   "“Yourself on your best day” stretches Practice Perfect’s rule on bright spots. The rule is about practising strengths.",
   "The two-week trial and “a fortnight” are my numbers.",
-  "The Art of Learning warns against copying a whole style that does not suit you. See Clashes."
+  "The Art of Learning warns against copying a whole style that does not suit you. See Clashes.",
+  "Bounce draws on Ericsson, Talent Is Overrated and The Talent Code, and says so. Where those four agree, count them as one witness and not four."
  ]
 }
